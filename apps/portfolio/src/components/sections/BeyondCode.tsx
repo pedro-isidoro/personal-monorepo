@@ -6,8 +6,6 @@ import { Button } from '@personal/shared/components/button'
 import { ExternalLink } from '../ui/ExternalLink'
 
 export function BeyondCode() {
-  const host = new URL(site.hobbiesUrl).host
-
   return (
     <SectionFrame id="alem-do-codigo" path={sectionPath('alem-do-codigo')} title="Além do código">
       <div className="lg:pl-[14rem]">
@@ -29,7 +27,7 @@ export function BeyondCode() {
             </p>
             <Button asChild variant="outline" className="mt-6">
               <ExternalLink href={site.hobbiesUrl}>
-                Abrir {host}
+                Abrir site
                 <ArrowUpRight aria-hidden className="size-4" />
               </ExternalLink>
             </Button>
