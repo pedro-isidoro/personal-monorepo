@@ -17,6 +17,6 @@ export const site = {
 export const recipes = {
   title: 'Caderno de receitas',
   text: 'Gosto de cozinhar e testar receitas, principalmente doces. Desenvolvi um site para usar como caderno de receitas.',
-  url: 'https://my-recipes-three.vercel.app',
+  url: 'https://recipes-wheat-five.vercel.app',
   image: { src: '/images/hobbies/kitchen.webp', alt: 'Tablet com uma receita aberta na bancada da cozinha' },
 } as const

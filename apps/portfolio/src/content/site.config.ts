@@ -11,7 +11,7 @@ export const site = {
   whatsappUrl: 'https://wa.me/5511970601261',
   linkedinUrl: 'https://www.linkedin.com/in/pedro-isidoro',
   githubUrl: GITHUB_USER ? `https://github.com/${GITHUB_USER}` : 'https://github.com',
-  hobbiesUrl: 'https://my-hobbies.vercel.app',
+  hobbiesUrl: 'https://hobbies-28ddhe7sj-pedro-isidoros-projects.vercel.app',
   /**
    * Currículo oficial em PDF: cópia de Downloads/Profile.pdf em public/Profile.pdf.
    * Ao atualizar o perfil, substitua public/Profile.pdf pelo novo arquivo.
