@@ -1,0 +1,37 @@
+/*
+ * Estilos do @personal/shared. Cada app importa este arquivo no seu CSS do Tailwind:
+ *   @import '@personal/shared/styles.css';
+ * O @source faz o Tailwind do app gerar as classes usadas nos componentes daqui.
+ * As cores vêm dos tokens de cada app (--color-surface, --color-line-strong, --scrim etc.).
+ */
+@source './';
+
+@layer components {
+  /* Fundo escurecido atrás de gavetas e modais (overlay do Dialog/Sheet). */
+  .scrim {
+    position: fixed;
+    inset: 0;
+    z-index: 50;
+    background: var(--scrim);
+  }
+
+  .scrim[data-state='open'] {
+    animation: ui-fade-in 200ms both;
+  }
+
+  .scrim[data-state='closed'] {
+    animation: ui-fade-out 200ms both;
+  }
+}
+
+@keyframes ui-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes ui-fade-out {
+  to {
+    opacity: 0;
+  }
+}

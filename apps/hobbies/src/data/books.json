@@ -1,0 +1,2179 @@
+[
+  {
+    "id": "a-abolicao-do-homem",
+    "title": "A Abolição do Homem",
+    "author": "C. S. Lewis",
+    "publisher": "Thomas Nelson",
+    "pages": 128,
+    "genres": [
+      "Philosophy",
+      "Nonfiction"
+    ],
+    "rating": 3.0,
+    "cover": "/images/books/a-abolicao-do-homem.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "a-guerra-aerea-1939-1945-o-papel-da-aviacao-na-sgm",
+    "title": "A Guerra Aérea 1939-1945 - O Papel da Aviação na SGM",
+    "author": "David Baker",
+    "publisher": "Pé da Letra",
+    "pages": 276,
+    "genres": [
+      "Historical",
+      "Nonfiction"
+    ],
+    "cover": "/images/books/a-guerra-aerea-1939-1945-o-papel-da-aviacao-na-sgm.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "ToRead",
+        "finishedMonth": null,
+        "finishedYear": null
+      }
+    ]
+  },
+  {
+    "id": "a-joia-das-sete-estrelas",
+    "title": "A Joia das Sete Estrelas",
+    "author": "Bram Stoker",
+    "publisher": "Pé da Letra",
+    "pages": 256,
+    "genres": [
+      "Horror",
+      "Classic"
+    ],
+    "rating": 4.0,
+    "cover": "/images/books/a-joia-das-sete-estrelas.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "a-rainha-do-nada",
+    "title": "A Rainha do Nada",
+    "author": "Holly Black",
+    "series": "O Povo do Ar",
+    "volume": 3,
+    "publisher": "Galera",
+    "genres": [
+      "Fantasy",
+      "Romance"
+    ],
+    "rating": 4.0,
+    "cover": "/images/books/a-rainha-do-nada.webp",
+    "formats": [
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "a-regra-e-nao-ter-regras-a-netflix-e-a-cultura-da-reinvencao",
+    "title": "A regra é não ter regras: A netflix e a cultura da reinvenção",
+    "author": "Erin Meyer",
+    "publisher": "Intrínseca",
+    "pages": 352,
+    "genres": [
+      "Nonfiction"
+    ],
+    "rating": 3.0,
+    "cover": "/images/books/a-regra-e-nao-ter-regras-a-netflix-e-a-cultura-da-reinvencao.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "arsene-lupin-a-agulha-oca",
+    "title": "Arsène Lupin - A Agulha Oca",
+    "author": "Maurice Leblanc",
+    "genres": [
+      "Mystery",
+      "Adventure",
+      "Classic"
+    ],
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "ToRead",
+        "finishedMonth": null,
+        "finishedYear": null
+      }
+    ]
+  },
+  {
+    "id": "as-cronicas-de-narnia",
+    "title": "As Crônicas de Nárnia",
+    "author": "C. S. Lewis",
+    "publisher": "WMF Martins Fontes",
+    "pages": 752,
+    "genres": [
+      "Fantasy",
+      "Adventure",
+      "Classic"
+    ],
+    "rating": 4.5,
+    "cover": "/images/books/as-cronicas-de-narnia.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "as-cronicas-dos-kane-a-piramide-vermelha",
+    "title": "As Crônicas dos Kane - A Pirâmide Vermelha",
+    "author": "Rick Riordan",
+    "series": "As Crônicas dos Kane",
+    "volume": 1,
+    "publisher": "Intrínseca",
+    "pages": 448,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.5,
+    "cover": "/images/books/as-cronicas-dos-kane-a-piramide-vermelha.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "as-cronicas-dos-kane-a-sombra-da-serpente",
+    "title": "As Crônicas dos Kane - A Sombra da Serpente",
+    "author": "Rick Riordan",
+    "series": "As Crônicas dos Kane",
+    "volume": 3,
+    "publisher": "Intrínseca",
+    "pages": 352,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.0,
+    "cover": "/images/books/as-cronicas-dos-kane-a-sombra-da-serpente.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "as-cronicas-dos-kane-o-trono-de-fogo",
+    "title": "As Crônicas dos Kane - O Trono de Fogo",
+    "author": "Rick Riordan",
+    "series": "As Crônicas dos Kane",
+    "volume": 2,
+    "publisher": "Intrínseca",
+    "pages": 400,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.0,
+    "cover": "/images/books/as-cronicas-dos-kane-o-trono-de-fogo.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "as-provacoes-de-apolo-i-o-oraculo-oculto",
+    "title": "As Provações de Apolo I - O Oráculo Oculto",
+    "author": "Rick Riordan",
+    "series": "As Provações de Apolo",
+    "volume": 1,
+    "publisher": "Intrínseca",
+    "pages": 320,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "cover": "/images/books/as-provacoes-de-apolo-i-o-oraculo-oculto.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2023
+      }
+    ]
+  },
+  {
+    "id": "as-provacoes-de-apolo-ii-a-profecia-das-sombras",
+    "title": "As Provações de Apolo II - A Profecia das Sombras",
+    "author": "Rick Riordan",
+    "series": "As Provações de Apolo",
+    "volume": 2,
+    "publisher": "Intrínseca",
+    "pages": 336,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "cover": "/images/books/as-provacoes-de-apolo-ii-a-profecia-das-sombras.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2023
+      }
+    ]
+  },
+  {
+    "id": "as-provacoes-de-apolo-iii-o-labirinto-de-fogo",
+    "title": "As Provações de Apolo III - O Labirinto de Fogo",
+    "author": "Rick Riordan",
+    "series": "As Provações de Apolo",
+    "volume": 3,
+    "publisher": "Intrínseca",
+    "pages": 368,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "cover": "/images/books/as-provacoes-de-apolo-iii-o-labirinto-de-fogo.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2023
+      }
+    ]
+  },
+  {
+    "id": "as-provacoes-de-apolo-iv-a-tumba-do-tirano",
+    "title": "As Provações de Apolo IV - A Tumba do Tirano",
+    "author": "Rick Riordan",
+    "series": "As Provações de Apolo",
+    "volume": 4,
+    "publisher": "Intrínseca",
+    "pages": 400,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "cover": "/images/books/as-provacoes-de-apolo-iv-a-tumba-do-tirano.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2023
+      }
+    ]
+  },
+  {
+    "id": "as-provacoes-de-apolo-v-a-torre-de-nero",
+    "title": "As Provações de Apolo V - A Torre de Nero",
+    "author": "Rick Riordan",
+    "series": "As Provações de Apolo",
+    "volume": 5,
+    "publisher": "Intrínseca",
+    "pages": 336,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "cover": "/images/books/as-provacoes-de-apolo-v-a-torre-de-nero.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2023
+      }
+    ]
+  },
+  {
+    "id": "assassinatos-da-mafia",
+    "title": "Assassinatos da Máfia",
+    "author": "M. A. Frasca",
+    "publisher": "Pé da Letra",
+    "pages": 280,
+    "genres": [
+      "Nonfiction"
+    ],
+    "cover": "/images/books/assassinatos-da-mafia.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "ToRead",
+        "finishedMonth": null,
+        "finishedYear": null
+      }
+    ]
+  },
+  {
+    "id": "box-dale-carnegie",
+    "title": "Box Dale Carnegie",
+    "author": "Dale Carnegie",
+    "publisher": "Sextante",
+    "pages": 656,
+    "genres": [
+      "SelfHelp"
+    ],
+    "rating": 3.0,
+    "cover": "/images/books/box-dale-carnegie.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "cartas-a-um-jovem-poeta",
+    "title": "Cartas a um Jovem Poeta",
+    "author": "Rainer Maria Rilke",
+    "publisher": "Antígona",
+    "pages": 160,
+    "genres": [
+      "Classic",
+      "Nonfiction"
+    ],
+    "rating": 3.0,
+    "cover": "/images/books/cartas-a-um-jovem-poeta.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2026
+      }
+    ]
+  },
+  {
+    "id": "como-fazer-alguem-gostar-de-voce-em-90-segundos",
+    "title": "Como fazer alguém gostar de você em 90 segundos",
+    "author": "Nicholas Boothman",
+    "publisher": "Universo dos Livros",
+    "pages": 208,
+    "genres": [
+      "SelfHelp"
+    ],
+    "rating": 3.0,
+    "cover": "/images/books/como-fazer-alguem-gostar-de-voce-em-90-segundos.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "dias-melhores-pra-sempre",
+    "title": "Dias Melhores pra Sempre",
+    "author": "Mauricio Gomyde",
+    "publisher": "Pé da Letra",
+    "pages": 183,
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
+    "rating": 4.5,
+    "cover": "/images/books/dias-melhores-pra-sempre.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "diario-de-um-banana-1",
+    "title": "Diário de um Banana 1",
+    "author": "Jeff Kinney",
+    "series": "Diário de um Banana",
+    "volume": 1,
+    "publisher": "VR Editora",
+    "pages": 224,
+    "genres": [
+      "Comedy"
+    ],
+    "cover": "/images/books/diario-de-um-banana-1.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2015
+      }
+    ]
+  },
+  {
+    "id": "diario-de-um-banana-2",
+    "title": "Diário de um Banana 2",
+    "author": "Jeff Kinney",
+    "series": "Diário de um Banana",
+    "volume": 2,
+    "publisher": "VR Editora",
+    "pages": 224,
+    "genres": [
+      "Comedy"
+    ],
+    "cover": "/images/books/diario-de-um-banana-2.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2015
+      }
+    ]
+  },
+  {
+    "id": "diario-de-um-banana-3",
+    "title": "Diário de um Banana 3",
+    "author": "Jeff Kinney",
+    "series": "Diário de um Banana",
+    "volume": 3,
+    "publisher": "VR Editora",
+    "pages": 224,
+    "genres": [
+      "Comedy"
+    ],
+    "cover": "/images/books/diario-de-um-banana-3.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2015
+      }
+    ]
+  },
+  {
+    "id": "diario-de-um-banana-4",
+    "title": "Diário de um Banana 4",
+    "author": "Jeff Kinney",
+    "series": "Diário de um Banana",
+    "volume": 4,
+    "publisher": "VR Editora",
+    "pages": 224,
+    "genres": [
+      "Comedy"
+    ],
+    "cover": "/images/books/diario-de-um-banana-4.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2015
+      }
+    ]
+  },
+  {
+    "id": "diario-de-um-banana-5",
+    "title": "Diário de um Banana 5",
+    "author": "Jeff Kinney",
+    "series": "Diário de um Banana",
+    "volume": 5,
+    "publisher": "VR Editora",
+    "pages": 224,
+    "genres": [
+      "Comedy"
+    ],
+    "cover": "/images/books/diario-de-um-banana-5.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2015
+      }
+    ]
+  },
+  {
+    "id": "diario-de-um-banana-6",
+    "title": "Diário de um Banana 6",
+    "author": "Jeff Kinney",
+    "series": "Diário de um Banana",
+    "volume": 6,
+    "publisher": "VR Editora",
+    "pages": 224,
+    "genres": [
+      "Comedy"
+    ],
+    "cover": "/images/books/diario-de-um-banana-6.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2015
+      }
+    ]
+  },
+  {
+    "id": "diario-de-um-banana-7",
+    "title": "Diário de um Banana 7",
+    "author": "Jeff Kinney",
+    "series": "Diário de um Banana",
+    "volume": 7,
+    "publisher": "VR Editora",
+    "pages": 224,
+    "genres": [
+      "Comedy"
+    ],
+    "cover": "/images/books/diario-de-um-banana-7.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2015
+      }
+    ]
+  },
+  {
+    "id": "diario-de-um-banana-8",
+    "title": "Diário de um Banana 8",
+    "author": "Jeff Kinney",
+    "series": "Diário de um Banana",
+    "volume": 8,
+    "publisher": "VR Editora",
+    "pages": 224,
+    "genres": [
+      "Comedy"
+    ],
+    "cover": "/images/books/diario-de-um-banana-8.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2015
+      }
+    ]
+  },
+  {
+    "id": "diario-de-um-banana-9",
+    "title": "Diário de um Banana 9",
+    "author": "Jeff Kinney",
+    "series": "Diário de um Banana",
+    "volume": 9,
+    "publisher": "VR Editora",
+    "pages": 224,
+    "genres": [
+      "Comedy"
+    ],
+    "cover": "/images/books/diario-de-um-banana-9.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2015
+      }
+    ]
+  },
+  {
+    "id": "entre-monstros-e-fantasmas",
+    "title": "Entre monstros e fantasmas",
+    "author": "M.R. Fournet",
+    "publisher": "Faro Editorial",
+    "pages": 160,
+    "genres": [
+      "Horror"
+    ],
+    "rating": 4.0,
+    "cover": "/images/books/entre-monstros-e-fantasmas.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": 10,
+        "finishedYear": 2026
+      }
+    ]
+  },
+  {
+    "id": "frankenstein",
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "publisher": "Pé da Letra",
+    "pages": 255,
+    "genres": [
+      "Horror",
+      "ScienceFiction",
+      "Classic"
+    ],
+    "rating": 5.0,
+    "cover": "/images/books/frankenstein.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "gente-pobre",
+    "title": "Gente Pobre",
+    "author": "Dostoiévski",
+    "publisher": "Pé da Letra",
+    "pages": 160,
+    "genres": [
+      "Drama",
+      "Classic"
+    ],
+    "rating": 3.0,
+    "cover": "/images/books/gente-pobre.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "grandes-contos",
+    "title": "Grandes Contos",
+    "author": "H. P. Lovecraft",
+    "publisher": "Martin Claret",
+    "pages": 1176,
+    "genres": [
+      "Horror",
+      "Classic"
+    ],
+    "cover": "/images/books/grandes-contos.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "ToRead",
+        "finishedMonth": null,
+        "finishedYear": null
+      }
+    ]
+  },
+  {
+    "id": "grishaverso-ruina-e-ascensao",
+    "title": "Grishaverso - Ruína e Ascensão",
+    "author": "Leigh Bardugo",
+    "series": "Grishaverso",
+    "volume": 3,
+    "publisher": "Planeta Minotauro",
+    "genres": [
+      "Fantasy"
+    ],
+    "cover": "/images/books/grishaverso-ruina-e-ascensao.webp",
+    "formats": [
+      {
+        "format": "AudioBook",
+        "status": "Paused",
+        "finishedMonth": null,
+        "finishedYear": null
+      }
+    ]
+  },
+  {
+    "id": "grishaverso-sol-e-tormenta",
+    "title": "Grishaverso - Sol e Tormenta",
+    "author": "Leigh Bardugo",
+    "series": "Grishaverso",
+    "volume": 2,
+    "publisher": "Planeta Minotauro",
+    "genres": [
+      "Fantasy"
+    ],
+    "cover": "/images/books/grishaverso-sol-e-tormenta.webp",
+    "formats": [
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "grishaverso-sombra-e-ossos",
+    "title": "Grishaverso - Sombra e Ossos",
+    "author": "Leigh Bardugo",
+    "series": "Grishaverso",
+    "volume": 1,
+    "publisher": "Planeta Minotauro",
+    "genres": [
+      "Fantasy"
+    ],
+    "cover": "/images/books/grishaverso-sombra-e-ossos.webp",
+    "formats": [
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "hamlet",
+    "title": "Hamlet",
+    "author": "William Shakespeare",
+    "publisher": "Pé da Letra",
+    "pages": 207,
+    "genres": [
+      "Drama",
+      "Classic"
+    ],
+    "cover": "/images/books/hamlet.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "WantToRead",
+        "finishedMonth": null,
+        "finishedYear": null
+      }
+    ]
+  },
+  {
+    "id": "harry-potter-e-a-crianca-amaldicoada",
+    "title": "Harry Potter e a Criança Amaldiçoada",
+    "author": "J. K. Rowling",
+    "series": "Harry Potter",
+    "volume": 8,
+    "publisher": "Rocco",
+    "pages": 336,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 3.5,
+    "cover": "/images/books/harry-potter-e-a-crianca-amaldicoada.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "harry-potter-e-a-camara-secreta",
+    "title": "Harry Potter e a Câmara Secreta",
+    "author": "J. K. Rowling",
+    "series": "Harry Potter",
+    "volume": 2,
+    "publisher": "Rocco",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.5,
+    "cover": "/images/books/harry-potter-e-a-camara-secreta.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "harry-potter-e-a-ordem-da-fenix",
+    "title": "Harry Potter e a Ordem da Fênix",
+    "author": "J. K. Rowling",
+    "series": "Harry Potter",
+    "volume": 5,
+    "publisher": "Rocco",
+    "pages": 640,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.5,
+    "cover": "/images/books/harry-potter-e-a-ordem-da-fenix.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "harry-potter-e-a-pedra-filosofal",
+    "title": "Harry Potter e a Pedra Filosofal",
+    "author": "J. K. Rowling",
+    "series": "Harry Potter",
+    "volume": 1,
+    "publisher": "Rocco",
+    "pages": 208,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 5.0,
+    "cover": "/images/books/harry-potter-e-a-pedra-filosofal.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "harry-potter-e-as-reliquias-da-morte",
+    "title": "Harry Potter e as Relíquias da Morte",
+    "author": "J. K. Rowling",
+    "series": "Harry Potter",
+    "volume": 7,
+    "publisher": "Rocco",
+    "pages": 512,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.5,
+    "cover": "/images/books/harry-potter-e-as-reliquias-da-morte.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "harry-potter-e-o-calice-de-fogo",
+    "title": "Harry Potter e o Cálice de Fogo",
+    "author": "J. K. Rowling",
+    "series": "Harry Potter",
+    "volume": 4,
+    "publisher": "Rocco",
+    "pages": 536,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 5.0,
+    "cover": "/images/books/harry-potter-e-o-calice-de-fogo.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "harry-potter-e-o-enigma-do-principe",
+    "title": "Harry Potter e o Enigma do Príncipe",
+    "author": "J. K. Rowling",
+    "series": "Harry Potter",
+    "volume": 6,
+    "publisher": "Rocco",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.5,
+    "cover": "/images/books/harry-potter-e-o-enigma-do-principe.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "harry-potter-e-o-prisioneiro-de-azkaban",
+    "title": "Harry Potter e o Prisioneiro de Azkaban",
+    "author": "J. K. Rowling",
+    "series": "Harry Potter",
+    "volume": 3,
+    "publisher": "Rocco",
+    "pages": 348,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 5.0,
+    "cover": "/images/books/harry-potter-e-o-prisioneiro-de-azkaban.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "hotel-valhala-guia-dos-mundos-nordicos",
+    "title": "Hotel Valhala - Guia dos Mundos Nórdicos",
+    "author": "Rick Riordan",
+    "series": "Magnus Chase e os Deuses de Asgard",
+    "publisher": "Intrínseca",
+    "pages": 160,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 3.0,
+    "cover": "/images/books/hotel-valhala-guia-dos-mundos-nordicos.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2023
+      }
+    ]
+  },
+  {
+    "id": "jantar-secreto",
+    "title": "Jantar secreto",
+    "author": "Raphael Montes",
+    "publisher": "Companhia das Letras",
+    "pages": 368,
+    "genres": [
+      "Thriller",
+      "Horror"
+    ],
+    "rating": 5.0,
+    "cover": "/images/books/jantar-secreto.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "macbeth",
+    "title": "Macbeth",
+    "author": "William Shakespeare",
+    "publisher": "Pé da Letra",
+    "pages": 143,
+    "genres": [
+      "Drama",
+      "Classic"
+    ],
+    "rating": 3.5,
+    "cover": "/images/books/macbeth.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "magnus-chase-e-os-deuses-de-asgard-9-contos-de-nove-mundos",
+    "title": "Magnus Chase e os Deuses de Asgard - 9 Contos de Nove Mundos",
+    "author": "Rick Riordan",
+    "series": "Magnus Chase e os Deuses de Asgard",
+    "publisher": "Intrínseca",
+    "pages": 176,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 3.0,
+    "cover": "/images/books/magnus-chase-e-os-deuses-de-asgard-9-contos-de-nove-mundos.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2023
+      }
+    ]
+  },
+  {
+    "id": "magnus-chase-e-os-deuses-de-asgard-i-a-espada-do-verao",
+    "title": "Magnus Chase e os Deuses de Asgard I - A Espada do Verão",
+    "author": "Rick Riordan",
+    "series": "Magnus Chase e os Deuses de Asgard",
+    "volume": 1,
+    "publisher": "Intrínseca",
+    "pages": 448,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 5.0,
+    "cover": "/images/books/magnus-chase-e-os-deuses-de-asgard-i-a-espada-do-verao.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "magnus-chase-e-os-deuses-de-asgard-ii-o-martelo-de-thor",
+    "title": "Magnus Chase e os Deuses de Asgard II - O Martelo de Thor",
+    "author": "Rick Riordan",
+    "series": "Magnus Chase e os Deuses de Asgard",
+    "volume": 2,
+    "publisher": "Intrínseca",
+    "pages": 400,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.0,
+    "cover": "/images/books/magnus-chase-e-os-deuses-de-asgard-ii-o-martelo-de-thor.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "magnus-chase-e-os-deuses-de-asgard-iii-o-navio-dos-mortos",
+    "title": "Magnus Chase e os Deuses de Asgard III - O Navio dos Mortos",
+    "author": "Rick Riordan",
+    "series": "Magnus Chase e os Deuses de Asgard",
+    "volume": 3,
+    "publisher": "Intrínseca",
+    "pages": 368,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.0,
+    "cover": "/images/books/magnus-chase-e-os-deuses-de-asgard-iii-o-navio-dos-mortos.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "o-homem-invisivel",
+    "title": "O Homem Invisível",
+    "author": "H. G. Wells",
+    "publisher": "Pé da Letra",
+    "pages": 176,
+    "genres": [
+      "ScienceFiction",
+      "Classic"
+    ],
+    "rating": 4.5,
+    "cover": "/images/books/o-homem-invisivel.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "o-hospede-de-dracula-e-outras-historias",
+    "title": "O Hóspede de Drácula e Outras Histórias",
+    "author": "Bram Stoker",
+    "publisher": "Pé da Letra",
+    "pages": 128,
+    "genres": [
+      "Horror",
+      "Classic"
+    ],
+    "rating": 3.0,
+    "cover": "/images/books/o-hospede-de-dracula-e-outras-historias.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "o-mercador-de-veneza",
+    "title": "O Mercador de Veneza",
+    "author": "William Shakespeare",
+    "publisher": "Pé da Letra",
+    "pages": 144,
+    "genres": [
+      "Drama",
+      "Classic"
+    ],
+    "cover": "/images/books/o-mercador-de-veneza.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Reading",
+        "finishedMonth": null,
+        "finishedYear": null
+      }
+    ]
+  },
+  {
+    "id": "o-medico-e-o-monstro",
+    "title": "O Médico e o Monstro",
+    "author": "Robert Stevenson",
+    "publisher": "Pé da Letra",
+    "pages": 115,
+    "genres": [
+      "Horror",
+      "Classic"
+    ],
+    "rating": 3.5,
+    "cover": "/images/books/o-medico-e-o-monstro.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "o-principe",
+    "title": "O Príncipe",
+    "author": "Maquiavel",
+    "publisher": "Camelot",
+    "pages": 96,
+    "genres": [
+      "Philosophy",
+      "Classic",
+      "Nonfiction"
+    ],
+    "rating": 3.0,
+    "cover": "/images/books/o-principe.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "o-principe-cruel",
+    "title": "O Príncipe Cruel",
+    "author": "Holly Black",
+    "series": "O Povo do Ar",
+    "volume": 1,
+    "publisher": "Galera",
+    "genres": [
+      "Fantasy",
+      "Romance"
+    ],
+    "rating": 4.0,
+    "cover": "/images/books/o-principe-cruel.webp",
+    "formats": [
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "o-rei-perverso",
+    "title": "O Rei Perverso",
+    "author": "Holly Black",
+    "series": "O Povo do Ar",
+    "volume": 2,
+    "publisher": "Galera",
+    "genres": [
+      "Fantasy",
+      "Romance"
+    ],
+    "rating": 4.0,
+    "cover": "/images/books/o-rei-perverso.webp",
+    "formats": [
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "o-sol-e-a-estrela-uma-aventura-de-nico-di-angelo",
+    "title": "O Sol e a Estrela - Uma aventura de Nico Di Angelo",
+    "author": "Rick Riordan e Mark Oshiro",
+    "publisher": "Intrínseca",
+    "pages": 384,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 3.0,
+    "cover": "/images/books/o-sol-e-a-estrela-uma-aventura-de-nico-di-angelo.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "os-herois-do-olimpo-as-cronicas-dos-kane-a-coroa-de-ptolomeu",
+    "title": "Os Heróis do Olimpo & As Crônicas dos Kane - A Coroa de Ptolomeu",
+    "author": "Rick Riordan",
+    "series": "Semideuses e Magos",
+    "volume": 3,
+    "publisher": "Intrínseca",
+    "pages": 78,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 3.5,
+    "cover": "/images/books/os-herois-do-olimpo-as-cronicas-dos-kane-a-coroa-de-ptolomeu.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "os-herois-do-olimpo-as-cronicas-dos-kane-o-cajado-de-serapis",
+    "title": "Os Heróis do Olimpo & As Crônicas dos Kane - O Cajado de Serápis",
+    "author": "Rick Riordan",
+    "series": "Semideuses e Magos",
+    "volume": 2,
+    "publisher": "Intrínseca",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 3.5,
+    "cover": "/images/books/os-herois-do-olimpo-as-cronicas-dos-kane-o-cajado-de-serapis.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "os-herois-do-olimpo-as-cronicas-dos-kane-o-filho-de-sobek",
+    "title": "Os Heróis do Olimpo & As Crônicas dos Kane - O Filho de Sobek",
+    "author": "Rick Riordan",
+    "series": "Semideuses e Magos",
+    "volume": 1,
+    "publisher": "Intrínseca",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 3.5,
+    "cover": "/images/books/os-herois-do-olimpo-as-cronicas-dos-kane-o-filho-de-sobek.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "os-herois-do-olimpo-a-casa-de-hades",
+    "title": "Os Heróis do Olimpo - A Casa de Hades",
+    "author": "Rick Riordan",
+    "series": "Os Heróis do Olimpo",
+    "volume": 4,
+    "publisher": "Intrínseca",
+    "pages": 496,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.5,
+    "cover": "/images/books/os-herois-do-olimpo-a-casa-de-hades.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "os-herois-do-olimpo-a-marca-de-atena",
+    "title": "Os Heróis do Olimpo - A Marca de Atena",
+    "author": "Rick Riordan",
+    "series": "Os Heróis do Olimpo",
+    "volume": 3,
+    "publisher": "Intrínseca",
+    "pages": 480,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 3.5,
+    "cover": "/images/books/os-herois-do-olimpo-a-marca-de-atena.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "os-herois-do-olimpo-o-filho-de-netuno",
+    "title": "Os Heróis do Olimpo - O Filho de Netuno",
+    "author": "Rick Riordan",
+    "series": "Os Heróis do Olimpo",
+    "volume": 2,
+    "publisher": "Intrínseca",
+    "pages": 432,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 5.0,
+    "cover": "/images/books/os-herois-do-olimpo-o-filho-de-netuno.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "os-herois-do-olimpo-o-heroi-perdido",
+    "title": "Os Heróis do Olimpo - O Herói Perdido",
+    "author": "Rick Riordan",
+    "series": "Os Heróis do Olimpo",
+    "volume": 1,
+    "publisher": "Intrínseca",
+    "pages": 440,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.0,
+    "cover": "/images/books/os-herois-do-olimpo-o-heroi-perdido.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "os-herois-do-olimpo-o-sangue-do-olimpo",
+    "title": "Os Heróis do Olimpo - O Sangue do Olimpo",
+    "author": "Rick Riordan",
+    "series": "Os Heróis do Olimpo",
+    "volume": 5,
+    "publisher": "Intrínseca",
+    "pages": 432,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.0,
+    "cover": "/images/books/os-herois-do-olimpo-o-sangue-do-olimpo.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "os-herois-do-olimpo-os-diarios-do-semideus",
+    "title": "Os Heróis do Olimpo - Os Diários do Semideus",
+    "author": "Rick Riordan",
+    "series": "Os Heróis do Olimpo",
+    "publisher": "Intrínseca",
+    "pages": 296,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 3.0,
+    "cover": "/images/books/os-herois-do-olimpo-os-diarios-do-semideus.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      }
+    ]
+  },
+  {
+    "id": "percy-jackson-os-olimpianos-a-furia-da-deusa-triplice",
+    "title": "Percy Jackson & Os Olimpianos - A Fúria da Deusa Tríplice",
+    "author": "Rick Riordan",
+    "series": "Percy Jackson e os Olimpianos",
+    "volume": 7,
+    "publisher": "Intrínseca",
+    "pages": 320,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.0,
+    "cover": "/images/books/percy-jackson-os-olimpianos-a-furia-da-deusa-triplice.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "percy-jackson-os-olimpianos-o-calice-dos-deuses",
+    "title": "Percy Jackson & Os Olimpianos - O Cálice dos Deuses",
+    "author": "Rick Riordan",
+    "series": "Percy Jackson e os Olimpianos",
+    "volume": 6,
+    "publisher": "Intrínseca",
+    "pages": 272,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.0,
+    "cover": "/images/books/percy-jackson-os-olimpianos-o-calice-dos-deuses.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "percy-jackson-os-olimpianos-os-arquivos-dos-semideuses",
+    "title": "Percy Jackson & Os Olimpianos - Os Arquivos dos Semideuses",
+    "author": "Rick Riordan",
+    "series": "Percy Jackson e os Olimpianos",
+    "publisher": "Intrínseca",
+    "pages": 168,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 3.5,
+    "cover": "/images/books/percy-jackson-os-olimpianos-os-arquivos-dos-semideuses.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "percy-jackson-os-olimpianos-i-o-ladrao-de-raios",
+    "title": "Percy Jackson & Os Olimpianos I - O Ladrão de Raios",
+    "author": "Rick Riordan",
+    "series": "Percy Jackson e os Olimpianos",
+    "volume": 1,
+    "publisher": "Intrínseca",
+    "pages": 400,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 5.0,
+    "cover": "/images/books/percy-jackson-os-olimpianos-i-o-ladrao-de-raios.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "percy-jackson-os-olimpianos-ii-o-mar-de-monstros",
+    "title": "Percy Jackson & Os Olimpianos II - O Mar de Monstros",
+    "author": "Rick Riordan",
+    "series": "Percy Jackson e os Olimpianos",
+    "volume": 2,
+    "publisher": "Intrínseca",
+    "pages": 304,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.5,
+    "cover": "/images/books/percy-jackson-os-olimpianos-ii-o-mar-de-monstros.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "percy-jackson-os-olimpianos-iii-a-maldicao-do-tita",
+    "title": "Percy Jackson & Os Olimpianos III - A Maldição do Titã",
+    "author": "Rick Riordan",
+    "series": "Percy Jackson e os Olimpianos",
+    "volume": 3,
+    "publisher": "Intrínseca",
+    "pages": 336,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.5,
+    "cover": "/images/books/percy-jackson-os-olimpianos-iii-a-maldicao-do-tita.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "percy-jackson-os-olimpianos-iv-a-batalha-do-labirinto",
+    "title": "Percy Jackson & Os Olimpianos IV - A Batalha do Labirinto",
+    "author": "Rick Riordan",
+    "series": "Percy Jackson e os Olimpianos",
+    "volume": 4,
+    "publisher": "Intrínseca",
+    "pages": 392,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.5,
+    "cover": "/images/books/percy-jackson-os-olimpianos-iv-a-batalha-do-labirinto.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "percy-jackson-os-olimpianos-v-o-ultimo-olimpiano",
+    "title": "Percy Jackson & Os Olimpianos V - O Último Olimpiano",
+    "author": "Rick Riordan",
+    "series": "Percy Jackson e os Olimpianos",
+    "volume": 5,
+    "publisher": "Intrínseca",
+    "pages": 384,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 5.0,
+    "cover": "/images/books/percy-jackson-os-olimpianos-v-o-ultimo-olimpiano.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "percy-jackson-e-a-cantora-de-apolo",
+    "title": "Percy Jackson e a Cantora de Apolo",
+    "author": "Rick Riordan",
+    "series": "Percy Jackson e os Olimpianos",
+    "publisher": "Intrínseca",
+    "pages": 30,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 3.0,
+    "cover": "/images/books/percy-jackson-e-a-cantora-de-apolo.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      }
+    ]
+  },
+  {
+    "id": "percy-jackson-e-os-deuses-gregos",
+    "title": "Percy Jackson e os Deuses Gregos",
+    "author": "Rick Riordan",
+    "series": "Percy Jackson e os Olimpianos",
+    "publisher": "Intrínseca",
+    "pages": 336,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 3.0,
+    "cover": "/images/books/percy-jackson-e-os-deuses-gregos.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      }
+    ]
+  },
+  {
+    "id": "percy-jackson-e-os-herois-gregos",
+    "title": "Percy Jackson e os Heróis Gregos",
+    "author": "Rick Riordan",
+    "series": "Percy Jackson e os Olimpianos",
+    "publisher": "Intrínseca",
+    "pages": 336,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 3.0,
+    "cover": "/images/books/percy-jackson-e-os-herois-gregos.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      }
+    ]
+  },
+  {
+    "id": "rangers-ordem-dos-arqueiros-cerco-a-macindaw",
+    "title": "Rangers Ordem dos Arqueiros - Cerco a Macindaw",
+    "author": "John Flanagan",
+    "series": "Rangers Ordem dos Arqueiros",
+    "volume": 6,
+    "publisher": "Fundamento",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.0,
+    "cover": "/images/books/rangers-ordem-dos-arqueiros-cerco-a-macindaw.webp",
+    "formats": [
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "rangers-ordem-dos-arqueiros-feiticeiro-do-norte",
+    "title": "Rangers Ordem dos Arqueiros - Feiticeiro do Norte",
+    "author": "John Flanagan",
+    "series": "Rangers Ordem dos Arqueiros",
+    "volume": 5,
+    "publisher": "Fundamento",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.0,
+    "cover": "/images/books/rangers-ordem-dos-arqueiros-feiticeiro-do-norte.webp",
+    "formats": [
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "rangers-ordem-dos-arqueiros-folha-de-carvalho",
+    "title": "Rangers Ordem dos Arqueiros - Folha de Carvalho",
+    "author": "John Flanagan",
+    "series": "Rangers Ordem dos Arqueiros",
+    "volume": 4,
+    "publisher": "Fundamento",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.0,
+    "cover": "/images/books/rangers-ordem-dos-arqueiros-folha-de-carvalho.webp",
+    "formats": [
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "rangers-ordem-dos-arqueiros-halt-em-perigo",
+    "title": "Rangers Ordem dos Arqueiros - Halt em Perigo",
+    "author": "John Flanagan",
+    "series": "Rangers Ordem dos Arqueiros",
+    "volume": 9,
+    "publisher": "Fundamento",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.0,
+    "cover": "/images/books/rangers-ordem-dos-arqueiros-halt-em-perigo.webp",
+    "formats": [
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "rangers-ordem-dos-arqueiros-imperador-de-nihon-ja",
+    "title": "Rangers Ordem dos Arqueiros - Imperador de Nihon-ja",
+    "author": "John Flanagan",
+    "series": "Rangers Ordem dos Arqueiros",
+    "volume": 10,
+    "publisher": "Fundamento",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.0,
+    "cover": "/images/books/rangers-ordem-dos-arqueiros-imperador-de-nihon-ja.webp",
+    "formats": [
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "rangers-ordem-dos-arqueiros-ponte-em-chamas",
+    "title": "Rangers Ordem dos Arqueiros - Ponte em Chamas",
+    "author": "John Flanagan",
+    "series": "Rangers Ordem dos Arqueiros",
+    "volume": 2,
+    "publisher": "Fundamento",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.5,
+    "cover": "/images/books/rangers-ordem-dos-arqueiros-ponte-em-chamas.webp",
+    "formats": [
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "rangers-ordem-dos-arqueiros-reis-de-clonmel",
+    "title": "Rangers Ordem dos Arqueiros - Reis de Clonmel",
+    "author": "John Flanagan",
+    "series": "Rangers Ordem dos Arqueiros",
+    "volume": 8,
+    "publisher": "Fundamento",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.0,
+    "cover": "/images/books/rangers-ordem-dos-arqueiros-reis-de-clonmel.webp",
+    "formats": [
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "rangers-ordem-dos-arqueiros-resgate-de-erak",
+    "title": "Rangers Ordem dos Arqueiros - Resgate de Erak",
+    "author": "John Flanagan",
+    "series": "Rangers Ordem dos Arqueiros",
+    "volume": 7,
+    "publisher": "Fundamento",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 3.5,
+    "cover": "/images/books/rangers-ordem-dos-arqueiros-resgate-de-erak.webp",
+    "formats": [
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "rangers-ordem-dos-arqueiros-ruinas-de-gorlan",
+    "title": "Rangers Ordem dos Arqueiros - Ruínas de Gorlan",
+    "author": "John Flanagan",
+    "series": "Rangers Ordem dos Arqueiros",
+    "volume": 1,
+    "publisher": "Fundamento",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 5.0,
+    "cover": "/images/books/rangers-ordem-dos-arqueiros-ruinas-de-gorlan.webp",
+    "formats": [
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "rangers-ordem-dos-arqueiros-terra-do-gelo",
+    "title": "Rangers Ordem dos Arqueiros - Terra do Gelo",
+    "author": "John Flanagan",
+    "series": "Rangers Ordem dos Arqueiros",
+    "volume": 3,
+    "publisher": "Fundamento",
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 4.0,
+    "cover": "/images/books/rangers-ordem-dos-arqueiros-terra-do-gelo.webp",
+    "formats": [
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
+      }
+    ]
+  },
+  {
+    "id": "semideuses-e-monstros",
+    "title": "Semideuses e Monstros",
+    "author": "Rick Riordan",
+    "series": "Percy Jackson e os Olimpianos",
+    "publisher": "Intrínseca",
+    "pages": 272,
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
+    "rating": 3.0,
+    "cover": "/images/books/semideuses-e-monstros.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
+      }
+    ]
+  },
+  {
+    "id": "sherlock-holmes-volume-1",
+    "title": "Sherlock Holmes Volume 1",
+    "author": "Arthur Conan Doyle",
+    "series": "Sherlock Holmes",
+    "volume": 1,
+    "publisher": "HarperCollins",
+    "pages": 512,
+    "genres": [
+      "Mystery",
+      "Classic"
+    ],
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2019
+      }
+    ]
+  },
+  {
+    "id": "sherlock-holmes-volume-2",
+    "title": "Sherlock Holmes Volume 2",
+    "author": "Arthur Conan Doyle",
+    "series": "Sherlock Holmes",
+    "volume": 2,
+    "publisher": "HarperCollins",
+    "pages": 400,
+    "genres": [
+      "Mystery",
+      "Classic"
+    ],
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "ToRead",
+        "finishedMonth": null,
+        "finishedYear": null
+      }
+    ]
+  },
+  {
+    "id": "tudo-que-seus-pais-nao-te-ensinaram-mas-voce-deveria-saber",
+    "title": "Tudo que seus pais não te ensinaram: Mas você deveria saber",
+    "author": "Edson Castro",
+    "publisher": "Maquinaria Editorial",
+    "pages": 288,
+    "genres": [
+      "SelfHelp",
+      "Nonfiction"
+    ],
+    "rating": 5.0,
+    "cover": "/images/books/tudo-que-seus-pais-nao-te-ensinaram-mas-voce-deveria-saber.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2025
+      }
+    ]
+  },
+  {
+    "id": "viagem-ao-centro-da-terra",
+    "title": "Viagem ao Centro da Terra",
+    "author": "Júlio Verne",
+    "publisher": "Livrarias Família Cristã",
+    "pages": 324,
+    "genres": [
+      "Adventure",
+      "ScienceFiction",
+      "Classic"
+    ],
+    "rating": 4.0,
+    "cover": "/images/books/viagem-ao-centro-da-terra.webp",
+    "formats": [
+      {
+        "format": "Physical",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2021
+      }
+    ]
+  }
+]

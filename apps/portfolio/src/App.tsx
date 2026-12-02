@@ -1,0 +1,34 @@
+import { Footer } from './components/layout/Footer'
+import { Header } from './components/layout/Header'
+import { About } from './components/sections/About'
+import { BeyondCode } from './components/sections/BeyondCode'
+import { Contact } from './components/sections/Contact'
+import { Education } from './components/sections/Education'
+import { Hero } from './components/sections/Hero'
+import { WorkArea } from './components/sections/WorkArea'
+import { Toaster } from './components/ui/sonner'
+import { UIProvider } from '@personal/shared/components/ui-provider'
+
+export default function App() {
+  return (
+    <UIProvider look="square">
+      <a
+        href="#conteudo"
+        className="sr-only z-50 bg-surface px-4 py-2 text-sm text-ink focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
+      >
+        Pular para o conteúdo
+      </a>
+      <Header />
+      <main id="conteudo" className="mx-auto max-w-6xl px-4 md:px-8">
+        <Hero />
+        <About />
+        <WorkArea />
+        <Education />
+        <BeyondCode />
+        <Contact />
+      </main>
+      <Footer />
+      <Toaster />
+    </UIProvider>
+  )
+}

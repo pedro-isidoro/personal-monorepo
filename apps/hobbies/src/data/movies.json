@@ -1,0 +1,1706 @@
+[
+  {
+    "id": "movie-1359",
+    "kind": "filme",
+    "title": "Psicopata Americano",
+    "year": 2000,
+    "tmdbId": 1359,
+    "listOrder": 1
+  },
+  {
+    "id": "movie-299534",
+    "kind": "filme",
+    "title": "Vingadores: Ultimato",
+    "year": 2019,
+    "tmdbId": 299534,
+    "listOrder": 2
+  },
+  {
+    "id": "movie-299536",
+    "kind": "filme",
+    "title": "Vingadores: Guerra Infinita",
+    "year": 2018,
+    "tmdbId": 299536,
+    "listOrder": 3
+  },
+  {
+    "id": "movie-4011",
+    "kind": "filme",
+    "title": "Os Fantasmas se Divertem",
+    "year": 1988,
+    "tmdbId": 4011,
+    "listOrder": 4
+  },
+  {
+    "id": "movie-6978",
+    "kind": "filme",
+    "title": "Os Aventureiros do Bairro Proibido",
+    "year": 1986,
+    "tmdbId": 6978,
+    "listOrder": 5
+  },
+  {
+    "id": "movie-420821",
+    "kind": "filme",
+    "title": "Tico e Teco: Defensores da Lei",
+    "year": 2022,
+    "tmdbId": 420821,
+    "listOrder": 6
+  },
+  {
+    "id": "movie-533535",
+    "kind": "filme",
+    "title": "Deadpool & Wolverine",
+    "year": 2024,
+    "tmdbId": 533535,
+    "listOrder": 7
+  },
+  {
+    "id": "movie-383498",
+    "kind": "filme",
+    "title": "Deadpool 2",
+    "year": 2018,
+    "tmdbId": 383498,
+    "listOrder": 8
+  },
+  {
+    "id": "movie-558144",
+    "kind": "filme",
+    "title": "No Good Dead",
+    "year": 2017,
+    "tmdbId": 558144,
+    "listOrder": 9
+  },
+  {
+    "id": "movie-277217",
+    "kind": "filme",
+    "title": "Descendentes",
+    "year": 2015,
+    "tmdbId": 277217,
+    "listOrder": 10
+  },
+  {
+    "id": "movie-550",
+    "kind": "filme",
+    "title": "Clube da Luta",
+    "year": 1999,
+    "tmdbId": 550,
+    "listOrder": 11
+  },
+  {
+    "id": "movie-419430",
+    "kind": "filme",
+    "title": "Corra!",
+    "year": 2017,
+    "tmdbId": 419430,
+    "listOrder": 12
+  },
+  {
+    "id": "movie-118340",
+    "kind": "filme",
+    "title": "Guardiões da Galáxia",
+    "year": 2014,
+    "tmdbId": 118340,
+    "listOrder": 13
+  },
+  {
+    "id": "movie-283995",
+    "kind": "filme",
+    "title": "Guardiões da Galáxia - Vol. 2",
+    "year": 2017,
+    "tmdbId": 283995,
+    "listOrder": 14
+  },
+  {
+    "id": "movie-447365",
+    "kind": "filme",
+    "title": "Guardiões da Galáxia: Vol. 3",
+    "year": 2023,
+    "tmdbId": 447365,
+    "listOrder": 15
+  },
+  {
+    "id": "movie-673",
+    "kind": "filme",
+    "title": "Harry Potter e o Prisioneiro de Azkaban",
+    "year": 2004,
+    "tmdbId": 673,
+    "listOrder": 16
+  },
+  {
+    "id": "movie-493922",
+    "kind": "filme",
+    "title": "Hereditário",
+    "year": 2018,
+    "tmdbId": 493922,
+    "listOrder": 17
+  },
+  {
+    "id": "movie-10947",
+    "kind": "filme",
+    "title": "High School Musical",
+    "year": 2006,
+    "tmdbId": 10947,
+    "listOrder": 18
+  },
+  {
+    "id": "movie-13649",
+    "kind": "filme",
+    "title": "High School Musical 2",
+    "year": 2007,
+    "tmdbId": 13649,
+    "listOrder": 19
+  },
+  {
+    "id": "movie-11887",
+    "kind": "filme",
+    "title": "High School Musical 3: Ano da Formatura",
+    "year": 2008,
+    "tmdbId": 11887,
+    "listOrder": 20
+  },
+  {
+    "id": "movie-771",
+    "kind": "filme",
+    "title": "Esqueceram de Mim",
+    "year": 1990,
+    "tmdbId": 771,
+    "listOrder": 21
+  },
+  {
+    "id": "movie-8871",
+    "kind": "filme",
+    "title": "O Grinch",
+    "year": 2000,
+    "tmdbId": 8871,
+    "listOrder": 22
+  },
+  {
+    "id": "movie-27205",
+    "kind": "filme",
+    "title": "A Origem",
+    "year": 2010,
+    "tmdbId": 27205,
+    "listOrder": 23
+  },
+  {
+    "id": "movie-16869",
+    "kind": "filme",
+    "title": "Bastardos Inglórios",
+    "year": 2009,
+    "tmdbId": 16869,
+    "listOrder": 24
+  },
+  {
+    "id": "movie-1726",
+    "kind": "filme",
+    "title": "Homem de Ferro",
+    "year": 2008,
+    "tmdbId": 1726,
+    "listOrder": 25
+  },
+  {
+    "id": "movie-475557",
+    "kind": "filme",
+    "title": "Coringa",
+    "year": 2019,
+    "tmdbId": 475557,
+    "listOrder": 26
+  },
+  {
+    "id": "movie-8844",
+    "kind": "filme",
+    "title": "Jumanji",
+    "year": 1996,
+    "tmdbId": 8844,
+    "listOrder": 27
+  },
+  {
+    "id": "movie-329",
+    "kind": "filme",
+    "title": "Jurassic Park: O Parque dos Dinossauros",
+    "year": 1993,
+    "tmdbId": 329,
+    "listOrder": 28
+  },
+  {
+    "id": "movie-263115",
+    "kind": "filme",
+    "title": "Logan",
+    "year": 2017,
+    "tmdbId": 263115,
+    "listOrder": 29
+  },
+  {
+    "id": "movie-10715",
+    "kind": "filme",
+    "title": "Looney Tunes: De Volta à Ação",
+    "year": 2003,
+    "tmdbId": 10715,
+    "listOrder": 30
+  },
+  {
+    "id": "movie-76341",
+    "kind": "filme",
+    "title": "Mad Max: Estrada da Fúria",
+    "year": 2015,
+    "tmdbId": 76341,
+    "listOrder": 31
+  },
+  {
+    "id": "movie-10830",
+    "kind": "filme",
+    "title": "Matilda",
+    "year": 1997,
+    "tmdbId": 10830,
+    "listOrder": 32
+  },
+  {
+    "id": "movie-296096",
+    "kind": "filme",
+    "title": "Como Eu Era Antes de Você",
+    "year": 2016,
+    "tmdbId": 296096,
+    "listOrder": 33
+  },
+  {
+    "id": "movie-9312",
+    "kind": "filme",
+    "title": "Mortal Kombat",
+    "year": 1995,
+    "tmdbId": 9312,
+    "listOrder": 34
+  },
+  {
+    "id": "movie-392044",
+    "kind": "filme",
+    "title": "Assassinato no Expresso do Oriente",
+    "year": 2017,
+    "tmdbId": 392044,
+    "listOrder": 35
+  },
+  {
+    "id": "movie-68726",
+    "kind": "filme",
+    "title": "Círculo de Fogo",
+    "year": 2013,
+    "tmdbId": 68726,
+    "listOrder": 36
+  },
+  {
+    "id": "movie-666277",
+    "kind": "filme",
+    "title": "Vidas Passadas",
+    "year": 2024,
+    "tmdbId": 666277,
+    "listOrder": 37
+  },
+  {
+    "id": "movie-22",
+    "kind": "filme",
+    "title": "Piratas do Caribe: A Maldição do Pérola Negra",
+    "year": 2003,
+    "tmdbId": 22,
+    "listOrder": 38
+  },
+  {
+    "id": "movie-39254",
+    "kind": "filme",
+    "title": "Gigantes de Aço",
+    "year": 2011,
+    "tmdbId": 39254,
+    "listOrder": 39
+  },
+  {
+    "id": "movie-9637",
+    "kind": "filme",
+    "title": "Scooby-Doo: O Filme",
+    "year": 2002,
+    "tmdbId": 9637,
+    "listOrder": 40
+  },
+  {
+    "id": "movie-646385",
+    "kind": "filme",
+    "title": "Pânico",
+    "year": 2022,
+    "tmdbId": 646385,
+    "listOrder": 41
+  },
+  {
+    "id": "movie-4232",
+    "kind": "filme",
+    "title": "Pânico",
+    "year": 1997,
+    "tmdbId": 4232,
+    "listOrder": 42
+  },
+  {
+    "id": "movie-2668",
+    "kind": "filme",
+    "title": "A Lenda do Cavaleiro Sem Cabeça",
+    "year": 2000,
+    "tmdbId": 2668,
+    "listOrder": 43
+  },
+  {
+    "id": "movie-11551",
+    "kind": "filme",
+    "title": "Pequenos Guerreiros",
+    "year": 1998,
+    "tmdbId": 11551,
+    "listOrder": 44
+  },
+  {
+    "id": "movie-882598",
+    "kind": "filme",
+    "title": "Sorria",
+    "year": 2022,
+    "tmdbId": 882598,
+    "listOrder": 45
+  },
+  {
+    "id": "movie-558",
+    "kind": "filme",
+    "title": "Homem-Aranha 2",
+    "year": 2004,
+    "tmdbId": 558,
+    "listOrder": 46
+  },
+  {
+    "id": "movie-9488",
+    "kind": "filme",
+    "title": "Pequenos Espiões 2: A Ilha dos Sonhos Perdidos",
+    "year": 2002,
+    "tmdbId": 9488,
+    "listOrder": 47
+  },
+  {
+    "id": "movie-2108",
+    "kind": "filme",
+    "title": "Clube dos Cinco",
+    "year": 1985,
+    "tmdbId": 2108,
+    "listOrder": 48
+  },
+  {
+    "id": "movie-138843",
+    "kind": "filme",
+    "title": "Invocação do Mal",
+    "year": 2013,
+    "tmdbId": 138843,
+    "listOrder": 49
+  },
+  {
+    "id": "movie-155",
+    "kind": "filme",
+    "title": "Batman: O Cavaleiro das Trevas",
+    "year": 2008,
+    "tmdbId": 155,
+    "listOrder": 50
+  },
+  {
+    "id": "movie-9615",
+    "kind": "filme",
+    "title": "Velozes e Furiosos: Desafio em Tóquio",
+    "year": 2006,
+    "tmdbId": 9615,
+    "listOrder": 51
+  },
+  {
+    "id": "movie-45243",
+    "kind": "filme",
+    "title": "Se Beber, Não Case! Parte II",
+    "year": 2011,
+    "tmdbId": 45243,
+    "listOrder": 52
+  },
+  {
+    "id": "movie-273248",
+    "kind": "filme",
+    "title": "Os Oito Odiados",
+    "year": 2016,
+    "tmdbId": 273248,
+    "listOrder": 53
+  },
+  {
+    "id": "movie-603",
+    "kind": "filme",
+    "title": "Matrix",
+    "year": 1999,
+    "tmdbId": 603,
+    "listOrder": 54
+  },
+  {
+    "id": "movie-745",
+    "kind": "filme",
+    "title": "O Sexto Sentido",
+    "year": 1999,
+    "tmdbId": 745,
+    "listOrder": 55
+  },
+  {
+    "id": "movie-436969",
+    "kind": "filme",
+    "title": "O Esquadrão Suicida",
+    "year": 2021,
+    "tmdbId": 436969,
+    "listOrder": 56
+  },
+  {
+    "id": "movie-1091",
+    "kind": "filme",
+    "title": "O Enigma de Outro Mundo",
+    "year": 1983,
+    "tmdbId": 1091,
+    "listOrder": 57
+  },
+  {
+    "id": "movie-1273",
+    "kind": "filme",
+    "title": "As Tartarugas Ninja: O Retorno",
+    "year": 2007,
+    "tmdbId": 1273,
+    "listOrder": 58
+  },
+  {
+    "id": "movie-1858",
+    "kind": "filme",
+    "title": "Transformers",
+    "year": 2007,
+    "tmdbId": 1858,
+    "listOrder": 59
+  },
+  {
+    "id": "movie-7446",
+    "kind": "filme",
+    "title": "Trovão Tropical",
+    "year": 2008,
+    "tmdbId": 7446,
+    "listOrder": 60
+  },
+  {
+    "id": "movie-458723",
+    "kind": "filme",
+    "title": "Nós",
+    "year": 2019,
+    "tmdbId": 458723,
+    "listOrder": 61
+  },
+  {
+    "id": "movie-752",
+    "kind": "filme",
+    "title": "V de Vingança",
+    "year": 2006,
+    "tmdbId": 752,
+    "listOrder": 62
+  },
+  {
+    "id": "movie-246741",
+    "kind": "filme",
+    "title": "O Que Fazemos nas Sombras",
+    "year": 2014,
+    "tmdbId": 246741,
+    "listOrder": 63
+  },
+  {
+    "id": "movie-856",
+    "kind": "filme",
+    "title": "Uma Cilada para Roger Rabbit",
+    "year": 1988,
+    "tmdbId": 856,
+    "listOrder": 64
+  },
+  {
+    "id": "movie-11199",
+    "kind": "filme",
+    "title": "Motoqueiros Selvagens",
+    "year": 2007,
+    "tmdbId": 11199,
+    "listOrder": 65
+  },
+  {
+    "id": "movie-36657",
+    "kind": "filme",
+    "title": "X-Men: O Filme",
+    "year": 2000,
+    "tmdbId": 36657,
+    "listOrder": 66
+  },
+  {
+    "id": "movie-49538",
+    "kind": "filme",
+    "title": "X-Men: Primeira Classe",
+    "year": 2011,
+    "tmdbId": 49538,
+    "listOrder": 67
+  },
+  {
+    "id": "movie-6795",
+    "kind": "filme",
+    "title": "Zathura: Uma Aventura Espacial",
+    "year": 2006,
+    "tmdbId": 6795,
+    "listOrder": 68
+  },
+  {
+    "id": "movie-19908",
+    "kind": "filme",
+    "title": "Zumbilândia",
+    "year": 2009,
+    "tmdbId": 19908,
+    "listOrder": 69
+  },
+  {
+    "id": "movie-496243",
+    "kind": "filme",
+    "title": "Parasita",
+    "year": 2019,
+    "tmdbId": 496243,
+    "listOrder": 70
+  },
+  {
+    "id": "movie-149",
+    "kind": "animacao",
+    "title": "Akira",
+    "year": 1988,
+    "tmdbId": 149,
+    "listOrder": 1
+  },
+  {
+    "id": "movie-812",
+    "kind": "animacao",
+    "title": "Aladdin",
+    "year": 1993,
+    "tmdbId": 812,
+    "listOrder": 2
+  },
+  {
+    "id": "movie-6477",
+    "kind": "animacao",
+    "title": "Alvin e os Esquilos",
+    "year": 2008,
+    "tmdbId": 6477,
+    "listOrder": 3
+  },
+  {
+    "id": "movie-55301",
+    "kind": "animacao",
+    "title": "Alvin e os Esquilos 3",
+    "year": 2012,
+    "tmdbId": 55301,
+    "listOrder": 4
+  },
+  {
+    "id": "movie-9992",
+    "kind": "animacao",
+    "title": "Arthur e os Minimoys",
+    "year": 2007,
+    "tmdbId": 9992,
+    "listOrder": 5
+  },
+  {
+    "id": "movie-16577",
+    "kind": "animacao",
+    "title": "Astro Boy",
+    "year": 2011,
+    "tmdbId": 16577,
+    "listOrder": 6
+  },
+  {
+    "id": "movie-10865",
+    "kind": "animacao",
+    "title": "Atlantis: O Reino Perdido",
+    "year": 2001,
+    "tmdbId": 10865,
+    "listOrder": 7
+  },
+  {
+    "id": "movie-9907",
+    "kind": "animacao",
+    "title": "O Segredo dos Animais",
+    "year": 2006,
+    "tmdbId": 9907,
+    "listOrder": 8
+  },
+  {
+    "id": "movie-14919",
+    "kind": "animacao",
+    "title": "Batman: A Máscara do Fantasma",
+    "year": 1993,
+    "tmdbId": 14919,
+    "listOrder": 9
+  },
+  {
+    "id": "movie-10020",
+    "kind": "animacao",
+    "title": "A Bela e a Fera",
+    "year": 1991,
+    "tmdbId": 10020,
+    "listOrder": 10
+  },
+  {
+    "id": "movie-920",
+    "kind": "animacao",
+    "title": "Carros",
+    "year": 2006,
+    "tmdbId": 920,
+    "listOrder": 11
+  },
+  {
+    "id": "movie-354912",
+    "kind": "animacao",
+    "title": "Viva: A Vida é Uma Festa",
+    "year": 2018,
+    "tmdbId": 354912,
+    "listOrder": 12
+  },
+  {
+    "id": "movie-20352",
+    "kind": "animacao",
+    "title": "Meu Malvado Favorito",
+    "year": 2010,
+    "tmdbId": 20352,
+    "listOrder": 13
+  },
+  {
+    "id": "movie-12",
+    "kind": "animacao",
+    "title": "Procurando Nemo",
+    "year": 2003,
+    "tmdbId": 12,
+    "listOrder": 14
+  },
+  {
+    "id": "movie-11619",
+    "kind": "animacao",
+    "title": "Por Água Abaixo",
+    "year": 2006,
+    "tmdbId": 11619,
+    "listOrder": 15
+  },
+  {
+    "id": "movie-11970",
+    "kind": "animacao",
+    "title": "Hércules",
+    "year": 1997,
+    "tmdbId": 11970,
+    "listOrder": 16
+  },
+  {
+    "id": "movie-12609",
+    "kind": "animacao",
+    "title": "Mamãe, Virei Um Peixe!",
+    "year": 2001,
+    "tmdbId": 12609,
+    "listOrder": 17
+  },
+  {
+    "id": "movie-10191",
+    "kind": "animacao",
+    "title": "Como Treinar o Seu Dragão",
+    "year": 2010,
+    "tmdbId": 10191,
+    "listOrder": 18
+  },
+  {
+    "id": "movie-82702",
+    "kind": "animacao",
+    "title": "Como Treinar o seu Dragão 2",
+    "year": 2014,
+    "tmdbId": 82702,
+    "listOrder": 19
+  },
+  {
+    "id": "movie-166428",
+    "kind": "animacao",
+    "title": "Como Treinar o Seu Dragão 3",
+    "year": 2019,
+    "tmdbId": 166428,
+    "listOrder": 20
+  },
+  {
+    "id": "movie-260513",
+    "kind": "animacao",
+    "title": "Os Incríveis 2",
+    "year": 2018,
+    "tmdbId": 260513,
+    "listOrder": 21
+  },
+  {
+    "id": "movie-150540",
+    "kind": "animacao",
+    "title": "Divertida Mente",
+    "year": 2015,
+    "tmdbId": 150540,
+    "listOrder": 22
+  },
+  {
+    "id": "movie-12589",
+    "kind": "animacao",
+    "title": "Jimmy Neutron: O Menino Gênio",
+    "year": 2002,
+    "tmdbId": 12589,
+    "listOrder": 23
+  },
+  {
+    "id": "movie-13417",
+    "kind": "animacao",
+    "title": "A Nova Onda do Kronk",
+    "year": 2005,
+    "tmdbId": 13417,
+    "listOrder": 24
+  },
+  {
+    "id": "movie-9502",
+    "kind": "animacao",
+    "title": "Kung Fu Panda",
+    "year": 2008,
+    "tmdbId": 9502,
+    "listOrder": 25
+  },
+  {
+    "id": "movie-49444",
+    "kind": "animacao",
+    "title": "Kung Fu Panda 2",
+    "year": 2011,
+    "tmdbId": 49444,
+    "listOrder": 26
+  },
+  {
+    "id": "movie-140300",
+    "kind": "animacao",
+    "title": "Kung Fu Panda 3",
+    "year": 2016,
+    "tmdbId": 140300,
+    "listOrder": 27
+  },
+  {
+    "id": "movie-11544",
+    "kind": "animacao",
+    "title": "Lilo & Stitch",
+    "year": 2002,
+    "tmdbId": 11544,
+    "listOrder": 28
+  },
+  {
+    "id": "movie-953",
+    "kind": "animacao",
+    "title": "Madagascar",
+    "year": 2005,
+    "tmdbId": 953,
+    "listOrder": 29
+  },
+  {
+    "id": "movie-1267",
+    "kind": "animacao",
+    "title": "A Família do Futuro",
+    "year": 2007,
+    "tmdbId": 1267,
+    "listOrder": 30
+  },
+  {
+    "id": "movie-9297",
+    "kind": "animacao",
+    "title": "A Casa Monstro",
+    "year": 2006,
+    "tmdbId": 9297,
+    "listOrder": 31
+  },
+  {
+    "id": "movie-62211",
+    "kind": "animacao",
+    "title": "Universidade Monstros",
+    "year": 2013,
+    "tmdbId": 62211,
+    "listOrder": 32
+  },
+  {
+    "id": "movie-585",
+    "kind": "animacao",
+    "title": "Monstros S.A.",
+    "year": 2001,
+    "tmdbId": 585,
+    "listOrder": 33
+  },
+  {
+    "id": "movie-10674",
+    "kind": "animacao",
+    "title": "Mulan",
+    "year": 1998,
+    "tmdbId": 10674,
+    "listOrder": 34
+  },
+  {
+    "id": "movie-7484",
+    "kind": "animacao",
+    "title": "O Bicho Vai Pegar",
+    "year": 2006,
+    "tmdbId": 7484,
+    "listOrder": 35
+  },
+  {
+    "id": "movie-417859",
+    "kind": "animacao",
+    "title": "Gato de Botas",
+    "year": 2011,
+    "tmdbId": 417859,
+    "listOrder": 36
+  },
+  {
+    "id": "movie-315162",
+    "kind": "animacao",
+    "title": "Gato de Botas 2: O Último Pedido",
+    "year": 2023,
+    "tmdbId": 315162,
+    "listOrder": 37
+  },
+  {
+    "id": "movie-46195",
+    "kind": "animacao",
+    "title": "Rio",
+    "year": 2011,
+    "tmdbId": 46195,
+    "listOrder": 38
+  },
+  {
+    "id": "movie-11886",
+    "kind": "animacao",
+    "title": "Robin Hood",
+    "year": 1973,
+    "tmdbId": 11886,
+    "listOrder": 39
+  },
+  {
+    "id": "movie-9928",
+    "kind": "animacao",
+    "title": "Robôs",
+    "year": 2005,
+    "tmdbId": 9928,
+    "listOrder": 40
+  },
+  {
+    "id": "movie-13151",
+    "kind": "animacao",
+    "title": "Scooby-Doo! na Ilha dos Zumbis",
+    "year": 1998,
+    "tmdbId": 13151,
+    "listOrder": 41
+  },
+  {
+    "id": "movie-17681",
+    "kind": "animacao",
+    "title": "Scooby-Doo e a Bruxa Fantasma",
+    "year": 1999,
+    "tmdbId": 17681,
+    "listOrder": 42
+  },
+  {
+    "id": "movie-20558",
+    "kind": "animacao",
+    "title": "Scooby-Doo! em Cadê a minha Múmia",
+    "year": 2005,
+    "tmdbId": 20558,
+    "listOrder": 43
+  },
+  {
+    "id": "movie-13355",
+    "kind": "animacao",
+    "title": "Scooby-Doo! Piratas à Bordo",
+    "year": 2006,
+    "tmdbId": 13355,
+    "listOrder": 44
+  },
+  {
+    "id": "movie-10555",
+    "kind": "animacao",
+    "title": "O Espanta Tubarões",
+    "year": 2004,
+    "tmdbId": 10555,
+    "listOrder": 45
+  },
+  {
+    "id": "movie-808",
+    "kind": "animacao",
+    "title": "Shrek",
+    "year": 2001,
+    "tmdbId": 808,
+    "listOrder": 46
+  },
+  {
+    "id": "movie-14411",
+    "kind": "animacao",
+    "title": "Sinbad - A Lenda dos Sete Mares",
+    "year": 2003,
+    "tmdbId": 14411,
+    "listOrder": 47
+  },
+  {
+    "id": "movie-569094",
+    "kind": "animacao",
+    "title": "Homem-Aranha: Através do Aranhaverso",
+    "year": 2023,
+    "tmdbId": 569094,
+    "listOrder": 48
+  },
+  {
+    "id": "movie-324857",
+    "kind": "animacao",
+    "title": "Homem-Aranha: No Aranhaverso",
+    "year": 2019,
+    "tmdbId": 324857,
+    "listOrder": 49
+  },
+  {
+    "id": "movie-38757",
+    "kind": "animacao",
+    "title": "Enrolados",
+    "year": 2011,
+    "tmdbId": 38757,
+    "listOrder": 50
+  },
+  {
+    "id": "movie-37135",
+    "kind": "animacao",
+    "title": "Tarzan",
+    "year": 1999,
+    "tmdbId": 37135,
+    "listOrder": 51
+  },
+  {
+    "id": "movie-228326",
+    "kind": "animacao",
+    "title": "Festa no Céu",
+    "year": 2014,
+    "tmdbId": 228326,
+    "listOrder": 52
+  },
+  {
+    "id": "movie-11688",
+    "kind": "animacao",
+    "title": "A Nova Onda do Imperador",
+    "year": 2000,
+    "tmdbId": 11688,
+    "listOrder": 53
+  },
+  {
+    "id": "movie-375273",
+    "kind": "animacao",
+    "title": "Os Padrinhos Mágicos: A Caçada dos Padrinhos Mágicos",
+    "year": 2004,
+    "tmdbId": 375273,
+    "listOrder": 54
+  },
+  {
+    "id": "movie-9806",
+    "kind": "animacao",
+    "title": "Os Incríveis",
+    "year": 2004,
+    "tmdbId": 9806,
+    "listOrder": 55
+  },
+  {
+    "id": "movie-10386",
+    "kind": "animacao",
+    "title": "O Gigante de Ferro",
+    "year": 2000,
+    "tmdbId": 10386,
+    "listOrder": 56
+  },
+  {
+    "id": "movie-324849",
+    "kind": "animacao",
+    "title": "Lego Batman: O Filme",
+    "year": 2017,
+    "tmdbId": 324849,
+    "listOrder": 57
+  },
+  {
+    "id": "movie-8587",
+    "kind": "animacao",
+    "title": "O Rei Leão",
+    "year": 1994,
+    "tmdbId": 8587,
+    "listOrder": 58
+  },
+  {
+    "id": "movie-11836",
+    "kind": "animacao",
+    "title": "Bob Esponja: O Filme",
+    "year": 2004,
+    "tmdbId": 11836,
+    "listOrder": 59
+  },
+  {
+    "id": "movie-502356",
+    "kind": "animacao",
+    "title": "Super Mario Bros. O Filme",
+    "year": 2023,
+    "tmdbId": 502356,
+    "listOrder": 60
+  },
+  {
+    "id": "movie-22582",
+    "kind": "animacao",
+    "title": "Tom & Jerry: O Filme",
+    "year": 1993,
+    "tmdbId": 22582,
+    "listOrder": 61
+  },
+  {
+    "id": "movie-862",
+    "kind": "animacao",
+    "title": "Toy Story: Um Mundo de Aventuras",
+    "year": 1996,
+    "tmdbId": 862,
+    "listOrder": 62
+  },
+  {
+    "id": "movie-863",
+    "kind": "animacao",
+    "title": "Toy Story 2",
+    "year": 1999,
+    "tmdbId": 863,
+    "listOrder": 63
+  },
+  {
+    "id": "movie-10193",
+    "kind": "animacao",
+    "title": "Toy Story 3",
+    "year": 2010,
+    "tmdbId": 10193,
+    "listOrder": 64
+  },
+  {
+    "id": "movie-9016",
+    "kind": "animacao",
+    "title": "Planeta do Tesouro",
+    "year": 2003,
+    "tmdbId": 9016,
+    "listOrder": 65
+  },
+  {
+    "id": "movie-51137",
+    "kind": "animacao",
+    "title": "Turma da Mônica em Uma Aventura no Tempo",
+    "year": 2007,
+    "tmdbId": 51137,
+    "listOrder": 66
+  },
+  {
+    "id": "movie-14160",
+    "kind": "animacao",
+    "title": "Up: Altas Aventuras",
+    "year": 2009,
+    "tmdbId": 14160,
+    "listOrder": 67
+  },
+  {
+    "id": "movie-533",
+    "kind": "animacao",
+    "title": "Wallace & Gromit: A Batalha dos Vegetais",
+    "year": 2005,
+    "tmdbId": 533,
+    "listOrder": 68
+  },
+  {
+    "id": "movie-269149",
+    "kind": "animacao",
+    "title": "Zootopia: Essa Cidade é o Bicho",
+    "year": 2016,
+    "tmdbId": 269149,
+    "listOrder": 69
+  },
+  {
+    "id": "movie-810693",
+    "kind": "animacao",
+    "title": "Jujutsu Kaisen 0: O Filme",
+    "year": 2022,
+    "tmdbId": 810693,
+    "listOrder": 70
+  },
+  {
+    "id": "movie-129",
+    "kind": "animacao",
+    "title": "A Viagem de Chihiro",
+    "year": 2003,
+    "tmdbId": 129,
+    "listOrder": 71
+  },
+  {
+    "id": "tv-418",
+    "kind": "serie",
+    "title": "O Pequeno Scooby-Doo",
+    "year": 1988,
+    "tmdbId": 418,
+    "listOrder": 1
+  },
+  {
+    "id": "tv-65294",
+    "kind": "serie",
+    "title": "Lemony Snicket: Desventuras em Série",
+    "year": 2017,
+    "tmdbId": 65294,
+    "listOrder": 2
+  },
+  {
+    "id": "tv-246",
+    "kind": "serie",
+    "title": "Avatar: A Lenda de Aang",
+    "year": 2005,
+    "tmdbId": 246,
+    "listOrder": 3
+  },
+  {
+    "id": "tv-2098",
+    "kind": "serie",
+    "title": "Batman: A Série Animada",
+    "year": 1992,
+    "tmdbId": 2098,
+    "listOrder": 4
+  },
+  {
+    "id": "tv-4686",
+    "kind": "serie",
+    "title": "Ben 10",
+    "year": 2005,
+    "tmdbId": 4686,
+    "listOrder": 5
+  },
+  {
+    "id": "tv-6040",
+    "kind": "serie",
+    "title": "Ben 10: Força Alienígena",
+    "year": 2008,
+    "tmdbId": 6040,
+    "listOrder": 6
+  },
+  {
+    "id": "tv-48891",
+    "kind": "serie",
+    "title": "Brooklyn Nine-Nine: Lei e Desordem",
+    "year": 2013,
+    "tmdbId": 48891,
+    "listOrder": 7
+  },
+  {
+    "id": "tv-35254",
+    "kind": "serie",
+    "title": "Castelo Rá-Tim-Bum",
+    "year": 1994,
+    "tmdbId": 35254,
+    "listOrder": 8
+  },
+  {
+    "id": "tv-2660",
+    "kind": "serie",
+    "title": "KND: A Turma do Bairro",
+    "year": 2002,
+    "tmdbId": 2660,
+    "listOrder": 9
+  },
+  {
+    "id": "tv-4057",
+    "kind": "serie",
+    "title": "Mentes Criminosas",
+    "year": 2005,
+    "tmdbId": 4057,
+    "listOrder": 10
+  },
+  {
+    "id": "tv-70523",
+    "kind": "serie",
+    "title": "Dark",
+    "year": 2017,
+    "tmdbId": 70523,
+    "listOrder": 11
+  },
+  {
+    "id": "tv-13916",
+    "kind": "serie",
+    "title": "Death Note",
+    "year": 2006,
+    "tmdbId": 13916,
+    "listOrder": 12
+  },
+  {
+    "id": "tv-2038",
+    "kind": "serie",
+    "title": "Drake e Josh",
+    "year": 2004,
+    "tmdbId": 2038,
+    "listOrder": 13
+  },
+  {
+    "id": "tv-47",
+    "kind": "serie",
+    "title": "Chaves",
+    "year": 1973,
+    "tmdbId": 47,
+    "listOrder": 14
+  },
+  {
+    "id": "tv-38233",
+    "kind": "serie",
+    "title": "Grachi: Uma Vida de Pura Magia",
+    "year": 2011,
+    "tmdbId": 38233,
+    "listOrder": 15
+  },
+  {
+    "id": "tv-40075",
+    "kind": "serie",
+    "title": "Gravity Falls: Um Verão de Mistérios",
+    "year": 2012,
+    "tmdbId": 40075,
+    "listOrder": 16
+  },
+  {
+    "id": "tv-39351",
+    "kind": "serie",
+    "title": "Grimm: Contos de Terror",
+    "year": 2011,
+    "tmdbId": 39351,
+    "listOrder": 17
+  },
+  {
+    "id": "tv-21500",
+    "kind": "serie",
+    "title": "Hot Wheels Battle Force 5",
+    "year": 2009,
+    "tmdbId": 21500,
+    "listOrder": 18
+  },
+  {
+    "id": "tv-46298",
+    "kind": "serie",
+    "title": "Hunter x Hunter",
+    "year": 2011,
+    "tmdbId": 46298,
+    "listOrder": 19
+  },
+  {
+    "id": "tv-5371",
+    "kind": "serie",
+    "title": "iCarly",
+    "year": 2007,
+    "tmdbId": 5371,
+    "listOrder": 20
+  },
+  {
+    "id": "tv-1618",
+    "kind": "serie",
+    "title": "Liga da Justiça",
+    "year": 2001,
+    "tmdbId": 1618,
+    "listOrder": 21
+  },
+  {
+    "id": "tv-84200",
+    "kind": "serie",
+    "title": "Liga da Justiça Sem Limites",
+    "year": 2004,
+    "tmdbId": 84200,
+    "listOrder": 22
+  },
+  {
+    "id": "tv-32716",
+    "kind": "serie",
+    "title": "Os Guerreiros Wasabi",
+    "year": 2011,
+    "tmdbId": 32716,
+    "listOrder": 23
+  },
+  {
+    "id": "tv-1453",
+    "kind": "serie",
+    "title": "Krypto, o Supercão",
+    "year": 2005,
+    "tmdbId": 1453,
+    "listOrder": 24
+  },
+  {
+    "id": "tv-4028",
+    "kind": "serie",
+    "title": "Legião dos Super Heróis",
+    "year": 2006,
+    "tmdbId": 4028,
+    "listOrder": 25
+  },
+  {
+    "id": "tv-86423",
+    "kind": "serie",
+    "title": "Locke & Key",
+    "year": 2020,
+    "tmdbId": 86423,
+    "listOrder": 26
+  },
+  {
+    "id": "tv-84958",
+    "kind": "serie",
+    "title": "Loki",
+    "year": 2021,
+    "tmdbId": 84958,
+    "listOrder": 27
+  },
+  {
+    "id": "tv-34391",
+    "kind": "serie",
+    "title": "Ultimate Homem-Aranha",
+    "year": 2012,
+    "tmdbId": 34391,
+    "listOrder": 28
+  },
+  {
+    "id": "tv-111110",
+    "kind": "serie",
+    "title": "ONE PIECE: A Série",
+    "year": 2023,
+    "tmdbId": 111110,
+    "listOrder": 29
+  },
+  {
+    "id": "tv-110492",
+    "kind": "serie",
+    "title": "Pacificador",
+    "year": 2022,
+    "tmdbId": 110492,
+    "listOrder": 30
+  },
+  {
+    "id": "tv-1546",
+    "kind": "serie",
+    "title": "Hora do Recreio",
+    "year": 1997,
+    "tmdbId": 1546,
+    "listOrder": 31
+  },
+  {
+    "id": "tv-31132",
+    "kind": "serie",
+    "title": "Apenas um Show",
+    "year": 2010,
+    "tmdbId": 31132,
+    "listOrder": 32
+  },
+  {
+    "id": "tv-60625",
+    "kind": "serie",
+    "title": "Rick e Morty",
+    "year": 2013,
+    "tmdbId": 60625,
+    "listOrder": 33
+  },
+  {
+    "id": "tv-18123",
+    "kind": "serie",
+    "title": "Scooby-Doo! Mistério S/A",
+    "year": 2010,
+    "tmdbId": 18123,
+    "listOrder": 34
+  },
+  {
+    "id": "tv-19885",
+    "kind": "serie",
+    "title": "Sherlock",
+    "year": 2010,
+    "tmdbId": 19885,
+    "listOrder": 35
+  },
+  {
+    "id": "tv-60554",
+    "kind": "serie",
+    "title": "Star Wars: Rebels",
+    "year": 2014,
+    "tmdbId": 60554,
+    "listOrder": 36
+  },
+  {
+    "id": "tv-1622",
+    "kind": "serie",
+    "title": "Sobrenatural",
+    "year": 2005,
+    "tmdbId": 1622,
+    "listOrder": 37
+  },
+  {
+    "id": "tv-604",
+    "kind": "serie",
+    "title": "Os Jovens Titãs",
+    "year": 2003,
+    "tmdbId": 604,
+    "listOrder": 38
+  },
+  {
+    "id": "tv-51817",
+    "kind": "serie",
+    "title": "As Tartarugas Ninjas",
+    "year": 2012,
+    "tmdbId": 51817,
+    "listOrder": 39
+  },
+  {
+    "id": "tv-2129",
+    "kind": "serie",
+    "title": "As Aventuras de Jimmy Neutron, O Menino Gênio",
+    "year": 2002,
+    "tmdbId": 2129,
+    "listOrder": 40
+  },
+  {
+    "id": "tv-76479",
+    "kind": "serie",
+    "title": "The Boys",
+    "year": 2019,
+    "tmdbId": 76479,
+    "listOrder": 41
+  },
+  {
+    "id": "tv-63333",
+    "kind": "serie",
+    "title": "The Last Kingdom",
+    "year": 2015,
+    "tmdbId": 63333,
+    "listOrder": 42
+  },
+  {
+    "id": "tv-5920",
+    "kind": "serie",
+    "title": "O Mentalista",
+    "year": 2008,
+    "tmdbId": 5920,
+    "listOrder": 43
+  },
+  {
+    "id": "tv-82104",
+    "kind": "serie",
+    "title": "A Ordem",
+    "year": 2019,
+    "tmdbId": 82104,
+    "listOrder": 44
+  },
+  {
+    "id": "tv-75006",
+    "kind": "serie",
+    "title": "The Umbrella Academy",
+    "year": 2019,
+    "tmdbId": 75006,
+    "listOrder": 45
+  },
+  {
+    "id": "tv-75450",
+    "kind": "serie",
+    "title": "Titãs",
+    "year": 2018,
+    "tmdbId": 75450,
+    "listOrder": 46
+  },
+  {
+    "id": "tv-68267",
+    "kind": "serie",
+    "title": "Caçadores de Trolls",
+    "year": 2016,
+    "tmdbId": 68267,
+    "listOrder": 47
+  },
+  {
+    "id": "tv-652",
+    "kind": "serie",
+    "title": "O Que Há de Novo, Scooby-Doo?",
+    "year": 2002,
+    "tmdbId": 652,
+    "listOrder": 48
+  },
+  {
+    "id": "tv-3498",
+    "kind": "serie",
+    "title": "Os Feiticeiros de Waverly Place",
+    "year": 2007,
+    "tmdbId": 3498,
+    "listOrder": 49
+  },
+  {
+    "id": "tv-138502",
+    "kind": "serie",
+    "title": "X-Men '97",
+    "year": 2024,
+    "tmdbId": 138502,
+    "listOrder": 50
+  },
+  {
+    "id": "tv-679",
+    "kind": "serie",
+    "title": "Duelo Xiaolin",
+    "year": 2003,
+    "tmdbId": 679,
+    "listOrder": 51
+  },
+  {
+    "id": "tv-33217",
+    "kind": "serie",
+    "title": "Justiça Jovem",
+    "year": 2010,
+    "tmdbId": 33217,
+    "listOrder": 52
+  },
+  {
+    "id": "tv-42912",
+    "kind": "serie",
+    "title": "Super Onze",
+    "year": 2008,
+    "tmdbId": 42912,
+    "listOrder": 53
+  },
+  {
+    "id": "tv-12971",
+    "kind": "serie",
+    "title": "Dragon Ball Z",
+    "year": 1989,
+    "tmdbId": 12971,
+    "listOrder": 54
+  },
+  {
+    "id": "tv-46260",
+    "kind": "serie",
+    "title": "Naruto",
+    "year": 2002,
+    "tmdbId": 46260,
+    "listOrder": 55
+  },
+  {
+    "id": "tv-31910",
+    "kind": "serie",
+    "title": "Naruto Shippuden",
+    "year": 2007,
+    "tmdbId": 31910,
+    "listOrder": 56
+  },
+  {
+    "id": "tv-60863",
+    "kind": "serie",
+    "title": "HAIKYU!!",
+    "year": 2014,
+    "tmdbId": 60863,
+    "listOrder": 57
+  },
+  {
+    "id": "tv-80623",
+    "kind": "serie",
+    "title": "Baki - O Campeão",
+    "year": 2018,
+    "tmdbId": 80623,
+    "listOrder": 58
+  },
+  {
+    "id": "tv-110070",
+    "kind": "serie",
+    "title": "Horimiya",
+    "year": 2021,
+    "tmdbId": 110070,
+    "listOrder": 59
+  },
+  {
+    "id": "tv-37854",
+    "kind": "serie",
+    "title": "One Piece",
+    "year": 1999,
+    "tmdbId": 37854,
+    "listOrder": 60
+  },
+  {
+    "id": "tv-110316",
+    "kind": "serie",
+    "title": "Alice in Borderland",
+    "year": 2020,
+    "tmdbId": 110316,
+    "listOrder": 61
+  },
+  {
+    "id": "tv-117465",
+    "kind": "serie",
+    "title": "Hell's Paradise",
+    "year": 2023,
+    "tmdbId": 117465,
+    "listOrder": 62
+  },
+  {
+    "id": "tv-30669",
+    "kind": "serie",
+    "title": "Yu Yu Hakusho",
+    "year": 1992,
+    "tmdbId": 30669,
+    "listOrder": 63
+  },
+  {
+    "id": "tv-36406",
+    "kind": "serie",
+    "title": "Yu-Gi-Oh! Zero",
+    "year": 1998,
+    "tmdbId": 36406,
+    "listOrder": 64
+  },
+  {
+    "id": "tv-31911",
+    "kind": "serie",
+    "title": "Fullmetal Alchemist: Brotherhood",
+    "year": 2009,
+    "tmdbId": 31911,
+    "listOrder": 65
+  },
+  {
+    "id": "tv-62273",
+    "kind": "serie",
+    "title": "Food Wars! Shokugeki no Soma",
+    "year": 2015,
+    "tmdbId": 62273,
+    "listOrder": 66
+  },
+  {
+    "id": "tv-85937",
+    "kind": "serie",
+    "title": "Demon Slayer: Kimetsu no Yaiba",
+    "year": 2019,
+    "tmdbId": 85937,
+    "listOrder": 67
+  },
+  {
+    "id": "tv-45783",
+    "kind": "serie",
+    "title": "Kuroko's Basketball",
+    "year": 2012,
+    "tmdbId": 45783,
+    "listOrder": 68
+  },
+  {
+    "id": "tv-136369",
+    "kind": "serie",
+    "title": "Amanhã",
+    "year": 2022,
+    "tmdbId": 136369,
+    "listOrder": 69
+  },
+  {
+    "id": "tv-117376",
+    "kind": "serie",
+    "title": "Vincenzo",
+    "year": 2021,
+    "tmdbId": 117376,
+    "listOrder": 70
+  },
+  {
+    "id": "tv-99494",
+    "kind": "serie",
+    "title": "Flower of Evil",
+    "year": 2020,
+    "tmdbId": 99494,
+    "listOrder": 71
+  },
+  {
+    "id": "tv-93405",
+    "kind": "serie",
+    "title": "Round 6",
+    "year": 2021,
+    "tmdbId": 93405,
+    "listOrder": 72
+  }
+]

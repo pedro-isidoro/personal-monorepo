@@ -1,0 +1,200 @@
+@import 'tailwindcss';
+@import '@personal/shared/styles.css';
+@import '@fontsource-variable/space-grotesk';
+@import '@fontsource-variable/jetbrains-mono';
+
+/* Tema escuro controlado pela classe .dark no <html> (ver script em index.html). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ---------- Tokens de tema (L0 canvas · L1 superfície · acento) ---------- */
+:root {
+  color-scheme: light;
+  /* Papel técnico off-white / bege: menos brilho que o branco puro. */
+  --bg: #f5f2eb;
+  --surface: #faf8f3; /* L1: um passo mais claro que o canvas */
+  --surface-2: #eeeae0;
+  --ink: #1c1917; /* tinta quente (stone-900) */
+  --ink-muted: #57534e; /* stone-600 */
+  --line: color-mix(in srgb, #1c1917 11%, transparent);
+  --line-strong: color-mix(in srgb, #1c1917 22%, transparent);
+  --grid: color-mix(in srgb, #0284c7 8%, transparent);
+  --accent: #0284c7; /* bordas, marcadores, foco */
+  --accent-ink: #0369a1; /* texto em acento: contraste AA sobre o papel */
+  --accent-soft: color-mix(in srgb, #0284c7 8%, transparent);
+  --ok: #10b981;
+  --ok-ink: #047857;
+  --shadow-soft: 0 1px 3px rgb(41 37 36 / 0.05);
+  --edge: inset 0 0 0 0 transparent;
+}
+
+.dark {
+  color-scheme: dark;
+  --bg: #0b1120; /* blueprint */
+  --surface: #0f172a;
+  --surface-2: #131d33;
+  --ink: #e2e8f0;
+  --ink-muted: #94a3b8;
+  --line: color-mix(in srgb, #94a3b8 16%, transparent);
+  --line-strong: color-mix(in srgb, #94a3b8 30%, transparent);
+  --grid: color-mix(in srgb, #38bdf8 7%, transparent);
+  --accent: #38bdf8;
+  --accent-ink: #38bdf8;
+  --accent-soft: color-mix(in srgb, #38bdf8 10%, transparent);
+  --ok: #10b981;
+  --ok-ink: #34d399;
+  --shadow-soft: 0 1px 3px rgb(0 0 0 / 0.25);
+  --edge: inset 0 1px 0 rgb(255 255 255 / 0.04);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-soft: var(--accent-soft);
+  --color-ok: var(--ok);
+  --color-ok-ink: var(--ok-ink);
+}
+
+@theme {
+  /* Três larguras: narrow < 768 · medium 768–1279 · wide ≥ 1280. */
+  --breakpoint-*: initial;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 80rem;
+
+  --font-display: 'Space Grotesk Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: ui-sans-serif, system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+
+  /* Escala: 12 meta · 14 secundário · 16 corpo · 20 h3 · 28 h2 · display */
+  --text-h3: 1.25rem;
+  --text-h3--line-height: 1.25;
+  --text-h2: 1.75rem;
+  --text-h2--line-height: 1.2;
+  --text-display: 2.5rem;
+  --text-display--line-height: 1.1;
+  --text-display-lg: 3.5rem;
+  --text-display-lg--line-height: 1.08;
+
+  --ease-out-soft: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* ---------- Base ---------- */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Grid blueprint de 1px, fixo e esmaecido nas bordas. */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+      linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 24px 24px;
+    mask-image: radial-gradient(ellipse 120% 90% at 50% 0%, #000 40%, transparent 100%);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background: var(--accent-soft);
+    color: var(--ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+}
+
+/* ---------- Utilitários do sistema ---------- */
+@utility panel {
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-soft), var(--edge);
+}
+
+/* Marcas de canto (registro técnico) em superfícies de destaque. */
+@utility ticks {
+  position: relative;
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    border-color: var(--accent);
+    pointer-events: none;
+  }
+  &::before {
+    top: -1px;
+    left: -1px;
+    border-top: 1px solid;
+    border-left: 1px solid;
+  }
+  &::after {
+    bottom: -1px;
+    right: -1px;
+    border-bottom: 1px solid;
+    border-right: 1px solid;
+  }
+}
+
+/* ---------- Movimento reduzido ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-property: opacity, color, background-color, border-color !important;
+  }
+}
+
+/* ---------- Keyframes (entrada do menu; a do tooltip vem do @personal/shared) ---------- */
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

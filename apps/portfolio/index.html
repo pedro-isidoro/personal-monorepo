@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pedro Luis de Souza Isidoro — Desenvolvedor Front-end</title>
+    <meta
+      name="description"
+      content="Pedro Luis de Souza Isidoro — Desenvolvedor Front-end (JavaScript, TypeScript, React) em São Paulo, SP. Aplicações web, PWAs e integração com APIs REST."
+    />
+    <meta name="author" content="Pedro Luis de Souza Isidoro" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#f5f2eb" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)" />
+
+    <meta property="og:type" content="profile" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Pedro Luis de Souza Isidoro — Desenvolvedor Front-end" />
+    <meta
+      property="og:description"
+      content="JavaScript · TypeScript · React. Aplicações web, PWAs e integração com APIs REST."
+    />
+    <meta name="twitter:card" content="summary" />
+
+    <!-- Aplica o tema antes da primeira pintura (evita flash). -->
+    <script>
+      ;(function () {
+        try {
+          var saved = localStorage.getItem('theme')
+          var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches
+          document.documentElement.classList.toggle('dark', dark)
+        } catch (e) {}
+      })()
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Pedro Luis de Souza Isidoro",
+        "jobTitle": "Desenvolvedor Front-end",
+        "worksFor": { "@type": "Organization", "name": "PrimeSet" },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "São Paulo",
+          "addressRegion": "SP",
+          "addressCountry": "BR"
+        },
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Universidade Anhembi Morumbi" },
+          { "@type": "EducationalOrganization", "name": "DevQuest — Dev em Dobro" }
+        ],
+        "knowsAbout": ["JavaScript", "TypeScript", "React", "React Router", "Progressive Web Apps", "APIs REST", "Axios", "React Hook Form", "Vite"],
+        "sameAs": ["https://www.linkedin.com/in/pedro-isidoro", "https://github.com/pedro-isidoro", "https://my-hobbies.vercel.app"]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <p style="padding: 1rem; font-family: system-ui, sans-serif">
+        Pedro Luis de Souza Isidoro — Desenvolvedor Front-end. Contato: pedro.isidoro26@yahoo.com.br ·
+        https://www.linkedin.com/in/pedro-isidoro
+      </p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

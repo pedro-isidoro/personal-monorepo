@@ -1,0 +1,21 @@
+{
+  "name": "personal-monorepo",
+  "private": true,
+  "packageManager": "yarn@4.18.1",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "preinstall": "node scripts/use-yarn.cjs",
+    "dev:portfolio": "yarn workspace portfolio dev",
+    "dev:hobbies": "yarn workspace my-hobbies dev",
+    "dev:recipes": "yarn workspace my-recipes dev",
+    "typecheck": "yarn workspaces foreach -A --exclude personal-monorepo run typecheck",
+    "lint": "yarn workspaces foreach -A --exclude personal-monorepo run lint",
+    "build": "yarn workspaces foreach -A --exclude personal-monorepo run build"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}
