@@ -13,6 +13,7 @@ yarn typecheck   # checagem de tipos
 yarn build       # checagem de tipos + build de produção em dist/
 yarn preview     # serve o build localmente
 yarn lint        # oxlint
+yarn test        # testes (Vitest)
 ```
 
 O Yarn 4 bloqueia por 24h pacotes recém-publicados (`npmMinimalAgeGate`). Se uma atualização falhar com `YN0016 … quarantined`, use uma versão um pouco mais antiga em vez de desligar essa proteção.

@@ -13,7 +13,8 @@
     "dev:recipes": "yarn workspace my-recipes dev",
     "typecheck": "yarn workspaces foreach -A --exclude personal-monorepo run typecheck",
     "lint": "yarn workspaces foreach -A --exclude personal-monorepo run lint",
-    "build": "yarn workspaces foreach -A --exclude personal-monorepo run build"
+    "build": "yarn workspaces foreach -A --exclude personal-monorepo run build",
+    "test": "yarn workspaces foreach -A --exclude personal-monorepo run test"
   },
   "engines": {
     "node": "24.x"

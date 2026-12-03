@@ -19,7 +19,7 @@ Página pessoal com os meus hobbies: academia, filmes e séries, leitura, músic
 
 ## Stack
 
-React 19, TypeScript, Vite, React Router, Tailwind CSS 4, lucide-react, Bricolage Grotesque e Inter (via Fontsource). Lint com oxlint.
+React 19, TypeScript, Vite, React Router, Tailwind CSS 4, lucide-react, Bricolage Grotesque e Inter (via Fontsource). Lint com oxlint; testes com Vitest e Testing Library.
 
 ## Comandos
 
@@ -30,6 +30,7 @@ yarn            # na raiz do repositório: instala as dependências
 yarn dev        # servidor local em http://localhost:3000
 yarn typecheck  # checagem de tipos
 yarn lint       # oxlint
+yarn test       # testes (Vitest)
 yarn build      # typecheck + build de produção em dist/
 yarn preview    # serve o build em http://localhost:3000
 ```

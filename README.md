@@ -26,9 +26,21 @@ yarn dev:portfolio   # ou dev:hobbies / dev:recipes
 yarn typecheck       # typecheck em todos os workspaces
 yarn lint            # oxlint em todos os workspaces
 yarn build           # build de produção dos três apps
+yarn test            # testes (Vitest) em todos os workspaces
 ```
 
-Cada app também roda sozinho, na própria pasta: `cd apps/hobbies && yarn dev | yarn typecheck | yarn lint | yarn build`.
+Cada app também roda sozinho, na própria pasta: `cd apps/hobbies && yarn dev | yarn typecheck | yarn lint | yarn test | yarn build`.
+
+## Testes
+
+Vitest com jsdom e Testing Library, em cada app e no `@personal/shared`. Os arquivos ficam ao lado do código (`*.test.ts(x)`); `yarn test:watch` roda em modo observação.
+
+- **shared:** `cn`, looks do Button, tooltip do IconButton, Empty, PathTabs, `useTheme` e o foco dos dialogs (abre no `data-autofocus`, volta para quem abriu).
+- **portfolio:** regras de conteúdo (Node.js e Salesforce só como estudo, sem Nx/Turborepo/Redux), links de produção, JSON-LD do `index.html`, prints existentes em `public/`, destaque cruzado entre experiência e stack, cópia do e-mail, dialog do currículo e dialog de telas.
+- **hobbies:** busca sem acentos, situação e datas dos livros, looks e enquadramento das fotos, filmes, rotas das gavetas (filtro no caminho, filtro inválido, 404) e links antigos com `#`.
+- **recipes:** busca por título e ingrediente, integridade das receitas (slugs, categorias, fotos), lista de ingredientes salva no navegador, rotas (categoria, receita aberta, 404) e links antigos com `?categoria=` e `#receita/`.
+
+O setup comum (`@personal/shared/test/setup`) carrega os matchers do jest-dom, limpa o DOM e o `localStorage` entre testes e supre as APIs que o jsdom não tem. Os testes de cada app são checados pelo `tsconfig.test.json`, que entra no `yarn typecheck`.
 
 ## @personal/shared
 
@@ -48,7 +60,7 @@ import { useTheme } from '@personal/shared/hooks/use-theme'
 
 | Componente | Usado em |
 |---|---|
-| Button, Tooltip, IconButton, Dialog, `useTheme`, `useDialogFocus`, `cn` | os três apps |
+| Button, Tooltip, IconButton, Dialog, `useTheme`, `useDialogFocus`, `cn`, setup dos testes | os três apps |
 | Input, Label, Empty, PathTabs | hobbies e recipes |
 
 ### Visual

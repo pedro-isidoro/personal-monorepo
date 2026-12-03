@@ -51,6 +51,7 @@ export const projects: Project[] = [
       'Yarn 4 workspaces com um único yarn.lock na raiz, sem orquestrador extra; cada app continua rodando, verificando tipos e gerando build sozinho na própria pasta.',
       'Pacote @personal/shared com os componentes shadcn/ui, hooks e utilitários usados em dois ou nos três apps, estilizados por props: o mesmo Button atende o visual reto do portfólio e o arredondado dos outros dois.',
       'Componentes usados por um único app continuam nele, evitando abstração sem uso.',
+      'Testes com Vitest e Testing Library nos três apps e no pacote compartilhado: busca e filtros, integridade dos dados, rotas, links antigos e foco dos dialogs, rodando com um único yarn test na raiz.',
     ],
     parts: [
       { path: 'apps/portfolio', description: 'Este portfólio' },
@@ -85,6 +86,6 @@ export const projects: Project[] = [
       },
       { path: 'packages/shared', description: '@personal/shared' },
     ],
-    tools: ['Yarn 4 workspaces', 'React', 'TypeScript', 'Vite', 'Tailwind CSS', 'shadcn/ui'],
+    tools: ['Yarn 4 workspaces', 'React', 'TypeScript', 'Vite', 'Tailwind CSS', 'shadcn/ui', 'Vitest', 'Testing Library'],
   },
 ]
