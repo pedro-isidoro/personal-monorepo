@@ -12,9 +12,9 @@ export const site = {
   },
   /** Mesmos contatos do site anterior, mais o portfólio. */
   links: [
-    { label: 'Portfólio', href: 'https://pedro-isidoros-portfolio.vercel.app' },
+    { label: 'Portfólio', href: 'https://portfolio-2026-lime-rho.vercel.app' },
     { label: 'GitHub', href: 'https://github.com/pedro-isidoro' },
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/pedro-isidoro-8b1680272/' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/pedro-isidoro' },
     { label: 'Instagram', href: 'https://www.instagram.com/pedrol.isidoro/' },
     {
       label: 'WhatsApp',

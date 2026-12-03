@@ -6,7 +6,7 @@ export const site = {
     'Treino, filmes, livros, música e estilo: o registro do que ocupa meu tempo livre.',
   avatar: { src: '/images/hobbies/avatar.webp', alt: 'Ilustração de Pedro programando no quarto' },
   links: {
-    portfolio: 'https://pedro-isidoros-portfolio.vercel.app',
+    portfolio: 'https://portfolio-2026-lime-rho.vercel.app',
     github: 'https://github.com/pedro-isidoro',
   },
   /** Data em que books.json foi exportado do BYOL. */
