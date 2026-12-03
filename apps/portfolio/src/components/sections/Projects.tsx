@@ -1,21 +1,13 @@
-import { ArrowUpRight, FolderGit2, Images, X } from 'lucide-react'
+import { ArrowUpRight, FolderGit2, Images } from 'lucide-react'
 import { lazy, Suspense } from 'react'
 import { projects, type Project } from '../../content/projects'
 import { sectionPath } from '../../content/sections'
 import { SectionFrame } from '../layout/SectionFrame'
 import { Button } from '@personal/shared/components/button'
-import {
-  Dialog,
-  DialogClose,
-  DialogContent,
-  DialogDescription,
-  DialogTitle,
-  DialogTrigger,
-} from '@personal/shared/components/dialog'
-import { IconButton } from '@personal/shared/components/icon-button'
+import { Dialog, DialogTrigger } from '@personal/shared/components/dialog'
 import { BrandIcon } from '../ui/BrandIcon'
+import { DialogPanel } from '../ui/DialogPanel'
 import { ExternalLink } from '../ui/ExternalLink'
-import { PathLabel } from '../ui/PathLabel'
 
 // Swiper e as abas só são baixados quando o dialog abre.
 const ProjectScreens = lazy(() => import('./ProjectScreens').then((m) => ({ default: m.ProjectScreens })))
@@ -30,29 +22,15 @@ function ScreensDialog({ project }: { project: Project }) {
           Ver telas dos apps
         </Button>
       </DialogTrigger>
-      <DialogContent className="fixed inset-0 z-50 flex flex-col bg-surface outline-none data-[state=closed]:animate-[ui-fade-out_150ms_ease-in] data-[state=open]:animate-[ui-fade-in_200ms_ease-out] md:inset-auto md:top-1/2 md:left-1/2 md:max-h-[calc(100dvh-4rem)] md:w-[min(64rem,calc(100vw-4rem))] md:-translate-x-1/2 md:-translate-y-1/2 md:border md:border-line-strong">
-        <header className="flex items-start justify-between gap-4 border-b border-line px-4 py-3 md:px-6 md:py-4">
-          <div className="min-w-0">
-            <PathLabel path={`${project.name}/apps`} />
-            <DialogTitle data-autofocus tabIndex={-1} className="mt-2 text-h3 font-medium text-ink outline-none">
-              Telas dos apps
-            </DialogTitle>
-            <DialogDescription className="mt-1 text-sm text-ink-muted">
-              Cada slide mostra a mesma tela no desktop e no celular.
-            </DialogDescription>
-          </div>
-          <DialogClose asChild>
-            <IconButton label="Fechar" tooltipSide="left">
-              <X aria-hidden className="size-4" />
-            </IconButton>
-          </DialogClose>
-        </header>
-        <div className="min-h-0 flex-1 overflow-y-auto px-4 pb-6 md:px-6">
-          <Suspense fallback={<p className="py-10 font-mono text-xs text-ink-muted">carregando telas…</p>}>
-            <ProjectScreens parts={project.parts} />
-          </Suspense>
-        </div>
-      </DialogContent>
+      <DialogPanel
+        path={`${project.name}/apps`}
+        title="Telas dos apps"
+        description="Cada slide mostra a mesma tela no desktop e no celular."
+      >
+        <Suspense fallback={<p className="py-10 font-mono text-xs text-ink-muted">carregando telas…</p>}>
+          <ProjectScreens parts={project.parts} />
+        </Suspense>
+      </DialogPanel>
     </Dialog>
   )
 }

@@ -1,4 +1,4 @@
-import { ArrowUpRight, FileDown, FileText, Mail } from 'lucide-react'
+import { ArrowUpRight, FileText, Mail } from 'lucide-react'
 import type { ReactNode } from 'react'
 import { sectionPath } from '../../content/sections'
 import { GITHUB_USER, site } from '../../content/site.config'
@@ -7,6 +7,7 @@ import { BrandIcon } from '../ui/BrandIcon'
 import { Button } from '@personal/shared/components/button'
 import { CopyEmailButton } from '../ui/CopyEmailButton'
 import { ExternalLink } from '../ui/ExternalLink'
+import { ResumeDialog } from '../ui/ResumeDialog'
 
 function Row({ icon, label, children, action }: { icon: ReactNode; label: string; children: ReactNode; action: ReactNode }) {
   return (
@@ -34,12 +35,12 @@ export function Contact() {
           icon={<FileText aria-hidden className="size-4" />}
           label="currículo"
           action={
-            <Button asChild>
-              <a href={site.resume.url} download={site.resume.downloadName}>
-                <FileDown aria-hidden className="size-4" />
-                Baixar PDF
-              </a>
-            </Button>
+            <ResumeDialog>
+              <Button>
+                <FileText aria-hidden className="size-4" />
+                Ver currículo
+              </Button>
+            </ResumeDialog>
           }
         >
           <span className="text-sm text-ink-muted">Versão oficial do perfil, em PDF.</span>

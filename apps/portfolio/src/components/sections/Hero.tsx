@@ -1,4 +1,4 @@
-import { ArrowDown, FileDown, MapPin } from 'lucide-react'
+import { ArrowDown, FileText, MapPin } from 'lucide-react'
 import { profile } from '../../content/profile'
 import { site } from '../../content/site.config'
 import { BrandIcon } from '../ui/BrandIcon'
@@ -6,6 +6,7 @@ import { Button } from '@personal/shared/components/button'
 import { CopyEmailButton } from '../ui/CopyEmailButton'
 import { ExternalLink } from '../ui/ExternalLink'
 import { PathLabel } from '../ui/PathLabel'
+import { ResumeDialog } from '../ui/ResumeDialog'
 import { MonorepoDiagram } from './MonorepoDiagram'
 
 export function Hero() {
@@ -45,12 +46,12 @@ export function Hero() {
                 <ArrowDown aria-hidden className="size-4" />
               </a>
             </Button>
-            <Button asChild variant="outline">
-              <a href={site.resume.url} download={site.resume.downloadName}>
-                <FileDown aria-hidden className="size-4" />
-                Baixar currículo (PDF)
-              </a>
-            </Button>
+            <ResumeDialog>
+              <Button variant="outline">
+                <FileText aria-hidden className="size-4" />
+                Ver currículo (PDF)
+              </Button>
+            </ResumeDialog>
             <CopyEmailButton />
             <Button asChild variant="outline">
               <ExternalLink href={site.linkedinUrl}>
