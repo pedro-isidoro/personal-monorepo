@@ -9,6 +9,7 @@ import { Projects } from './components/sections/Projects'
 import { WorkArea } from './components/sections/WorkArea'
 import { Toaster } from './components/ui/sonner'
 import { UIProvider } from '@personal/shared/components/ui-provider'
+import { Analytics } from '@vercel/analytics/react'
 
 export default function App() {
   return (
@@ -31,6 +32,7 @@ export default function App() {
       </main>
       <Footer />
       <Toaster />
+      <Analytics />
     </UIProvider>
   )
 }
