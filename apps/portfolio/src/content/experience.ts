@@ -91,8 +91,8 @@ export const experience: ExperienceData = {
         'Uso supervisionado de Claude Code, Gemini e ChatGPT para planejamento, análise de propostas e revisão de código, mantendo a validação técnica do resultado.',
         'Acompanhamento e execução de testes com Vitest, com apoio de IA.',
       ],
-      stack: ['git', 'vitest'],
-      topics: ['Claude Artifacts', 'Claude Code', 'Gemini', 'ChatGPT'],
+      stack: ['git', 'vitest', 'claude', 'claude-code', 'gemini', 'gpt'],
+      topics: ['Claude Artifacts', 'ChatGPT'],
     },
   ],
 }

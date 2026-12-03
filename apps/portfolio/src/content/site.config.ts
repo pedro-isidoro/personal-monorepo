@@ -12,6 +12,7 @@ export const site = {
   linkedinUrl: 'https://www.linkedin.com/in/pedro-isidoro',
   githubUrl: GITHUB_USER ? `https://github.com/${GITHUB_USER}` : 'https://github.com',
   hobbiesUrl: 'https://hobbies-lyart.vercel.app',
+  recipesUrl: 'https://recipes-wheat-five.vercel.app',
   /**
    * Currículo oficial em PDF: cópia de Downloads/Profile.pdf em public/Profile.pdf.
    * Ao atualizar o perfil, substitua public/Profile.pdf pelo novo arquivo.

@@ -5,6 +5,7 @@ import { BeyondCode } from './components/sections/BeyondCode'
 import { Contact } from './components/sections/Contact'
 import { Education } from './components/sections/Education'
 import { Hero } from './components/sections/Hero'
+import { Projects } from './components/sections/Projects'
 import { WorkArea } from './components/sections/WorkArea'
 import { Toaster } from './components/ui/sonner'
 import { UIProvider } from '@personal/shared/components/ui-provider'
@@ -23,6 +24,7 @@ export default function App() {
         <Hero />
         <About />
         <WorkArea />
+        <Projects />
         <Education />
         <BeyondCode />
         <Contact />

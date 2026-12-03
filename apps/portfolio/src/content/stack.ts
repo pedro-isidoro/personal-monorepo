@@ -14,6 +14,11 @@ export type StackId =
   | 'vite'
   | 'git'
   | 'vitest'
+  | 'claude'
+  | 'claude-code'
+  | 'gemini'
+  | 'gpt'
+  | 'codex'
   | 'node'
   | 'salesforce'
 
@@ -63,6 +68,18 @@ export const stackGroups: StackGroup[] = [
       { id: 'vite', label: 'Vite' },
       { id: 'git', label: 'Git & GitHub' },
       { id: 'vitest', label: 'Vitest (com apoio de IA)' },
+    ],
+  },
+  {
+    id: 'ai',
+    title: 'IA no Fluxo de Trabalho',
+    note: 'Uso supervisionado, com validação técnica do resultado.',
+    items: [
+      { id: 'claude', label: 'Claude' },
+      { id: 'claude-code', label: 'Claude Code' },
+      { id: 'gemini', label: 'Gemini' },
+      { id: 'gpt', label: 'GPT' },
+      { id: 'codex', label: 'Codex' },
     ],
   },
   {
