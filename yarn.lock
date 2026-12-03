@@ -2646,6 +2646,7 @@ __metadata:
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     sonner: "npm:^2.0.8"
+    swiper: "npm:^14.5.0"
     tailwind-merge: "npm:^3.7.2"
     tailwindcss: "npm:^4.3.5"
     typescript: "npm:~7.0.2"
@@ -2924,6 +2925,13 @@ __metadata:
   version: 1.3.0
   resolution: "source-map-js@npm:1.3.0"
   checksum: 10c0/c74634dba914a96d6da21a7adb0a9830f5c42d23e9f63ab7d07d13c1668ea152544ae5ea84de0b111e8c7f1830beb6293587c5649c7e896cb06743b23aba4545
+  languageName: node
+  linkType: hard
+
+"swiper@npm:^14.5.0":
+  version: 14.5.0
+  resolution: "swiper@npm:14.5.0"
+  checksum: 10c0/429f5a0f9c45fab5d35f34177df90b7af02fa57e79717ab94cf0a095268449f7c33cd4795a8e2fab6d90d29ad5df85b1a41da53e05efce354c0f0b63531a5508
   languageName: node
   linkType: hard
 

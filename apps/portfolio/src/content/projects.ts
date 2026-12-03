@@ -1,11 +1,27 @@
 import { GITHUB_USER, site } from './site.config'
 
+export interface ProjectScreen {
+  /** Parte do nome do arquivo: public/projects/<app>-<id>-<desktop|mobile>.webp */
+  id: string
+  label: string
+}
+
 export interface ProjectPart {
   /** Pasta no repositório. */
   path: string
   description: string
   /** Site publicado, quando houver. */
   url?: string
+  /** Prints do app (cada tela em desktop 1280×800 e celular 390×844), exibidos no dialog de telas. */
+  screens?: { app: string; tabLabel: string; items: ProjectScreen[] }
+}
+
+/** Caminhos dos prints de uma tela. */
+export function screenImages(app: string, id: string) {
+  return {
+    desktop: `/projects/${app}-${id}-desktop.webp`,
+    mobile: `/projects/${app}-${id}-mobile.webp`,
+  }
 }
 
 export interface Project {
@@ -38,8 +54,35 @@ export const projects: Project[] = [
     ],
     parts: [
       { path: 'apps/portfolio', description: 'Este portfólio' },
-      { path: 'apps/hobbies', description: 'Hobbies', url: site.hobbiesUrl },
-      { path: 'apps/recipes', description: 'Caderno de receitas', url: site.recipesUrl },
+      {
+        path: 'apps/hobbies',
+        description: 'Hobbies',
+        url: site.hobbiesUrl,
+        screens: {
+          app: 'hobbies',
+          tabLabel: 'Hobbies',
+          items: [
+            { id: 'inicio', label: 'Início' },
+            { id: 'cinema', label: 'Cinema' },
+            { id: 'leitura', label: 'Leitura' },
+            { id: 'moda', label: 'Moda' },
+          ],
+        },
+      },
+      {
+        path: 'apps/recipes',
+        description: 'Caderno de receitas',
+        url: site.recipesUrl,
+        screens: {
+          app: 'recipes',
+          tabLabel: 'Receitas',
+          items: [
+            { id: 'inicio', label: 'Início' },
+            { id: 'bolos', label: 'Categoria Bolos' },
+            { id: 'receita', label: 'Receita aberta: Pão Brioche' },
+          ],
+        },
+      },
       { path: 'packages/shared', description: '@personal/shared' },
     ],
     tools: ['Yarn 4 workspaces', 'React', 'TypeScript', 'Vite', 'Tailwind CSS', 'shadcn/ui'],

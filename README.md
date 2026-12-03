@@ -48,8 +48,8 @@ import { useTheme } from '@personal/shared/hooks/use-theme'
 
 | Componente | Usado em |
 |---|---|
-| Button, Tooltip, IconButton, `useTheme`, `cn` | os três apps |
-| Dialog, Input, Label, Empty, PathTabs, `useDialogFocus` | hobbies e recipes |
+| Button, Tooltip, IconButton, Dialog, `useTheme`, `useDialogFocus`, `cn` | os três apps |
+| Input, Label, Empty, PathTabs | hobbies e recipes |
 
 ### Visual
 
@@ -70,7 +70,7 @@ Cada app importa `@personal/shared/styles.css` no seu CSS. Esse arquivo:
 ### O que fica no app
 
 Componentes usados por um único app continuam nele:
-- portfolio: Badge e Sonner;
+- portfolio: Badge, Sonner e Tabs (no dialog de telas dos projetos, com carrossel Swiper);
 - hobbies: Sheet, Toggle e NativeSelect;
 - recipes: Kbd.
 
