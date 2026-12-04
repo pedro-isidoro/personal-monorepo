@@ -39,7 +39,6 @@ jobs:
     timeout-minutes: 20
     env:
       BRANCH: bot/sync-hobbies
-      REPORT: ${{ runner.temp }}/sync-report.md
     steps:
       - uses: actions/checkout@v4
 
@@ -61,8 +60,9 @@ jobs:
           BYOS_FEED_TOKEN: ${{ secrets.BYOS_FEED_TOKEN }}
           BYOL_FEED_TOKEN: ${{ secrets.BYOL_FEED_TOKEN }}
           HOBBIES_HIDE_TERMS: ${{ secrets.HOBBIES_HIDE_TERMS }}
-          SYNC_REPORT_PATH: ${{ runner.temp }}/sync-report.md
         run: |
+          # O relatório (corpo do PR) fica na pasta temporária do runner, fora do repositório.
+          export SYNC_REPORT_PATH="$RUNNER_TEMP/sync-report.md"
           args=()
           if [ "$SOURCE" != "todas" ]; then args+=("--source=$SOURCE"); fi
           if [ "$DRY_RUN" = "true" ]; then args+=("--dry-run"); fi
@@ -89,6 +89,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          REPORT="$RUNNER_TEMP/sync-report.md"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git switch -C "$BRANCH"
