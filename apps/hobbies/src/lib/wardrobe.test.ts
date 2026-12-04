@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest'
-import type { Look, Piece } from '../data/types'
+import { LOOK_LIMIT } from '../data/looks'
+import type { Look, Piece, Wardrobe } from '../data/types'
+import wardrobeData from '../data/wardrobe.json'
 import { categoryLabel, colorLabel, framingStyle, lookPieces, looks, occasionLabel, pieceById, styleLabel } from './wardrobe'
 
 const piece = (extra: Partial<Piece>): Piece => ({
@@ -55,6 +57,12 @@ describe('dados exportados do BYOS', () => {
   it('não mostram looks ocultos', () => {
     expect(looks.length).toBeGreaterThan(0)
     expect(looks.some((l) => l.hidden)).toBe(false)
+  })
+
+  it(`mostram só os ${LOOK_LIMIT} usados mais recentemente, na ordem do wardrobe.json`, () => {
+    const used = (wardrobeData as Wardrobe).looks.filter((l) => !l.hidden && l.wears > 0)
+    expect(looks).toEqual(used.slice(0, LOOK_LIMIT))
+    expect(looks.every((l) => l.wears > 0)).toBe(true)
   })
 
   it('todo look visível aponta só para peças que existem', () => {

@@ -47,7 +47,8 @@ Todo o conteúdo fica em `src/data`. Os componentes só leem esses arquivos.
 | `books.json` | Livros do BYOL (sincronizados): autor, série, editora, páginas, gêneros, nota, formatos e status |
 | `letterboxd.ts` | Perfil no Letterboxd: números, bio, favoritos e listas |
 | `letterboxd-diary.json` | Diário (RSS público, sincronizado): todo o histórico por GUID, com nota, revisto, curtido, resenha e pôster |
-| `wardrobe.json` | Do BYOS (sincronizado): looks, peças com foto e enquadramento, acessórios e perfumes |
+| `wardrobe.json` | Do BYOS (sincronizado): looks (do último uso para o mais antigo), peças com foto e enquadramento, acessórios e perfumes |
+| `looks.ts` | Quantos looks o site mostra (`LOOK_LIMIT`, 12) |
 | `activity.json` | Novidades da página inicial, geradas pela sincronização |
 | `sync-state.json` | Quando os dados de cada fonte mudaram pela última vez |
 | `sync-cache.json` | Uso interno da sincronização: versão de cada foto e looks excluídos (não entra no site) |
@@ -95,13 +96,13 @@ O player aparece sozinho quando a lista não está vazia.
 
 `wardrobe.json` e as fotos em `public/images/wardrobe/` vêm do feed do BYOS (a primeira versão foi exportada à mão em 02/12/2026):
 
-- **Looks:** só os que não estão na lixeira, com nome, estilo, ocasião, avaliação, número de usos, perfume e peças. Looks com o mesmo nome e as mesmas peças viram um só, somando os usos.
+- **Looks:** só os **12 usados mais recentemente**, pelo diário do BYOS (do último uso para o mais antigo; looks sem uso e na lixeira ficam de fora), com nome, estilo, ocasião, avaliação, número de usos, perfume e peças. Looks com o mesmo nome e as mesmas peças viram um só, somando os usos, e ocupam um lugar. O limite (`LOOK_LIMIT`, em `src/data/looks.ts`) vale no feed do BYOS, na sincronização e na tela; as abas de ocasião e os contadores contam só esses looks.
 - **Peças:** as dos looks publicados e os acessórios disponíveis.
 - **Perfumes:** só os que estão como "Tenho" e disponíveis.
 
 As fotos mantêm o enquadramento do BYOS (ponto focal e zoom, ou "contain"), aplicado por `framingStyle` em `src/lib/wardrobe.ts`.
 
-As observações e as datas de uso dos looks **não** saem do BYOS. Quatro looks cujo nome cita religião ou outra pessoa ficaram fora da exportação manual, assim como as peças que só eles usavam: como o repositório é público, mantê-los no JSON os deixaria visíveis mesmo escondidos na tela. A sincronização preserva isso (veja "Privacidade" abaixo). Para esconder um look sem apagá-lo, use `"hidden": true`; a sincronização mantém a marca.
+As observações e o histórico de uso dos looks **não** saem do BYOS: só a data do último uso de cada look do feed, que a sincronização usa para escolher e ordenar os looks e não grava. Quatro looks cujo nome cita religião ou outra pessoa ficaram fora da exportação manual, assim como as peças que só eles usavam: como o repositório é público, mantê-los no JSON os deixaria visíveis mesmo escondidos na tela. A sincronização preserva isso (veja "Privacidade" abaixo). Para esconder um look sem apagá-lo, use `"hidden": true`; a sincronização mantém a marca.
 
 ## Sincronização
 
@@ -125,7 +126,7 @@ yarn sync --dry-run              # busca e mostra o que mudaria, sem gravar nada
 O repositório é público, então tudo passa por um filtro antes de ser gravado:
 
 - só os campos listados em `scripts/sync/privacy.ts` podem ser gravados; um campo a mais interrompe a fonte;
-- o BYOS e o BYOL já não enviam observações, datas de uso, diário de leitura, sugestões, clima ou local;
+- o BYOS e o BYOL já não enviam observações, histórico de uso, diário de leitura, sugestões, clima ou local (do BYOS sai só a data do último uso de cada look do feed, que não é gravada);
 - nomes com e-mail, telefone ou link, ou com um termo de `HOBBIES_HIDE_TERMS` (secret do GitHub, separado por vírgula, nunca escrito no repositório), não são gravados: um look assim fica fora do JSON, e as peças que só ele usa também;
 - na primeira sincronização, os looks que já existiam no BYOS mas não estavam no site (os quatro tirados da exportação manual) entram numa lista de exclusão em `sync-cache.json`, só com o id do BYOS, e continuam fora;
 - o PR é a revisão final: confira nomes e fotos novas antes do merge.

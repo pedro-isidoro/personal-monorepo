@@ -1,5 +1,6 @@
 import type { CSSProperties } from 'react'
 import wardrobeData from '../data/wardrobe.json'
+import { LOOK_LIMIT } from '../data/looks'
 import type { Framing, Look, Occasion, Piece, PieceCategory, StyleTag, Wardrobe } from '../data/types'
 
 /** Dados exportados do BYOS (Build Your Own Style). */
@@ -7,8 +8,11 @@ const wardrobe = wardrobeData as Wardrobe
 
 export const pieceById = new Map<string, Piece>(wardrobe.pieces.map((p) => [p.id, p]))
 
-/** Looks visíveis no site (os marcados com hidden ficam de fora). */
-export const looks: Look[] = wardrobe.looks.filter((l) => !l.hidden)
+/**
+ * Looks visíveis no site: os LOOK_LIMIT usados mais recentemente (o wardrobe.json vem do último uso para o mais
+ * antigo). Os marcados com hidden e os que nunca foram usados ficam de fora.
+ */
+export const looks: Look[] = wardrobe.looks.filter((l) => !l.hidden && l.wears > 0).slice(0, LOOK_LIMIT)
 export const accessories: Piece[] = wardrobe.pieces.filter((p) => p.category === 'Accessory')
 export const perfumes = wardrobe.perfumes
 

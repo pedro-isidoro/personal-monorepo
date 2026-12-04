@@ -183,6 +183,7 @@ export interface Perfume {
 }
 
 export interface Wardrobe {
+  /** Do último uso (diário do BYOS) para o mais antigo: o site mostra os LOOK_LIMIT primeiros (src/data/looks.ts). */
   looks: Look[]
   pieces: Piece[]
   perfumes: Perfume[]

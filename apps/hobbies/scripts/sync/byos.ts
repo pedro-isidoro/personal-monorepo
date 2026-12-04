@@ -1,3 +1,4 @@
+import { LOOK_LIMIT } from '../../src/data/looks.ts'
 import type { ActivityItem, Framing, Look, Perfume, Piece, Wardrobe } from '../../src/data/types.ts'
 import { feedImage, int, list, parseFeed, planImage, type FeedImageRef, type ImageContext, type ImageJob, type Json } from './feed.ts'
 import { assignIds, byCodepoint, guardShrink, isoDay, naturalKey, slugify } from './merge.ts'
@@ -21,7 +22,7 @@ export interface WardrobeBuild {
   activity: ActivityItem[]
   /** Nomes publicados antes que saem do site. */
   removed: string[]
-  /** Itens do feed que não foram publicados (nome privado, excluído, dados incompletos). */
+  /** Itens do feed que não foram publicados (nome privado, excluído, dados incompletos, além do limite de looks). */
   skipped: number
   /** Looks que a primeira sincronização deixou de fora (existiam, mas não estavam no site). */
   newlyExcluded: string[]
@@ -37,6 +38,14 @@ export function toFraming(image: FeedImageRef | undefined): Framing | undefined 
 }
 
 const createdAfter = (createdAt: unknown, since: string | undefined) => typeof createdAt === 'string' && (!since || createdAt > since)
+
+const isDay = (value: unknown): value is string => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value)
+
+/** Ordem do feed do BYOS: último uso primeiro; empate, o look mais novo; depois o id. */
+const byRecentUse = (a: Json, b: Json) =>
+  byCodepoint(String(b.lastWornOn), String(a.lastWornOn)) ||
+  byCodepoint(String(b.createdAt), String(a.createdAt)) ||
+  byCodepoint(String(a.id), String(b.id))
 
 export function parseByosFeed(body: string): Json {
   return parseFeed(body, 'byos', BYOS_LABEL)
@@ -63,14 +72,17 @@ export function buildWardrobe(feed: Json, current: Wardrobe, options: WardrobeOp
   const siteIdOfPiece = new Map([...pieceIds.bySource].map(([sourceId, { id }]) => [sourceId, id]))
 
   /* ---------- Looks: iguais (mesmo nome e mesmas peças) viram um só, somando os usos ---------- */
-  type Group = { first: Json; name: string; pieces: string[]; wears: number; members: string[] }
+  // `lead` é o look do grupo usado mais recentemente: é ele que define a posição do grupo na lista.
+  type Group = { first: Json; lead: Json; name: string; pieces: string[]; wears: number; members: string[] }
   const groups = new Map<string, Group>()
   const feedLooks = list(feed, 'looks', BYOS_LABEL)
     .filter((look) => {
       // Nome privado: o look não é gravado (nem como oculto: o repositório é público). Excluído antes: continua fora.
+      // Sem data de último uso: o look não está no diário, e o site só mostra looks usados.
       const ok =
         !!cleanText(look.name) &&
         typeof look.createdAt === 'string' &&
+        isDay(look.lastWornOn) &&
         !isPrivateName(String(look.name), options.hideTerms) &&
         !excluded.has(String(look.id))
       if (!ok) skipped++
@@ -86,8 +98,9 @@ export function buildWardrobe(feed: Json, current: Wardrobe, options: WardrobeOp
     if (group) {
       group.wears += int(look.wearCount) ?? 0
       group.members.push(String(look.id))
+      if (byRecentUse(look, group.lead) < 0) group.lead = look
     } else {
-      groups.set(key, { first: look, name, pieces: sitePieces, wears: int(look.wearCount) ?? 0, members: [String(look.id)] })
+      groups.set(key, { first: look, lead: look, name, pieces: sitePieces, wears: int(look.wearCount) ?? 0, members: [String(look.id)] })
     }
   }
   const lookKey = (name: string, lookPieces: string[]) => `${naturalKey(name)}|${[...lookPieces].sort(byCodepoint).join(',')}`
@@ -109,7 +122,18 @@ export function buildWardrobe(feed: Json, current: Wardrobe, options: WardrobeOp
     }
     return true
   })
-  const looks: Look[] = published.map((group) => {
+  // Só os LOOK_LIMIT usados mais recentemente, do último uso para o mais antigo (um look oculto não ocupa lugar).
+  published.sort((a, b) => byRecentUse(a.lead, b.lead))
+  let shown = 0
+  const recent = published.filter((group) => {
+    if (shown >= LOOK_LIMIT) {
+      skipped++
+      return false
+    }
+    if (!lookIds.bySource.get(String(group.first.id))!.previous?.hidden) shown++
+    return true
+  })
+  const looks: Look[] = recent.map((group) => {
     const look = group.first
     const { id, previous } = lookIds.bySource.get(String(look.id))!
     const perfume = look.perfume as Json | undefined

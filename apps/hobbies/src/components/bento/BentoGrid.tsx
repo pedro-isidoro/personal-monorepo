@@ -125,7 +125,7 @@ export function BentoGrid({ onOpen }: { onOpen: (id: PanelId) => void }) {
         )}
 
         {readingNow && (
-          <Tile size="small" label={`Abrir leitura: lendo agora ${readingNow.title}`} onOpen={() => onOpen('leitura')} className="bg-surface">
+          <Tile size="small" label={`Abrir leitura: lendo agora, ${readingNow.title}`} onOpen={() => onOpen('leitura')} className="bg-surface">
             <span className="flex h-full items-center gap-4 p-5">
               {readingNow.cover ? (
                 <img src={readingNow.cover} alt="" loading="lazy" className="h-full max-h-32 w-auto shrink-0 rounded-md border border-line object-cover md:max-h-28" />

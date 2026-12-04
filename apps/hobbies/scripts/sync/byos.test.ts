@@ -2,6 +2,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
+import { LOOK_LIMIT } from '../../src/data/looks.ts'
 import type { Wardrobe } from '../../src/data/types.ts'
 import { buildWardrobe, parseByosFeed, toFraming } from './byos.ts'
 import { SchemaVersionError } from './feed.ts'
@@ -17,7 +18,7 @@ describe('buildWardrobe', () => {
 
   it('publica só os campos permitidos (nada de notas, datas de uso, volume…)', () => {
     const json = JSON.stringify(wardrobe)
-    for (const word of ['notes', 'nota que nunca', 'observação privada', 'wornOn', '2026-11-01', 'volumeMl', 'isAvailable', 'createdAt']) {
+    for (const word of ['notes', 'nota que nunca', 'observação privada', 'wornOn', 'WornOn', '2026-11-01', '2026-11-28', 'volumeMl', 'isAvailable', 'createdAt']) {
       expect(json).not.toContain(word)
     }
   })
@@ -53,6 +54,46 @@ describe('buildWardrobe', () => {
   it('look com termo sensível não é gravado (nem oculto: o repositório é público) e não vira novidade', () => {
     expect(JSON.stringify(wardrobe)).not.toContain('Reunião')
     expect(activity.map((item) => item.id)).toEqual(['look-new:look-do-domingo', 'piece-new:relogio-novo'])
+  })
+
+  it('looks do último uso para o mais antigo (a data do uso não é gravada)', () => {
+    expect(wardrobe.looks.map((look) => look.name)).toEqual(['Look do Domingo', 'Look de Sexta'])
+  })
+
+  it(`só os ${LOOK_LIMIT} looks usados mais recentemente; look sem data de uso fica de fora`, () => {
+    const base = JSON.parse(raw)
+    const template = base.looks[2]
+    const many = Array.from({ length: LOOK_LIMIT + 2 }, (_, n) => ({
+      ...template,
+      id: `00000000-0000-0000-0000-0000000d${String(n).padStart(4, '0')}`,
+      name: `Look ${String(n + 1).padStart(2, '0')}`,
+      lastWornOn: `2026-11-${String(n + 1).padStart(2, '0')}`,
+    }))
+    const unworn = { ...template, id: '00000000-0000-0000-0000-00000000e001', name: 'Look Nunca Usado', lastWornOn: null }
+    const result = buildWardrobe({ ...base, looks: [...many, unworn] }, empty, options)
+    const names = result.wardrobe.looks.map((look) => look.name)
+    expect(names).toHaveLength(LOOK_LIMIT)
+    expect(names[0]).toBe(`Look ${String(LOOK_LIMIT + 2)}`)
+    expect(names).not.toContain('Look 01')
+    expect(names).not.toContain('Look 02')
+    expect(names).not.toContain('Look Nunca Usado')
+    expect(result.skipped).toBe(2 + 3)
+  })
+
+  it('um look oculto não ocupa lugar entre os mostrados', () => {
+    const base = JSON.parse(raw)
+    const template = base.looks[2]
+    const many = Array.from({ length: LOOK_LIMIT + 1 }, (_, n) => ({
+      ...template,
+      id: `00000000-0000-0000-0000-0000000d${String(n).padStart(4, '0')}`,
+      name: `Look ${String(n + 1).padStart(2, '0')}`,
+      lastWornOn: `2026-11-${String(n + 1).padStart(2, '0')}`,
+    }))
+    const current: Wardrobe = { pieces: [], perfumes: [], looks: [{ id: 'oculto', sourceId: many[LOOK_LIMIT].id, name: `Look ${LOOK_LIMIT + 1}`, wears: 1, pieces: ['camisa-de-linho'], hidden: true }] }
+    const result = buildWardrobe({ ...base, looks: many }, current, options)
+    expect(result.wardrobe.looks).toHaveLength(LOOK_LIMIT + 1)
+    expect(result.wardrobe.looks[0]).toMatchObject({ id: 'oculto', hidden: true })
+    expect(result.wardrobe.looks.filter((look) => !look.hidden)).toHaveLength(LOOK_LIMIT)
   })
 
   it('primeira sincronização: um look antigo que não estava no site entra na lista de exclusão e continua fora', () => {

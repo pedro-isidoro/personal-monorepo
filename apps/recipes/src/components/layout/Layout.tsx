@@ -76,7 +76,7 @@ export function Footer() {
               >
                 {link.label}
                 <ArrowUpRight aria-hidden className="size-3.5" />
-                <span className="sr-only">(abre em nova aba)</span>
+                <span className="sr-only"> (abre em nova aba)</span>
               </a>
             </li>
           ))}

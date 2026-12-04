@@ -1,70 +1,8 @@
 {
   "looks": [
     {
-      "id": "confortavel-not-simple",
-      "sourceId": "fde831a3-4b63-45ad-b44b-76a0112f3ad0",
-      "name": "Confortável - Not simple",
-      "style": "Streetwear",
-      "occasion": "Everyday",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Eqaab",
-        "brand": "Al Wataniah"
-      },
-      "pieces": [
-        "bota-850-milho-caterpillar",
-        "calca-cargo-reta-25-de-marco-bivik",
-        "camiseta-oversized-rino-mask-rux-x-berzerk",
-        "colar-corrente-em-camadas-shein",
-        "relogio-vintage-casio"
-      ]
-    },
-    {
-      "id": "dia-de-trabalho",
-      "sourceId": "5609f754-881f-4492-8f22-83d054ba83b3",
-      "name": "Dia de trabalho",
-      "style": "OldMoney",
-      "occasion": "Everyday",
-      "rating": "Like",
-      "wears": 0,
-      "perfume": {
-        "name": "Silver Scent - Platinum",
-        "brand": "Jacques Bogart"
-      },
-      "pieces": [
-        "anel-texturizado-vivara",
-        "bota-coturno-ricardo-almeida",
-        "calca-de-alfaiataria-preta-crawford",
-        "jaqueta-suede-falso-zara",
-        "polo-slim-texturizado-marfinno-x-renner",
-        "relogio-vintage-casio"
-      ]
-    },
-    {
-      "id": "v-de-vinganca",
-      "sourceId": "4440fe82-1985-452d-a583-bb13652eef0d",
-      "name": "V de Vingança",
-      "occasion": "Everyday",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Botica 214 - Dark Mint",
-        "brand": "O Boticário"
-      },
-      "pieces": [
-        "anel-texturizado-vivara",
-        "bota-850-milho-caterpillar",
-        "calca-cargo-reta-25-de-marco-bivik",
-        "camiseta-oversized-scary-kombat-lolja",
-        "colar-corrente-em-camadas-shein",
-        "jaqueta-bomber-de-couro-falso-zara",
-        "relogio-vintage-casio"
-      ]
-    },
-    {
-      "id": "gym-day",
-      "sourceId": "f982c8b2-30a8-498a-af4d-be3ec5c2c133",
+      "id": "gym-day-13",
+      "sourceId": "98c0d672-ce68-4207-8d29-789c23d1cde9",
       "name": "Gym Day",
       "style": "SportyCasual",
       "occasion": "Workout",
@@ -75,16 +13,95 @@
         "brand": "Nautica"
       },
       "pieces": [
-        "blusa-academia-mizuno",
-        "camiseta-oversized-valkyrie-berzerk",
+        "blusa-exercicio-armani-exchange",
+        "camiseta-oversized-eternal-berzerk",
+        "conjunto-termico-segunda-pele-mercado-livre",
+        "short-dry-lobo-preto-alphaco",
+        "tenis-st-runner-v2-sn-bdp-puma"
+      ]
+    },
+    {
+      "id": "gym-day-12",
+      "sourceId": "d2eeb14e-fdd6-4bc6-b77e-ce90b58deca3",
+      "name": "Gym Day",
+      "style": "SportyCasual",
+      "occasion": "Workout",
+      "rating": "Like",
+      "wears": 1,
+      "perfume": {
+        "name": "Voyage",
+        "brand": "Nautica"
+      },
+      "pieces": [
+        "blusa-exercicio-armani-exchange",
+        "camiseta-oversized-fujin-berzerk",
+        "conjunto-termico-segunda-pele-mercado-livre",
+        "short-dry-lobo-preto-alphaco",
+        "tenis-st-runner-v2-sn-bdp-puma"
+      ]
+    },
+    {
+      "id": "gym-day-11",
+      "sourceId": "f1e02a6d-61fe-44fd-8954-dd2037ca9205",
+      "name": "Gym Day",
+      "style": "SportyCasual",
+      "occasion": "Workout",
+      "rating": "Like",
+      "wears": 1,
+      "perfume": {
+        "name": "Voyage",
+        "brand": "Nautica"
+      },
+      "pieces": [
+        "blusa-exercicio-armani-exchange",
+        "camiseta-oversized-dragao-azul-berzerk",
         "conjunto-termico-segunda-pele-mercado-livre",
         "short-dry-basic-preto-alphaco",
         "tenis-st-runner-v2-sn-bdp-puma"
       ]
     },
     {
-      "id": "gym-day-2",
-      "sourceId": "daba142e-1e03-4e35-86c7-bebf1cef6444",
+      "id": "gym-day-5",
+      "sourceId": "de7b82d1-7b07-437b-9eb5-f809acb856c1",
+      "name": "Gym Day",
+      "style": "SportyCasual",
+      "occasion": "Workout",
+      "rating": "Like",
+      "wears": 2,
+      "perfume": {
+        "name": "Voyage",
+        "brand": "Nautica"
+      },
+      "pieces": [
+        "blusa-exercicio-armani-exchange",
+        "camiseta-oversized-geisha-berzerk",
+        "conjunto-termico-segunda-pele-mercado-livre",
+        "short-dry-basic-preto-alphaco",
+        "tenis-st-runner-v2-sn-bdp-puma"
+      ]
+    },
+    {
+      "id": "grandma-s-house",
+      "sourceId": "8e398fc7-9441-4bff-86b5-04179181bbc9",
+      "name": "Grandma's House",
+      "style": "Casual",
+      "occasion": "Everyday",
+      "rating": "Like",
+      "wears": 1,
+      "perfume": {
+        "name": "Kenz Al Malik",
+        "brand": "Al wataniah"
+      },
+      "pieces": [
+        "bermuda-preta",
+        "camiseta-oversized-rino-mask-rux-x-berzerk",
+        "relogio-vintage-casio",
+        "tenis-upland-preto-vans"
+      ]
+    },
+    {
+      "id": "gym-day-10",
+      "sourceId": "db2f6d91-e803-4294-8311-2bbed03a1abb",
       "name": "Gym Day",
       "style": "SportyCasual",
       "occasion": "Workout",
@@ -98,7 +115,190 @@
         "blusa-exercicio-armani-exchange",
         "camiseta-oversized-atlas-berzerk",
         "conjunto-termico-segunda-pele-mercado-livre",
+        "short-dry-lobo-preto-alphaco",
+        "tenis-st-runner-v2-sn-bdp-puma"
+      ]
+    },
+    {
+      "id": "gym-day-9",
+      "sourceId": "e783b704-2d6c-4f28-b35d-569d04289811",
+      "name": "Gym Day",
+      "style": "SportyCasual",
+      "occasion": "Workout",
+      "rating": "Like",
+      "wears": 1,
+      "perfume": {
+        "name": "Voyage",
+        "brand": "Nautica"
+      },
+      "pieces": [
+        "blusa-exercicio-armani-exchange",
+        "camiseta-oversized-docinho-ppg-x-berzerk",
+        "conjunto-termico-segunda-pele-mercado-livre",
+        "short-dry-lobo-preto-alphaco",
+        "tenis-st-runner-v2-sn-bdp-puma"
+      ]
+    },
+    {
+      "id": "gym-day-3",
+      "sourceId": "cec64bbd-4a2f-4245-84be-9d7cd4a10edb",
+      "name": "Gym Day",
+      "style": "SportyCasual",
+      "occasion": "Workout",
+      "rating": "Like",
+      "wears": 2,
+      "perfume": {
+        "name": "Voyage",
+        "brand": "Nautica"
+      },
+      "pieces": [
+        "blusa-exercicio-armani-exchange",
+        "conjunto-termico-segunda-pele-mercado-livre",
         "short-dry-basic-preto-alphaco",
+        "tenis-st-runner-v2-sn-bdp-puma"
+      ]
+    },
+    {
+      "id": "gym-day-8",
+      "sourceId": "5d113ec6-676e-4e4e-8306-ce5e8c32b2e8",
+      "name": "Gym Day",
+      "style": "SportyCasual",
+      "occasion": "Workout",
+      "rating": "Like",
+      "wears": 1,
+      "perfume": {
+        "name": "Voyage",
+        "brand": "Nautica"
+      },
+      "pieces": [
+        "blusa-exercicio-armani-exchange",
+        "camiseta-oversized-valkyrie-berzerk",
+        "conjunto-termico-segunda-pele-mercado-livre",
+        "short-dry-basic-preto-alphaco",
+        "tenis-st-runner-v2-sn-bdp-puma"
+      ]
+    },
+    {
+      "id": "street-do-dia-a-dia",
+      "sourceId": "213dcc42-8d27-43cd-b6a3-e7aa9781b717",
+      "name": "Street do Dia a Dia",
+      "style": "Streetwear",
+      "occasion": "Everyday",
+      "rating": "Like",
+      "wears": 1,
+      "perfume": {
+        "name": "Eqaab",
+        "brand": "Al Wataniah"
+      },
+      "pieces": [
+        "calca-cargo-reta-25-de-marco-bivik",
+        "camiseta-regular-basic",
+        "colar-corrente-em-camadas-shein",
+        "pulseira-banhada-em-prata",
+        "relogio-vintage-casio",
+        "tenis-air-max-sc-masculino-nike"
+      ]
+    },
+    {
+      "id": "gym-day-7",
+      "sourceId": "9018c697-76d0-46be-abf6-0b4358e93d3e",
+      "name": "Gym Day",
+      "style": "SportyCasual",
+      "occasion": "Workout",
+      "rating": "Like",
+      "wears": 1,
+      "perfume": {
+        "name": "Voyage",
+        "brand": "Nautica"
+      },
+      "pieces": [
+        "blusa-exercicio-armani-exchange",
+        "camiseta-oversized-resurrected-berzerk",
+        "conjunto-termico-segunda-pele-mercado-livre",
+        "sapatilha-nautica-training-oficial-fiber",
+        "short-dry-basic-preto-alphaco"
+      ]
+    },
+    {
+      "id": "gym-day-6",
+      "sourceId": "14691ee7-a755-4277-80ec-0e247c814e0c",
+      "name": "Gym Day",
+      "style": "SportyCasual",
+      "occasion": "Workout",
+      "rating": "Like",
+      "wears": 1,
+      "perfume": {
+        "name": "Voyage",
+        "brand": "Nautica"
+      },
+      "pieces": [
+        "blusa-exercicio-armani-exchange",
+        "camiseta-oversized-fujin-berzerk",
+        "conjunto-termico-segunda-pele-mercado-livre",
+        "short-dry-basic-preto-alphaco",
+        "tenis-st-runner-v2-sn-bdp-puma"
+      ]
+    },
+    {
+      "id": "movie-s-night-3",
+      "sourceId": "a04ee5c2-ee72-453f-9e70-32260bcd10a4",
+      "name": "Movie's Night",
+      "style": "Casual",
+      "occasion": "Everyday",
+      "rating": "Like",
+      "wears": 1,
+      "perfume": {
+        "name": "Botica 214 - Dark Mint",
+        "brand": "O Boticário"
+      },
+      "pieces": [
+        "bermuda-preta",
+        "camiseta-oversized-the-fellowship-lolja",
+        "colar-corrente-em-camadas-shein",
+        "pulseira-banhada-em-prata",
+        "relogio-vintage-casio",
+        "tenis-air-max-sc-masculino-nike"
+      ]
+    },
+    {
+      "id": "movie-s-night-2",
+      "sourceId": "99bc4f75-ebf5-4462-a48f-9e9e0de9c105",
+      "name": "Movie's Night",
+      "style": "Streetwear",
+      "occasion": "Everyday",
+      "rating": "Like",
+      "wears": 1,
+      "perfume": {
+        "name": "Botica 214 - Dark Mint",
+        "brand": "O Boticário"
+      },
+      "pieces": [
+        "calca-jeans-azul-original-jeans",
+        "camiseta-oversized-the-fellowship-lolja",
+        "colar-corrente-em-camadas-shein",
+        "jaqueta-jeans-trade-thing-mark",
+        "pulseira-banhada-em-prata",
+        "relogio-vintage-casio",
+        "tenis-air-max-sc-masculino-nike"
+      ]
+    },
+    {
+      "id": "gym-day-4",
+      "sourceId": "46ec8a72-ead7-4e10-9aad-1744126511fb",
+      "name": "Gym Day",
+      "style": "SportyCasual",
+      "occasion": "Workout",
+      "rating": "Like",
+      "wears": 1,
+      "perfume": {
+        "name": "Voyage",
+        "brand": "Nautica"
+      },
+      "pieces": [
+        "blusa-exercicio-armani-exchange",
+        "camiseta-oversized-macaco-louco-ppg-x-berzerk",
+        "conjunto-termico-segunda-pele-mercado-livre",
+        "short-dry-lobo-preto-alphaco",
         "tenis-st-runner-v2-sn-bdp-puma"
       ]
     },
@@ -126,211 +326,8 @@
       ]
     },
     {
-      "id": "gym-day-3",
-      "sourceId": "cec64bbd-4a2f-4245-84be-9d7cd4a10edb",
-      "name": "Gym Day",
-      "style": "SportyCasual",
-      "occasion": "Workout",
-      "rating": "Like",
-      "wears": 2,
-      "perfume": {
-        "name": "Voyage",
-        "brand": "Nautica"
-      },
-      "pieces": [
-        "blusa-exercicio-armani-exchange",
-        "conjunto-termico-segunda-pele-mercado-livre",
-        "short-dry-basic-preto-alphaco",
-        "tenis-st-runner-v2-sn-bdp-puma"
-      ]
-    },
-    {
-      "id": "gym-day-4",
-      "sourceId": "46ec8a72-ead7-4e10-9aad-1744126511fb",
-      "name": "Gym Day",
-      "style": "SportyCasual",
-      "occasion": "Workout",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Voyage",
-        "brand": "Nautica"
-      },
-      "pieces": [
-        "blusa-exercicio-armani-exchange",
-        "camiseta-oversized-macaco-louco-ppg-x-berzerk",
-        "conjunto-termico-segunda-pele-mercado-livre",
-        "short-dry-lobo-preto-alphaco",
-        "tenis-st-runner-v2-sn-bdp-puma"
-      ]
-    },
-    {
-      "id": "movie-s-night-2",
-      "sourceId": "99bc4f75-ebf5-4462-a48f-9e9e0de9c105",
-      "name": "Movie's Night",
-      "style": "Streetwear",
-      "occasion": "Everyday",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Botica 214 - Dark Mint",
-        "brand": "O Boticário"
-      },
-      "pieces": [
-        "calca-jeans-azul-original-jeans",
-        "camiseta-oversized-the-fellowship-lolja",
-        "colar-corrente-em-camadas-shein",
-        "jaqueta-jeans-trade-thing-mark",
-        "pulseira-banhada-em-prata",
-        "relogio-vintage-casio",
-        "tenis-air-max-sc-masculino-nike"
-      ]
-    },
-    {
-      "id": "movie-s-night-3",
-      "sourceId": "a04ee5c2-ee72-453f-9e70-32260bcd10a4",
-      "name": "Movie's Night",
-      "style": "Casual",
-      "occasion": "Everyday",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Botica 214 - Dark Mint",
-        "brand": "O Boticário"
-      },
-      "pieces": [
-        "bermuda-preta",
-        "camiseta-oversized-the-fellowship-lolja",
-        "colar-corrente-em-camadas-shein",
-        "pulseira-banhada-em-prata",
-        "relogio-vintage-casio",
-        "tenis-air-max-sc-masculino-nike"
-      ]
-    },
-    {
-      "id": "gym-day-5",
-      "sourceId": "de7b82d1-7b07-437b-9eb5-f809acb856c1",
-      "name": "Gym Day",
-      "style": "SportyCasual",
-      "occasion": "Workout",
-      "rating": "Like",
-      "wears": 2,
-      "perfume": {
-        "name": "Voyage",
-        "brand": "Nautica"
-      },
-      "pieces": [
-        "blusa-exercicio-armani-exchange",
-        "camiseta-oversized-geisha-berzerk",
-        "conjunto-termico-segunda-pele-mercado-livre",
-        "short-dry-basic-preto-alphaco",
-        "tenis-st-runner-v2-sn-bdp-puma"
-      ]
-    },
-    {
-      "id": "gym-day-6",
-      "sourceId": "14691ee7-a755-4277-80ec-0e247c814e0c",
-      "name": "Gym Day",
-      "style": "SportyCasual",
-      "occasion": "Workout",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Voyage",
-        "brand": "Nautica"
-      },
-      "pieces": [
-        "blusa-exercicio-armani-exchange",
-        "camiseta-oversized-fujin-berzerk",
-        "conjunto-termico-segunda-pele-mercado-livre",
-        "short-dry-basic-preto-alphaco",
-        "tenis-st-runner-v2-sn-bdp-puma"
-      ]
-    },
-    {
-      "id": "gym-day-7",
-      "sourceId": "9018c697-76d0-46be-abf6-0b4358e93d3e",
-      "name": "Gym Day",
-      "style": "SportyCasual",
-      "occasion": "Workout",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Voyage",
-        "brand": "Nautica"
-      },
-      "pieces": [
-        "blusa-exercicio-armani-exchange",
-        "camiseta-oversized-resurrected-berzerk",
-        "conjunto-termico-segunda-pele-mercado-livre",
-        "sapatilha-nautica-training-oficial-fiber",
-        "short-dry-basic-preto-alphaco"
-      ]
-    },
-    {
-      "id": "street-do-dia-a-dia",
-      "sourceId": "213dcc42-8d27-43cd-b6a3-e7aa9781b717",
-      "name": "Street do Dia a Dia",
-      "style": "Streetwear",
-      "occasion": "Everyday",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Eqaab",
-        "brand": "Al Wataniah"
-      },
-      "pieces": [
-        "calca-cargo-reta-25-de-marco-bivik",
-        "camiseta-regular-basic",
-        "colar-corrente-em-camadas-shein",
-        "pulseira-banhada-em-prata",
-        "relogio-vintage-casio",
-        "tenis-air-max-sc-masculino-nike"
-      ]
-    },
-    {
-      "id": "gym-day-8",
-      "sourceId": "5d113ec6-676e-4e4e-8306-ce5e8c32b2e8",
-      "name": "Gym Day",
-      "style": "SportyCasual",
-      "occasion": "Workout",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Voyage",
-        "brand": "Nautica"
-      },
-      "pieces": [
-        "blusa-exercicio-armani-exchange",
-        "camiseta-oversized-valkyrie-berzerk",
-        "conjunto-termico-segunda-pele-mercado-livre",
-        "short-dry-basic-preto-alphaco",
-        "tenis-st-runner-v2-sn-bdp-puma"
-      ]
-    },
-    {
-      "id": "gym-day-9",
-      "sourceId": "e783b704-2d6c-4f28-b35d-569d04289811",
-      "name": "Gym Day",
-      "style": "SportyCasual",
-      "occasion": "Workout",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Voyage",
-        "brand": "Nautica"
-      },
-      "pieces": [
-        "blusa-exercicio-armani-exchange",
-        "camiseta-oversized-docinho-ppg-x-berzerk",
-        "conjunto-termico-segunda-pele-mercado-livre",
-        "short-dry-lobo-preto-alphaco",
-        "tenis-st-runner-v2-sn-bdp-puma"
-      ]
-    },
-    {
-      "id": "gym-day-10",
-      "sourceId": "db2f6d91-e803-4294-8311-2bbed03a1abb",
+      "id": "gym-day-2",
+      "sourceId": "daba142e-1e03-4e35-86c7-bebf1cef6444",
       "name": "Gym Day",
       "style": "SportyCasual",
       "occasion": "Workout",
@@ -344,32 +341,13 @@
         "blusa-exercicio-armani-exchange",
         "camiseta-oversized-atlas-berzerk",
         "conjunto-termico-segunda-pele-mercado-livre",
-        "short-dry-lobo-preto-alphaco",
+        "short-dry-basic-preto-alphaco",
         "tenis-st-runner-v2-sn-bdp-puma"
       ]
     },
     {
-      "id": "grandma-s-house",
-      "sourceId": "8e398fc7-9441-4bff-86b5-04179181bbc9",
-      "name": "Grandma's House",
-      "style": "Casual",
-      "occasion": "Everyday",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Kenz Al Malik",
-        "brand": "Al wataniah"
-      },
-      "pieces": [
-        "bermuda-preta",
-        "camiseta-oversized-rino-mask-rux-x-berzerk",
-        "relogio-vintage-casio",
-        "tenis-upland-preto-vans"
-      ]
-    },
-    {
-      "id": "gym-day-11",
-      "sourceId": "f1e02a6d-61fe-44fd-8954-dd2037ca9205",
+      "id": "gym-day",
+      "sourceId": "f982c8b2-30a8-498a-af4d-be3ec5c2c133",
       "name": "Gym Day",
       "style": "SportyCasual",
       "occasion": "Workout",
@@ -380,51 +358,52 @@
         "brand": "Nautica"
       },
       "pieces": [
-        "blusa-exercicio-armani-exchange",
-        "camiseta-oversized-dragao-azul-berzerk",
+        "blusa-academia-mizuno",
+        "camiseta-oversized-valkyrie-berzerk",
         "conjunto-termico-segunda-pele-mercado-livre",
         "short-dry-basic-preto-alphaco",
         "tenis-st-runner-v2-sn-bdp-puma"
       ]
     },
     {
-      "id": "gym-day-12",
-      "sourceId": "d2eeb14e-fdd6-4bc6-b77e-ce90b58deca3",
-      "name": "Gym Day",
-      "style": "SportyCasual",
-      "occasion": "Workout",
+      "id": "v-de-vinganca",
+      "sourceId": "4440fe82-1985-452d-a583-bb13652eef0d",
+      "name": "V de Vingança",
+      "occasion": "Everyday",
       "rating": "Like",
       "wears": 1,
       "perfume": {
-        "name": "Voyage",
-        "brand": "Nautica"
+        "name": "Botica 214 - Dark Mint",
+        "brand": "O Boticário"
       },
       "pieces": [
-        "blusa-exercicio-armani-exchange",
-        "camiseta-oversized-fujin-berzerk",
-        "conjunto-termico-segunda-pele-mercado-livre",
-        "short-dry-lobo-preto-alphaco",
-        "tenis-st-runner-v2-sn-bdp-puma"
+        "anel-texturizado-vivara",
+        "bota-850-milho-caterpillar",
+        "calca-cargo-reta-25-de-marco-bivik",
+        "camiseta-oversized-scary-kombat-lolja",
+        "colar-corrente-em-camadas-shein",
+        "jaqueta-bomber-de-couro-falso-zara",
+        "relogio-vintage-casio"
       ]
     },
     {
-      "id": "gym-day-13",
-      "sourceId": "98c0d672-ce68-4207-8d29-789c23d1cde9",
-      "name": "Gym Day",
-      "style": "SportyCasual",
-      "occasion": "Workout",
+      "id": "confortavel-not-simple",
+      "sourceId": "fde831a3-4b63-45ad-b44b-76a0112f3ad0",
+      "name": "Confortável - Not simple",
+      "style": "Streetwear",
+      "occasion": "Everyday",
       "rating": "Like",
       "wears": 1,
       "perfume": {
-        "name": "Voyage",
-        "brand": "Nautica"
+        "name": "Eqaab",
+        "brand": "Al Wataniah"
       },
       "pieces": [
-        "blusa-exercicio-armani-exchange",
-        "camiseta-oversized-eternal-berzerk",
-        "conjunto-termico-segunda-pele-mercado-livre",
-        "short-dry-lobo-preto-alphaco",
-        "tenis-st-runner-v2-sn-bdp-puma"
+        "bota-850-milho-caterpillar",
+        "calca-cargo-reta-25-de-marco-bivik",
+        "camiseta-oversized-rino-mask-rux-x-berzerk",
+        "colar-corrente-em-camadas-shein",
+        "relogio-vintage-casio"
       ]
     },
     {
@@ -448,6 +427,27 @@
         "pulseira-banhada-em-prata",
         "relogio-vintage-casio",
         "tenis-ebernon-low-nike"
+      ]
+    },
+    {
+      "id": "dia-de-trabalho",
+      "sourceId": "5609f754-881f-4492-8f22-83d054ba83b3",
+      "name": "Dia de trabalho",
+      "style": "OldMoney",
+      "occasion": "Everyday",
+      "rating": "Like",
+      "wears": 0,
+      "perfume": {
+        "name": "Silver Scent - Platinum",
+        "brand": "Jacques Bogart"
+      },
+      "pieces": [
+        "anel-texturizado-vivara",
+        "bota-coturno-ricardo-almeida",
+        "calca-de-alfaiataria-preta-crawford",
+        "jaqueta-suede-falso-zara",
+        "polo-slim-texturizado-marfinno-x-renner",
+        "relogio-vintage-casio"
       ]
     }
   ],
