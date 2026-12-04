@@ -14,7 +14,8 @@ export interface Hobby {
   tagline: string
   /** Texto de abertura da gaveta de detalhes. */
   intro: string[]
-  image?: { src: string; alt: string }
+  /** `position`: ponto de foco do recorte (CSS `object-position`), quando o centro da foto não é o assunto. */
+  image?: { src: string; alt: string; position?: string }
 }
 
 /* ---------- Cinema (lista local, sem API em tempo de execução) ---------- */

@@ -9,6 +9,7 @@ export function PanelIntro({ hobby, aside }: { hobby: Hobby; aside?: ReactNode }
         <img
           src={hobby.image.src}
           alt={hobby.image.alt}
+          style={{ objectPosition: hobby.image.position }}
           className="aspect-[16/10] w-full rounded-2xl border border-line object-cover"
           loading="lazy"
           decoding="async"

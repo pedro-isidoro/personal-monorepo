@@ -46,7 +46,11 @@ export const hobbies: Hobby[] = [
     intro: [
       'Toco contrabaixo e canto. Em paralelo, estudo sonoplastia e áudio por conta própria, aprendendo mixagem na prática.',
     ],
-    image: { src: '/images/hobbies/bass.webp', alt: 'Pedro tocando contrabaixo e cantando no palco' },
+    image: {
+      src: '/images/hobbies/bass.webp',
+      alt: 'Pedro de boné e camisa clara, segurando o contrabaixo no estúdio',
+      position: '100% 35%',
+    },
   },
   {
     id: 'moda',

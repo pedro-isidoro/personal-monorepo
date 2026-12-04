@@ -69,6 +69,7 @@ function PhotoTile({ hobby, children }: { hobby: Hobby; children?: ReactNode }) 
         <img
           src={hobby.image.src}
           alt=""
+          style={{ objectPosition: hobby.image.position }}
           loading="lazy"
           decoding="async"
           className="absolute inset-0 size-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.03]"

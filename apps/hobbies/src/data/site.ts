@@ -4,7 +4,7 @@ export const site = {
   title: 'Hobbies',
   intro:
     'Treino, filmes, livros, música e estilo: o registro do que ocupa meu tempo livre.',
-  avatar: { src: '/images/hobbies/avatar.webp', alt: 'Ilustração de Pedro programando no quarto' },
+  avatar: { src: '/images/hobbies/avatar.webp', alt: 'Pedro de camisa branca e gravata preta, tirando uma foto no espelho' },
   links: {
     portfolio: 'https://portfolio-2026-lime-rho.vercel.app',
     github: 'https://github.com/pedro-isidoro',
