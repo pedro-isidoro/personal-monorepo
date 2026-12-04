@@ -1,6 +1,7 @@
 [
   {
     "id": "a-abolicao-do-homem",
+    "sourceId": "bb775b82-a78b-4cbd-9cd5-8ddd2ae9746b",
     "title": "A Abolição do Homem",
     "author": "C. S. Lewis",
     "publisher": "Thomas Nelson",
@@ -9,7 +10,7 @@
       "Philosophy",
       "Nonfiction"
     ],
-    "rating": 3.0,
+    "rating": 3,
     "cover": "/images/books/a-abolicao-do-homem.webp",
     "formats": [
       {
@@ -21,27 +22,8 @@
     ]
   },
   {
-    "id": "a-guerra-aerea-1939-1945-o-papel-da-aviacao-na-sgm",
-    "title": "A Guerra Aérea 1939-1945 - O Papel da Aviação na SGM",
-    "author": "David Baker",
-    "publisher": "Pé da Letra",
-    "pages": 276,
-    "genres": [
-      "Historical",
-      "Nonfiction"
-    ],
-    "cover": "/images/books/a-guerra-aerea-1939-1945-o-papel-da-aviacao-na-sgm.webp",
-    "formats": [
-      {
-        "format": "Physical",
-        "status": "ToRead",
-        "finishedMonth": null,
-        "finishedYear": null
-      }
-    ]
-  },
-  {
     "id": "a-joia-das-sete-estrelas",
+    "sourceId": "49dd7366-5870-4a8e-9968-1692cedd4dd8",
     "title": "A Joia das Sete Estrelas",
     "author": "Bram Stoker",
     "publisher": "Pé da Letra",
@@ -50,7 +32,7 @@
       "Horror",
       "Classic"
     ],
-    "rating": 4.0,
+    "rating": 4,
     "cover": "/images/books/a-joia-das-sete-estrelas.webp",
     "formats": [
       {
@@ -63,6 +45,7 @@
   },
   {
     "id": "a-rainha-do-nada",
+    "sourceId": "fc5a8fef-b428-4184-8389-d75fd615828d",
     "title": "A Rainha do Nada",
     "author": "Holly Black",
     "series": "O Povo do Ar",
@@ -72,7 +55,7 @@
       "Fantasy",
       "Romance"
     ],
-    "rating": 4.0,
+    "rating": 4,
     "cover": "/images/books/a-rainha-do-nada.webp",
     "formats": [
       {
@@ -85,6 +68,7 @@
   },
   {
     "id": "a-regra-e-nao-ter-regras-a-netflix-e-a-cultura-da-reinvencao",
+    "sourceId": "3a29f688-deb7-4744-ac62-b8337fb5910a",
     "title": "A regra é não ter regras: A netflix e a cultura da reinvenção",
     "author": "Erin Meyer",
     "publisher": "Intrínseca",
@@ -92,7 +76,7 @@
     "genres": [
       "Nonfiction"
     ],
-    "rating": 3.0,
+    "rating": 3,
     "cover": "/images/books/a-regra-e-nao-ter-regras-a-netflix-e-a-cultura-da-reinvencao.webp",
     "formats": [
       {
@@ -105,6 +89,7 @@
   },
   {
     "id": "arsene-lupin-a-agulha-oca",
+    "sourceId": "4524bbae-a134-4063-b526-499e0416a821",
     "title": "Arsène Lupin - A Agulha Oca",
     "author": "Maurice Leblanc",
     "genres": [
@@ -123,6 +108,7 @@
   },
   {
     "id": "as-cronicas-de-narnia",
+    "sourceId": "b6278863-cb7b-4414-8ca8-f1f06f768992",
     "title": "As Crônicas de Nárnia",
     "author": "C. S. Lewis",
     "publisher": "WMF Martins Fontes",
@@ -145,6 +131,7 @@
   },
   {
     "id": "as-cronicas-dos-kane-a-piramide-vermelha",
+    "sourceId": "4c5c4fcc-2795-4cd0-a9ef-91ae6e235294",
     "title": "As Crônicas dos Kane - A Pirâmide Vermelha",
     "author": "Rick Riordan",
     "series": "As Crônicas dos Kane",
@@ -168,6 +155,7 @@
   },
   {
     "id": "as-cronicas-dos-kane-a-sombra-da-serpente",
+    "sourceId": "0cec1a30-a88a-494e-ba89-393df6b5cae7",
     "title": "As Crônicas dos Kane - A Sombra da Serpente",
     "author": "Rick Riordan",
     "series": "As Crônicas dos Kane",
@@ -178,7 +166,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 4.0,
+    "rating": 4,
     "cover": "/images/books/as-cronicas-dos-kane-a-sombra-da-serpente.webp",
     "formats": [
       {
@@ -191,6 +179,7 @@
   },
   {
     "id": "as-cronicas-dos-kane-o-trono-de-fogo",
+    "sourceId": "e29d8f92-82e0-4250-b4f1-4c06daad899c",
     "title": "As Crônicas dos Kane - O Trono de Fogo",
     "author": "Rick Riordan",
     "series": "As Crônicas dos Kane",
@@ -201,7 +190,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 4.0,
+    "rating": 4,
     "cover": "/images/books/as-cronicas-dos-kane-o-trono-de-fogo.webp",
     "formats": [
       {
@@ -214,6 +203,7 @@
   },
   {
     "id": "as-provacoes-de-apolo-i-o-oraculo-oculto",
+    "sourceId": "be6fc775-a9d8-41ca-a0a7-c316f3a17b89",
     "title": "As Provações de Apolo I - O Oráculo Oculto",
     "author": "Rick Riordan",
     "series": "As Provações de Apolo",
@@ -236,6 +226,7 @@
   },
   {
     "id": "as-provacoes-de-apolo-ii-a-profecia-das-sombras",
+    "sourceId": "c8dd57dd-5138-4d5c-be3d-3dfeeb36b64e",
     "title": "As Provações de Apolo II - A Profecia das Sombras",
     "author": "Rick Riordan",
     "series": "As Provações de Apolo",
@@ -258,6 +249,7 @@
   },
   {
     "id": "as-provacoes-de-apolo-iii-o-labirinto-de-fogo",
+    "sourceId": "322e8479-8a5a-4f7f-aaf4-13ad0bc74103",
     "title": "As Provações de Apolo III - O Labirinto de Fogo",
     "author": "Rick Riordan",
     "series": "As Provações de Apolo",
@@ -280,6 +272,7 @@
   },
   {
     "id": "as-provacoes-de-apolo-iv-a-tumba-do-tirano",
+    "sourceId": "0a715e96-934b-49bf-ac31-4279444627d8",
     "title": "As Provações de Apolo IV - A Tumba do Tirano",
     "author": "Rick Riordan",
     "series": "As Provações de Apolo",
@@ -302,6 +295,7 @@
   },
   {
     "id": "as-provacoes-de-apolo-v-a-torre-de-nero",
+    "sourceId": "df7a4d06-3647-40ac-8ef8-97bd1dd3fdc4",
     "title": "As Provações de Apolo V - A Torre de Nero",
     "author": "Rick Riordan",
     "series": "As Provações de Apolo",
@@ -324,6 +318,7 @@
   },
   {
     "id": "assassinatos-da-mafia",
+    "sourceId": "ce3d12bc-8491-4f55-ad6b-5cf893f1b88e",
     "title": "Assassinatos da Máfia",
     "author": "M. A. Frasca",
     "publisher": "Pé da Letra",
@@ -343,6 +338,7 @@
   },
   {
     "id": "box-dale-carnegie",
+    "sourceId": "4bd6a8b1-fa85-4edf-ae7b-1f81cf7a55ab",
     "title": "Box Dale Carnegie",
     "author": "Dale Carnegie",
     "publisher": "Sextante",
@@ -350,7 +346,7 @@
     "genres": [
       "SelfHelp"
     ],
-    "rating": 3.0,
+    "rating": 3,
     "cover": "/images/books/box-dale-carnegie.webp",
     "formats": [
       {
@@ -363,6 +359,7 @@
   },
   {
     "id": "cartas-a-um-jovem-poeta",
+    "sourceId": "bc490d66-7519-4dcf-83f1-11658a734258",
     "title": "Cartas a um Jovem Poeta",
     "author": "Rainer Maria Rilke",
     "publisher": "Antígona",
@@ -371,7 +368,7 @@
       "Classic",
       "Nonfiction"
     ],
-    "rating": 3.0,
+    "rating": 3,
     "cover": "/images/books/cartas-a-um-jovem-poeta.webp",
     "formats": [
       {
@@ -384,6 +381,7 @@
   },
   {
     "id": "como-fazer-alguem-gostar-de-voce-em-90-segundos",
+    "sourceId": "30f3ae70-75d6-41c3-86e7-8d8915458c01",
     "title": "Como fazer alguém gostar de você em 90 segundos",
     "author": "Nicholas Boothman",
     "publisher": "Universo dos Livros",
@@ -391,7 +389,7 @@
     "genres": [
       "SelfHelp"
     ],
-    "rating": 3.0,
+    "rating": 3,
     "cover": "/images/books/como-fazer-alguem-gostar-de-voce-em-90-segundos.webp",
     "formats": [
       {
@@ -404,6 +402,7 @@
   },
   {
     "id": "dias-melhores-pra-sempre",
+    "sourceId": "b6c18094-d92e-4ec8-bbbe-3e3bd08867d9",
     "title": "Dias Melhores pra Sempre",
     "author": "Mauricio Gomyde",
     "publisher": "Pé da Letra",
@@ -425,6 +424,7 @@
   },
   {
     "id": "diario-de-um-banana-1",
+    "sourceId": "b210016a-ef44-452d-bc36-9788557fa2dd",
     "title": "Diário de um Banana 1",
     "author": "Jeff Kinney",
     "series": "Diário de um Banana",
@@ -446,6 +446,7 @@
   },
   {
     "id": "diario-de-um-banana-2",
+    "sourceId": "ce3484aa-b4eb-4cea-936c-079f96ac8417",
     "title": "Diário de um Banana 2",
     "author": "Jeff Kinney",
     "series": "Diário de um Banana",
@@ -467,6 +468,7 @@
   },
   {
     "id": "diario-de-um-banana-3",
+    "sourceId": "18f14bbd-36e7-4a50-9328-dfb5e4e2f4e2",
     "title": "Diário de um Banana 3",
     "author": "Jeff Kinney",
     "series": "Diário de um Banana",
@@ -488,6 +490,7 @@
   },
   {
     "id": "diario-de-um-banana-4",
+    "sourceId": "09db0e8d-6ff9-4a18-b54d-17563a68a4dd",
     "title": "Diário de um Banana 4",
     "author": "Jeff Kinney",
     "series": "Diário de um Banana",
@@ -509,6 +512,7 @@
   },
   {
     "id": "diario-de-um-banana-5",
+    "sourceId": "4d4c9d79-2d19-46e3-97eb-d5b6ecb50a9c",
     "title": "Diário de um Banana 5",
     "author": "Jeff Kinney",
     "series": "Diário de um Banana",
@@ -530,6 +534,7 @@
   },
   {
     "id": "diario-de-um-banana-6",
+    "sourceId": "5931b70e-a37a-44c0-afed-f4590f40faa4",
     "title": "Diário de um Banana 6",
     "author": "Jeff Kinney",
     "series": "Diário de um Banana",
@@ -551,6 +556,7 @@
   },
   {
     "id": "diario-de-um-banana-7",
+    "sourceId": "1be5b7f6-25c9-46ec-9194-5caf42f5a2fa",
     "title": "Diário de um Banana 7",
     "author": "Jeff Kinney",
     "series": "Diário de um Banana",
@@ -572,6 +578,7 @@
   },
   {
     "id": "diario-de-um-banana-8",
+    "sourceId": "9b026191-7e5b-4204-9344-ffc9b3fd8bd4",
     "title": "Diário de um Banana 8",
     "author": "Jeff Kinney",
     "series": "Diário de um Banana",
@@ -593,6 +600,7 @@
   },
   {
     "id": "diario-de-um-banana-9",
+    "sourceId": "66093ffa-bd02-463d-97a6-038cd0e61d83",
     "title": "Diário de um Banana 9",
     "author": "Jeff Kinney",
     "series": "Diário de um Banana",
@@ -614,6 +622,7 @@
   },
   {
     "id": "entre-monstros-e-fantasmas",
+    "sourceId": "ec5311c2-6954-427a-b314-57b9372ac5d0",
     "title": "Entre monstros e fantasmas",
     "author": "M.R. Fournet",
     "publisher": "Faro Editorial",
@@ -621,7 +630,7 @@
     "genres": [
       "Horror"
     ],
-    "rating": 4.0,
+    "rating": 4,
     "cover": "/images/books/entre-monstros-e-fantasmas.webp",
     "formats": [
       {
@@ -634,6 +643,7 @@
   },
   {
     "id": "frankenstein",
+    "sourceId": "334563e8-9768-4594-8065-642f64ba5529",
     "title": "Frankenstein",
     "author": "Mary Shelley",
     "publisher": "Pé da Letra",
@@ -643,7 +653,7 @@
       "ScienceFiction",
       "Classic"
     ],
-    "rating": 5.0,
+    "rating": 5,
     "cover": "/images/books/frankenstein.webp",
     "formats": [
       {
@@ -656,6 +666,7 @@
   },
   {
     "id": "gente-pobre",
+    "sourceId": "e1bcdc06-c116-49fb-9e13-f8af21bf7fb6",
     "title": "Gente Pobre",
     "author": "Dostoiévski",
     "publisher": "Pé da Letra",
@@ -664,7 +675,7 @@
       "Drama",
       "Classic"
     ],
-    "rating": 3.0,
+    "rating": 3,
     "cover": "/images/books/gente-pobre.webp",
     "formats": [
       {
@@ -677,6 +688,7 @@
   },
   {
     "id": "grandes-contos",
+    "sourceId": "2755d3a7-3820-40e6-a38d-315bdf3f5313",
     "title": "Grandes Contos",
     "author": "H. P. Lovecraft",
     "publisher": "Martin Claret",
@@ -697,6 +709,7 @@
   },
   {
     "id": "grishaverso-ruina-e-ascensao",
+    "sourceId": "53829fed-ad87-4ee3-b3a6-bffc24bca735",
     "title": "Grishaverso - Ruína e Ascensão",
     "author": "Leigh Bardugo",
     "series": "Grishaverso",
@@ -717,6 +730,7 @@
   },
   {
     "id": "grishaverso-sol-e-tormenta",
+    "sourceId": "503cc539-259b-49d0-8eaf-53858ff2de83",
     "title": "Grishaverso - Sol e Tormenta",
     "author": "Leigh Bardugo",
     "series": "Grishaverso",
@@ -737,6 +751,7 @@
   },
   {
     "id": "grishaverso-sombra-e-ossos",
+    "sourceId": "97bb09c5-b843-40bd-95d2-8a3ae6161568",
     "title": "Grishaverso - Sombra e Ossos",
     "author": "Leigh Bardugo",
     "series": "Grishaverso",
@@ -757,6 +772,7 @@
   },
   {
     "id": "hamlet",
+    "sourceId": "1caae21f-26ab-46ee-a380-1aa7e347f701",
     "title": "Hamlet",
     "author": "William Shakespeare",
     "publisher": "Pé da Letra",
@@ -777,6 +793,7 @@
   },
   {
     "id": "harry-potter-e-a-crianca-amaldicoada",
+    "sourceId": "1db2955c-b358-4ead-a089-70ae151d0531",
     "title": "Harry Potter e a Criança Amaldiçoada",
     "author": "J. K. Rowling",
     "series": "Harry Potter",
@@ -791,21 +808,22 @@
     "cover": "/images/books/harry-potter-e-a-crianca-amaldicoada.webp",
     "formats": [
       {
-        "format": "Kindle",
-        "status": "Read",
-        "finishedMonth": null,
-        "finishedYear": 2022
-      },
-      {
         "format": "AudioBook",
         "status": "Read",
         "finishedMonth": null,
         "finishedYear": 2024
+      },
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
       }
     ]
   },
   {
     "id": "harry-potter-e-a-camara-secreta",
+    "sourceId": "9f374305-a4ae-47b0-a66f-d6f262b92429",
     "title": "Harry Potter e a Câmara Secreta",
     "author": "J. K. Rowling",
     "series": "Harry Potter",
@@ -819,21 +837,22 @@
     "cover": "/images/books/harry-potter-e-a-camara-secreta.webp",
     "formats": [
       {
-        "format": "Kindle",
-        "status": "Read",
-        "finishedMonth": null,
-        "finishedYear": 2022
-      },
-      {
         "format": "AudioBook",
         "status": "Read",
         "finishedMonth": null,
         "finishedYear": 2024
+      },
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
       }
     ]
   },
   {
     "id": "harry-potter-e-a-ordem-da-fenix",
+    "sourceId": "18a4e521-3e56-4a72-9f89-6a4b2436288b",
     "title": "Harry Potter e a Ordem da Fênix",
     "author": "J. K. Rowling",
     "series": "Harry Potter",
@@ -848,21 +867,22 @@
     "cover": "/images/books/harry-potter-e-a-ordem-da-fenix.webp",
     "formats": [
       {
-        "format": "Kindle",
-        "status": "Read",
-        "finishedMonth": null,
-        "finishedYear": 2022
-      },
-      {
         "format": "AudioBook",
         "status": "Read",
         "finishedMonth": null,
         "finishedYear": 2024
+      },
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
       }
     ]
   },
   {
     "id": "harry-potter-e-a-pedra-filosofal",
+    "sourceId": "9fa88f09-4640-4caa-8051-c5cceb9f7f55",
     "title": "Harry Potter e a Pedra Filosofal",
     "author": "J. K. Rowling",
     "series": "Harry Potter",
@@ -873,7 +893,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 5.0,
+    "rating": 5,
     "cover": "/images/books/harry-potter-e-a-pedra-filosofal.webp",
     "formats": [
       {
@@ -892,6 +912,7 @@
   },
   {
     "id": "harry-potter-e-as-reliquias-da-morte",
+    "sourceId": "feadc8e2-e574-4489-81f2-48d68dbc3b1d",
     "title": "Harry Potter e as Relíquias da Morte",
     "author": "J. K. Rowling",
     "series": "Harry Potter",
@@ -906,21 +927,22 @@
     "cover": "/images/books/harry-potter-e-as-reliquias-da-morte.webp",
     "formats": [
       {
-        "format": "Kindle",
-        "status": "Read",
-        "finishedMonth": null,
-        "finishedYear": 2022
-      },
-      {
         "format": "AudioBook",
         "status": "Read",
         "finishedMonth": null,
         "finishedYear": 2024
+      },
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
       }
     ]
   },
   {
     "id": "harry-potter-e-o-calice-de-fogo",
+    "sourceId": "6c40da7f-74db-49fe-b884-653e2bc464f4",
     "title": "Harry Potter e o Cálice de Fogo",
     "author": "J. K. Rowling",
     "series": "Harry Potter",
@@ -931,7 +953,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 5.0,
+    "rating": 5,
     "cover": "/images/books/harry-potter-e-o-calice-de-fogo.webp",
     "formats": [
       {
@@ -950,6 +972,7 @@
   },
   {
     "id": "harry-potter-e-o-enigma-do-principe",
+    "sourceId": "e297a4d1-5316-43da-b5d0-d9ef5f8ff26d",
     "title": "Harry Potter e o Enigma do Príncipe",
     "author": "J. K. Rowling",
     "series": "Harry Potter",
@@ -978,6 +1001,7 @@
   },
   {
     "id": "harry-potter-e-o-prisioneiro-de-azkaban",
+    "sourceId": "8670fde0-cee4-4a85-ad36-e52f79b1b486",
     "title": "Harry Potter e o Prisioneiro de Azkaban",
     "author": "J. K. Rowling",
     "series": "Harry Potter",
@@ -988,25 +1012,26 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 5.0,
+    "rating": 5,
     "cover": "/images/books/harry-potter-e-o-prisioneiro-de-azkaban.webp",
     "formats": [
-      {
-        "format": "Kindle",
-        "status": "Read",
-        "finishedMonth": null,
-        "finishedYear": 2022
-      },
       {
         "format": "AudioBook",
         "status": "Read",
         "finishedMonth": null,
         "finishedYear": 2024
+      },
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
       }
     ]
   },
   {
     "id": "hotel-valhala-guia-dos-mundos-nordicos",
+    "sourceId": "5d111315-869b-4b30-b43d-deafba338279",
     "title": "Hotel Valhala - Guia dos Mundos Nórdicos",
     "author": "Rick Riordan",
     "series": "Magnus Chase e os Deuses de Asgard",
@@ -1016,7 +1041,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 3.0,
+    "rating": 3,
     "cover": "/images/books/hotel-valhala-guia-dos-mundos-nordicos.webp",
     "formats": [
       {
@@ -1029,6 +1054,7 @@
   },
   {
     "id": "jantar-secreto",
+    "sourceId": "086d5ca9-192b-4fa7-aeb6-8edaaa148f5f",
     "title": "Jantar secreto",
     "author": "Raphael Montes",
     "publisher": "Companhia das Letras",
@@ -1037,7 +1063,7 @@
       "Thriller",
       "Horror"
     ],
-    "rating": 5.0,
+    "rating": 5,
     "cover": "/images/books/jantar-secreto.webp",
     "formats": [
       {
@@ -1050,6 +1076,7 @@
   },
   {
     "id": "macbeth",
+    "sourceId": "18b3c678-1791-4b41-805c-98dc4059abca",
     "title": "Macbeth",
     "author": "William Shakespeare",
     "publisher": "Pé da Letra",
@@ -1071,6 +1098,7 @@
   },
   {
     "id": "magnus-chase-e-os-deuses-de-asgard-9-contos-de-nove-mundos",
+    "sourceId": "3f6b5e82-ab95-46e5-9707-74b4c92a6772",
     "title": "Magnus Chase e os Deuses de Asgard - 9 Contos de Nove Mundos",
     "author": "Rick Riordan",
     "series": "Magnus Chase e os Deuses de Asgard",
@@ -1080,7 +1108,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 3.0,
+    "rating": 3,
     "cover": "/images/books/magnus-chase-e-os-deuses-de-asgard-9-contos-de-nove-mundos.webp",
     "formats": [
       {
@@ -1093,6 +1121,7 @@
   },
   {
     "id": "magnus-chase-e-os-deuses-de-asgard-i-a-espada-do-verao",
+    "sourceId": "79855654-83c1-4243-93c7-b978457851f7",
     "title": "Magnus Chase e os Deuses de Asgard I - A Espada do Verão",
     "author": "Rick Riordan",
     "series": "Magnus Chase e os Deuses de Asgard",
@@ -1103,7 +1132,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 5.0,
+    "rating": 5,
     "cover": "/images/books/magnus-chase-e-os-deuses-de-asgard-i-a-espada-do-verao.webp",
     "formats": [
       {
@@ -1116,6 +1145,7 @@
   },
   {
     "id": "magnus-chase-e-os-deuses-de-asgard-ii-o-martelo-de-thor",
+    "sourceId": "37e44d11-4aad-4e58-9ba3-ed47891e07f7",
     "title": "Magnus Chase e os Deuses de Asgard II - O Martelo de Thor",
     "author": "Rick Riordan",
     "series": "Magnus Chase e os Deuses de Asgard",
@@ -1126,7 +1156,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 4.0,
+    "rating": 4,
     "cover": "/images/books/magnus-chase-e-os-deuses-de-asgard-ii-o-martelo-de-thor.webp",
     "formats": [
       {
@@ -1139,6 +1169,7 @@
   },
   {
     "id": "magnus-chase-e-os-deuses-de-asgard-iii-o-navio-dos-mortos",
+    "sourceId": "6078aa7a-9526-41c7-ae73-075f664b65c3",
     "title": "Magnus Chase e os Deuses de Asgard III - O Navio dos Mortos",
     "author": "Rick Riordan",
     "series": "Magnus Chase e os Deuses de Asgard",
@@ -1149,7 +1180,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 4.0,
+    "rating": 4,
     "cover": "/images/books/magnus-chase-e-os-deuses-de-asgard-iii-o-navio-dos-mortos.webp",
     "formats": [
       {
@@ -1162,6 +1193,7 @@
   },
   {
     "id": "o-homem-invisivel",
+    "sourceId": "971a5d00-2fda-4d9c-9923-a9b76fcfb882",
     "title": "O Homem Invisível",
     "author": "H. G. Wells",
     "publisher": "Pé da Letra",
@@ -1183,6 +1215,7 @@
   },
   {
     "id": "o-hospede-de-dracula-e-outras-historias",
+    "sourceId": "c61b9c47-5674-48d8-bf38-1c73b65fb57d",
     "title": "O Hóspede de Drácula e Outras Histórias",
     "author": "Bram Stoker",
     "publisher": "Pé da Letra",
@@ -1191,7 +1224,7 @@
       "Horror",
       "Classic"
     ],
-    "rating": 3.0,
+    "rating": 3,
     "cover": "/images/books/o-hospede-de-dracula-e-outras-historias.webp",
     "formats": [
       {
@@ -1204,6 +1237,7 @@
   },
   {
     "id": "o-mercador-de-veneza",
+    "sourceId": "f1adbb60-e6c6-45ae-a901-319c8f5b3b24",
     "title": "O Mercador de Veneza",
     "author": "William Shakespeare",
     "publisher": "Pé da Letra",
@@ -1224,6 +1258,7 @@
   },
   {
     "id": "o-medico-e-o-monstro",
+    "sourceId": "71db87cc-205a-49ad-b388-b59f927ba3a0",
     "title": "O Médico e o Monstro",
     "author": "Robert Stevenson",
     "publisher": "Pé da Letra",
@@ -1245,6 +1280,7 @@
   },
   {
     "id": "o-principe",
+    "sourceId": "9d23b4b8-ed22-4b17-8fc0-4eb271263c13",
     "title": "O Príncipe",
     "author": "Maquiavel",
     "publisher": "Camelot",
@@ -1254,7 +1290,7 @@
       "Classic",
       "Nonfiction"
     ],
-    "rating": 3.0,
+    "rating": 3,
     "cover": "/images/books/o-principe.webp",
     "formats": [
       {
@@ -1267,6 +1303,7 @@
   },
   {
     "id": "o-principe-cruel",
+    "sourceId": "e04e7500-d97f-4003-9384-3003eecb013c",
     "title": "O Príncipe Cruel",
     "author": "Holly Black",
     "series": "O Povo do Ar",
@@ -1276,7 +1313,7 @@
       "Fantasy",
       "Romance"
     ],
-    "rating": 4.0,
+    "rating": 4,
     "cover": "/images/books/o-principe-cruel.webp",
     "formats": [
       {
@@ -1289,6 +1326,7 @@
   },
   {
     "id": "o-rei-perverso",
+    "sourceId": "2429d488-df94-4f0f-938a-5d6070c22170",
     "title": "O Rei Perverso",
     "author": "Holly Black",
     "series": "O Povo do Ar",
@@ -1298,7 +1336,7 @@
       "Fantasy",
       "Romance"
     ],
-    "rating": 4.0,
+    "rating": 4,
     "cover": "/images/books/o-rei-perverso.webp",
     "formats": [
       {
@@ -1311,6 +1349,7 @@
   },
   {
     "id": "o-sol-e-a-estrela-uma-aventura-de-nico-di-angelo",
+    "sourceId": "4671a526-fa65-49fe-b865-347b72f66cc0",
     "title": "O Sol e a Estrela - Uma aventura de Nico Di Angelo",
     "author": "Rick Riordan e Mark Oshiro",
     "publisher": "Intrínseca",
@@ -1319,7 +1358,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 3.0,
+    "rating": 3,
     "cover": "/images/books/o-sol-e-a-estrela-uma-aventura-de-nico-di-angelo.webp",
     "formats": [
       {
@@ -1332,6 +1371,7 @@
   },
   {
     "id": "os-herois-do-olimpo-as-cronicas-dos-kane-a-coroa-de-ptolomeu",
+    "sourceId": "870b3c6b-e4bd-4ed5-9756-370e6aac41de",
     "title": "Os Heróis do Olimpo & As Crônicas dos Kane - A Coroa de Ptolomeu",
     "author": "Rick Riordan",
     "series": "Semideuses e Magos",
@@ -1355,6 +1395,7 @@
   },
   {
     "id": "os-herois-do-olimpo-as-cronicas-dos-kane-o-cajado-de-serapis",
+    "sourceId": "403c154d-0587-4dc9-b2d5-6c85136280ee",
     "title": "Os Heróis do Olimpo & As Crônicas dos Kane - O Cajado de Serápis",
     "author": "Rick Riordan",
     "series": "Semideuses e Magos",
@@ -1377,6 +1418,7 @@
   },
   {
     "id": "os-herois-do-olimpo-as-cronicas-dos-kane-o-filho-de-sobek",
+    "sourceId": "0d9e110f-445d-41a6-9dfe-b9aceccd4231",
     "title": "Os Heróis do Olimpo & As Crônicas dos Kane - O Filho de Sobek",
     "author": "Rick Riordan",
     "series": "Semideuses e Magos",
@@ -1399,6 +1441,7 @@
   },
   {
     "id": "os-herois-do-olimpo-a-casa-de-hades",
+    "sourceId": "d970ab0d-6fc3-483b-b0cd-b8731d0d0ea1",
     "title": "Os Heróis do Olimpo - A Casa de Hades",
     "author": "Rick Riordan",
     "series": "Os Heróis do Olimpo",
@@ -1413,21 +1456,22 @@
     "cover": "/images/books/os-herois-do-olimpo-a-casa-de-hades.webp",
     "formats": [
       {
-        "format": "Kindle",
-        "status": "Read",
-        "finishedMonth": null,
-        "finishedYear": 2022
-      },
-      {
         "format": "AudioBook",
         "status": "Read",
         "finishedMonth": null,
         "finishedYear": 2024
+      },
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
       }
     ]
   },
   {
     "id": "os-herois-do-olimpo-a-marca-de-atena",
+    "sourceId": "1041afcb-f808-4918-9767-f785366050ce",
     "title": "Os Heróis do Olimpo - A Marca de Atena",
     "author": "Rick Riordan",
     "series": "Os Heróis do Olimpo",
@@ -1442,21 +1486,22 @@
     "cover": "/images/books/os-herois-do-olimpo-a-marca-de-atena.webp",
     "formats": [
       {
-        "format": "Kindle",
-        "status": "Read",
-        "finishedMonth": null,
-        "finishedYear": 2022
-      },
-      {
         "format": "AudioBook",
         "status": "Read",
         "finishedMonth": null,
         "finishedYear": 2024
+      },
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
       }
     ]
   },
   {
     "id": "os-herois-do-olimpo-o-filho-de-netuno",
+    "sourceId": "2944b3c0-8f45-4ab9-873a-5dfcb2d166a0",
     "title": "Os Heróis do Olimpo - O Filho de Netuno",
     "author": "Rick Riordan",
     "series": "Os Heróis do Olimpo",
@@ -1467,25 +1512,26 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 5.0,
+    "rating": 5,
     "cover": "/images/books/os-herois-do-olimpo-o-filho-de-netuno.webp",
     "formats": [
-      {
-        "format": "Kindle",
-        "status": "Read",
-        "finishedMonth": null,
-        "finishedYear": 2022
-      },
       {
         "format": "AudioBook",
         "status": "Read",
         "finishedMonth": null,
         "finishedYear": 2024
+      },
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
       }
     ]
   },
   {
     "id": "os-herois-do-olimpo-o-heroi-perdido",
+    "sourceId": "79d6fc89-4edd-4f82-b3da-320b20e6ab6f",
     "title": "Os Heróis do Olimpo - O Herói Perdido",
     "author": "Rick Riordan",
     "series": "Os Heróis do Olimpo",
@@ -1496,25 +1542,26 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 4.0,
+    "rating": 4,
     "cover": "/images/books/os-herois-do-olimpo-o-heroi-perdido.webp",
     "formats": [
-      {
-        "format": "Kindle",
-        "status": "Read",
-        "finishedMonth": null,
-        "finishedYear": 2022
-      },
       {
         "format": "AudioBook",
         "status": "Read",
         "finishedMonth": null,
         "finishedYear": 2024
+      },
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
       }
     ]
   },
   {
     "id": "os-herois-do-olimpo-o-sangue-do-olimpo",
+    "sourceId": "45416e3e-f600-4e09-993a-5f66c2319bbd",
     "title": "Os Heróis do Olimpo - O Sangue do Olimpo",
     "author": "Rick Riordan",
     "series": "Os Heróis do Olimpo",
@@ -1525,25 +1572,26 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 4.0,
+    "rating": 4,
     "cover": "/images/books/os-herois-do-olimpo-o-sangue-do-olimpo.webp",
     "formats": [
-      {
-        "format": "Kindle",
-        "status": "Read",
-        "finishedMonth": null,
-        "finishedYear": 2022
-      },
       {
         "format": "AudioBook",
         "status": "Read",
         "finishedMonth": null,
         "finishedYear": 2024
+      },
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
       }
     ]
   },
   {
     "id": "os-herois-do-olimpo-os-diarios-do-semideus",
+    "sourceId": "394d5175-744c-444f-9d8d-e45ba305aa23",
     "title": "Os Heróis do Olimpo - Os Diários do Semideus",
     "author": "Rick Riordan",
     "series": "Os Heróis do Olimpo",
@@ -1553,7 +1601,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 3.0,
+    "rating": 3,
     "cover": "/images/books/os-herois-do-olimpo-os-diarios-do-semideus.webp",
     "formats": [
       {
@@ -1566,6 +1614,7 @@
   },
   {
     "id": "percy-jackson-os-olimpianos-a-furia-da-deusa-triplice",
+    "sourceId": "632064e2-9253-4f55-a924-722484300dc2",
     "title": "Percy Jackson & Os Olimpianos - A Fúria da Deusa Tríplice",
     "author": "Rick Riordan",
     "series": "Percy Jackson e os Olimpianos",
@@ -1576,7 +1625,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 4.0,
+    "rating": 4,
     "cover": "/images/books/percy-jackson-os-olimpianos-a-furia-da-deusa-triplice.webp",
     "formats": [
       {
@@ -1589,6 +1638,7 @@
   },
   {
     "id": "percy-jackson-os-olimpianos-o-calice-dos-deuses",
+    "sourceId": "c547d523-782e-4e6b-8860-52a3bf6e7348",
     "title": "Percy Jackson & Os Olimpianos - O Cálice dos Deuses",
     "author": "Rick Riordan",
     "series": "Percy Jackson e os Olimpianos",
@@ -1599,7 +1649,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 4.0,
+    "rating": 4,
     "cover": "/images/books/percy-jackson-os-olimpianos-o-calice-dos-deuses.webp",
     "formats": [
       {
@@ -1612,6 +1662,7 @@
   },
   {
     "id": "percy-jackson-os-olimpianos-os-arquivos-dos-semideuses",
+    "sourceId": "24cd7475-6f2a-4b35-8557-80a31424eb3e",
     "title": "Percy Jackson & Os Olimpianos - Os Arquivos dos Semideuses",
     "author": "Rick Riordan",
     "series": "Percy Jackson e os Olimpianos",
@@ -1625,21 +1676,22 @@
     "cover": "/images/books/percy-jackson-os-olimpianos-os-arquivos-dos-semideuses.webp",
     "formats": [
       {
-        "format": "Kindle",
-        "status": "Read",
-        "finishedMonth": null,
-        "finishedYear": 2022
-      },
-      {
         "format": "AudioBook",
         "status": "Read",
         "finishedMonth": null,
         "finishedYear": 2024
+      },
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
       }
     ]
   },
   {
     "id": "percy-jackson-os-olimpianos-i-o-ladrao-de-raios",
+    "sourceId": "c94b7228-68ab-42bc-9b80-8cc77b9cbaa0",
     "title": "Percy Jackson & Os Olimpianos I - O Ladrão de Raios",
     "author": "Rick Riordan",
     "series": "Percy Jackson e os Olimpianos",
@@ -1650,7 +1702,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 5.0,
+    "rating": 5,
     "cover": "/images/books/percy-jackson-os-olimpianos-i-o-ladrao-de-raios.webp",
     "formats": [
       {
@@ -1669,6 +1721,7 @@
   },
   {
     "id": "percy-jackson-os-olimpianos-ii-o-mar-de-monstros",
+    "sourceId": "e6f2fc23-1842-4ab5-a00f-65fb0bcad7b8",
     "title": "Percy Jackson & Os Olimpianos II - O Mar de Monstros",
     "author": "Rick Riordan",
     "series": "Percy Jackson e os Olimpianos",
@@ -1698,6 +1751,7 @@
   },
   {
     "id": "percy-jackson-os-olimpianos-iii-a-maldicao-do-tita",
+    "sourceId": "54cb89e4-24eb-4826-bc40-61c3baf2854d",
     "title": "Percy Jackson & Os Olimpianos III - A Maldição do Titã",
     "author": "Rick Riordan",
     "series": "Percy Jackson e os Olimpianos",
@@ -1712,21 +1766,22 @@
     "cover": "/images/books/percy-jackson-os-olimpianos-iii-a-maldicao-do-tita.webp",
     "formats": [
       {
-        "format": "Kindle",
-        "status": "Read",
-        "finishedMonth": null,
-        "finishedYear": 2022
-      },
-      {
         "format": "AudioBook",
         "status": "Read",
         "finishedMonth": null,
         "finishedYear": 2024
+      },
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
       }
     ]
   },
   {
     "id": "percy-jackson-os-olimpianos-iv-a-batalha-do-labirinto",
+    "sourceId": "922d9cbd-dca8-4983-9e5d-05eb431b34bd",
     "title": "Percy Jackson & Os Olimpianos IV - A Batalha do Labirinto",
     "author": "Rick Riordan",
     "series": "Percy Jackson e os Olimpianos",
@@ -1756,6 +1811,7 @@
   },
   {
     "id": "percy-jackson-os-olimpianos-v-o-ultimo-olimpiano",
+    "sourceId": "337fa3ff-38b5-4258-bb95-8c29f67a5f50",
     "title": "Percy Jackson & Os Olimpianos V - O Último Olimpiano",
     "author": "Rick Riordan",
     "series": "Percy Jackson e os Olimpianos",
@@ -1766,25 +1822,26 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 5.0,
+    "rating": 5,
     "cover": "/images/books/percy-jackson-os-olimpianos-v-o-ultimo-olimpiano.webp",
     "formats": [
-      {
-        "format": "Kindle",
-        "status": "Read",
-        "finishedMonth": null,
-        "finishedYear": 2022
-      },
       {
         "format": "AudioBook",
         "status": "Read",
         "finishedMonth": null,
         "finishedYear": 2024
+      },
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
       }
     ]
   },
   {
     "id": "percy-jackson-e-a-cantora-de-apolo",
+    "sourceId": "602ae574-5b16-4331-88dd-15538ba45065",
     "title": "Percy Jackson e a Cantora de Apolo",
     "author": "Rick Riordan",
     "series": "Percy Jackson e os Olimpianos",
@@ -1794,7 +1851,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 3.0,
+    "rating": 3,
     "cover": "/images/books/percy-jackson-e-a-cantora-de-apolo.webp",
     "formats": [
       {
@@ -1807,6 +1864,7 @@
   },
   {
     "id": "percy-jackson-e-os-deuses-gregos",
+    "sourceId": "38fac302-8d80-4271-afa4-28b670ed63d4",
     "title": "Percy Jackson e os Deuses Gregos",
     "author": "Rick Riordan",
     "series": "Percy Jackson e os Olimpianos",
@@ -1816,7 +1874,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 3.0,
+    "rating": 3,
     "cover": "/images/books/percy-jackson-e-os-deuses-gregos.webp",
     "formats": [
       {
@@ -1829,6 +1887,7 @@
   },
   {
     "id": "percy-jackson-e-os-herois-gregos",
+    "sourceId": "99f4477a-b11e-4b44-a0d5-22f4ecb0a6f7",
     "title": "Percy Jackson e os Heróis Gregos",
     "author": "Rick Riordan",
     "series": "Percy Jackson e os Olimpianos",
@@ -1838,7 +1897,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 3.0,
+    "rating": 3,
     "cover": "/images/books/percy-jackson-e-os-herois-gregos.webp",
     "formats": [
       {
@@ -1851,6 +1910,7 @@
   },
   {
     "id": "rangers-ordem-dos-arqueiros-cerco-a-macindaw",
+    "sourceId": "10f90b20-e1a2-44c6-b61c-1f2bcc8dab36",
     "title": "Rangers Ordem dos Arqueiros - Cerco a Macindaw",
     "author": "John Flanagan",
     "series": "Rangers Ordem dos Arqueiros",
@@ -1860,7 +1920,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 4.0,
+    "rating": 4,
     "cover": "/images/books/rangers-ordem-dos-arqueiros-cerco-a-macindaw.webp",
     "formats": [
       {
@@ -1873,6 +1933,7 @@
   },
   {
     "id": "rangers-ordem-dos-arqueiros-feiticeiro-do-norte",
+    "sourceId": "2bcb90d3-ed15-4e3c-af44-bf4c035675f4",
     "title": "Rangers Ordem dos Arqueiros - Feiticeiro do Norte",
     "author": "John Flanagan",
     "series": "Rangers Ordem dos Arqueiros",
@@ -1882,7 +1943,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 4.0,
+    "rating": 4,
     "cover": "/images/books/rangers-ordem-dos-arqueiros-feiticeiro-do-norte.webp",
     "formats": [
       {
@@ -1895,6 +1956,7 @@
   },
   {
     "id": "rangers-ordem-dos-arqueiros-folha-de-carvalho",
+    "sourceId": "5a45a268-bc85-4ca8-858d-ab9145ab1b30",
     "title": "Rangers Ordem dos Arqueiros - Folha de Carvalho",
     "author": "John Flanagan",
     "series": "Rangers Ordem dos Arqueiros",
@@ -1904,7 +1966,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 4.0,
+    "rating": 4,
     "cover": "/images/books/rangers-ordem-dos-arqueiros-folha-de-carvalho.webp",
     "formats": [
       {
@@ -1917,6 +1979,7 @@
   },
   {
     "id": "rangers-ordem-dos-arqueiros-halt-em-perigo",
+    "sourceId": "314aded4-068e-47ba-b0d1-07f5acdf8288",
     "title": "Rangers Ordem dos Arqueiros - Halt em Perigo",
     "author": "John Flanagan",
     "series": "Rangers Ordem dos Arqueiros",
@@ -1926,7 +1989,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 4.0,
+    "rating": 4,
     "cover": "/images/books/rangers-ordem-dos-arqueiros-halt-em-perigo.webp",
     "formats": [
       {
@@ -1939,6 +2002,7 @@
   },
   {
     "id": "rangers-ordem-dos-arqueiros-imperador-de-nihon-ja",
+    "sourceId": "d64d20cb-5e4c-4ebb-88fb-db866bf47ee7",
     "title": "Rangers Ordem dos Arqueiros - Imperador de Nihon-ja",
     "author": "John Flanagan",
     "series": "Rangers Ordem dos Arqueiros",
@@ -1948,7 +2012,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 4.0,
+    "rating": 4,
     "cover": "/images/books/rangers-ordem-dos-arqueiros-imperador-de-nihon-ja.webp",
     "formats": [
       {
@@ -1961,6 +2025,7 @@
   },
   {
     "id": "rangers-ordem-dos-arqueiros-ponte-em-chamas",
+    "sourceId": "4d62f443-7eff-4873-ab12-1c205c65ae23",
     "title": "Rangers Ordem dos Arqueiros - Ponte em Chamas",
     "author": "John Flanagan",
     "series": "Rangers Ordem dos Arqueiros",
@@ -1983,6 +2048,7 @@
   },
   {
     "id": "rangers-ordem-dos-arqueiros-reis-de-clonmel",
+    "sourceId": "1c8e4b94-ac1b-4dda-a15d-f1b4d73a2003",
     "title": "Rangers Ordem dos Arqueiros - Reis de Clonmel",
     "author": "John Flanagan",
     "series": "Rangers Ordem dos Arqueiros",
@@ -1992,7 +2058,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 4.0,
+    "rating": 4,
     "cover": "/images/books/rangers-ordem-dos-arqueiros-reis-de-clonmel.webp",
     "formats": [
       {
@@ -2005,6 +2071,7 @@
   },
   {
     "id": "rangers-ordem-dos-arqueiros-resgate-de-erak",
+    "sourceId": "d682196a-4481-4b51-9ecf-58054e4aa1a2",
     "title": "Rangers Ordem dos Arqueiros - Resgate de Erak",
     "author": "John Flanagan",
     "series": "Rangers Ordem dos Arqueiros",
@@ -2027,6 +2094,7 @@
   },
   {
     "id": "rangers-ordem-dos-arqueiros-ruinas-de-gorlan",
+    "sourceId": "75089eef-ba5c-4609-a3b5-8889c5016a9c",
     "title": "Rangers Ordem dos Arqueiros - Ruínas de Gorlan",
     "author": "John Flanagan",
     "series": "Rangers Ordem dos Arqueiros",
@@ -2036,7 +2104,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 5.0,
+    "rating": 5,
     "cover": "/images/books/rangers-ordem-dos-arqueiros-ruinas-de-gorlan.webp",
     "formats": [
       {
@@ -2049,6 +2117,7 @@
   },
   {
     "id": "rangers-ordem-dos-arqueiros-terra-do-gelo",
+    "sourceId": "bce7e1b0-1816-4c3f-aedd-310a9718fdf5",
     "title": "Rangers Ordem dos Arqueiros - Terra do Gelo",
     "author": "John Flanagan",
     "series": "Rangers Ordem dos Arqueiros",
@@ -2058,7 +2127,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 4.0,
+    "rating": 4,
     "cover": "/images/books/rangers-ordem-dos-arqueiros-terra-do-gelo.webp",
     "formats": [
       {
@@ -2071,6 +2140,7 @@
   },
   {
     "id": "semideuses-e-monstros",
+    "sourceId": "89adcdc4-69e9-4f6f-8a0e-0434f9934fef",
     "title": "Semideuses e Monstros",
     "author": "Rick Riordan",
     "series": "Percy Jackson e os Olimpianos",
@@ -2080,7 +2150,7 @@
       "Fantasy",
       "Adventure"
     ],
-    "rating": 3.0,
+    "rating": 3,
     "cover": "/images/books/semideuses-e-monstros.webp",
     "formats": [
       {
@@ -2093,6 +2163,7 @@
   },
   {
     "id": "sherlock-holmes-volume-1",
+    "sourceId": "c34ffe8e-7eb7-42a8-853b-28ec7f98056c",
     "title": "Sherlock Holmes Volume 1",
     "author": "Arthur Conan Doyle",
     "series": "Sherlock Holmes",
@@ -2114,6 +2185,7 @@
   },
   {
     "id": "sherlock-holmes-volume-2",
+    "sourceId": "1077b995-ce50-4539-b055-687d32691caf",
     "title": "Sherlock Holmes Volume 2",
     "author": "Arthur Conan Doyle",
     "series": "Sherlock Holmes",
@@ -2135,6 +2207,7 @@
   },
   {
     "id": "tudo-que-seus-pais-nao-te-ensinaram-mas-voce-deveria-saber",
+    "sourceId": "c20455dd-cd9a-457d-9e43-93d6b61c6967",
     "title": "Tudo que seus pais não te ensinaram: Mas você deveria saber",
     "author": "Edson Castro",
     "publisher": "Maquinaria Editorial",
@@ -2143,7 +2216,7 @@
       "SelfHelp",
       "Nonfiction"
     ],
-    "rating": 5.0,
+    "rating": 5,
     "cover": "/images/books/tudo-que-seus-pais-nao-te-ensinaram-mas-voce-deveria-saber.webp",
     "formats": [
       {
@@ -2156,6 +2229,7 @@
   },
   {
     "id": "viagem-ao-centro-da-terra",
+    "sourceId": "0de08224-93c3-40cb-9a97-27e27ede6c5b",
     "title": "Viagem ao Centro da Terra",
     "author": "Júlio Verne",
     "publisher": "Livrarias Família Cristã",
@@ -2165,7 +2239,7 @@
       "ScienceFiction",
       "Classic"
     ],
-    "rating": 4.0,
+    "rating": 4,
     "cover": "/images/books/viagem-ao-centro-da-terra.webp",
     "formats": [
       {
