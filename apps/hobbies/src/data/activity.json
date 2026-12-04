@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "id": "look-new:movie-s-night-4",
+    "kind": "look-new",
+    "date": "2026-12-04",
+    "title": "Movie's Night",
+    "ref": "movie-s-night-4"
+  },
+  {
+    "id": "look-new:gym-day-13",
+    "kind": "look-new",
+    "date": "2026-12-03",
+    "title": "Gym Day",
+    "ref": "gym-day-13"
+  }
+]
