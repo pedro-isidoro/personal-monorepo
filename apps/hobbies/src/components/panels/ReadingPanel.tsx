@@ -4,7 +4,7 @@ import { Navigate } from 'react-router'
 import { routes } from '../../app/routes'
 import { usePanelPath } from '../../app/usePanelPath'
 import { hobbyById } from '../../data/hobbies'
-import { site } from '../../data/site'
+import { syncedAt } from '../../lib/activity'
 import type { Book, BookGenre } from '../../data/types'
 import {
   books,
@@ -61,7 +61,7 @@ const shelfSlug: Record<ShelfState, string> = {
 }
 const shelfBySlug = new Map(Object.entries(shelfSlug).map(([state, slug]) => [slug, state as ShelfState]))
 
-const exportedAt = new Date(`${site.booksExportedAt}T12:00:00`).toLocaleDateString('pt-BR')
+const updatedAt = syncedAt('byol')
 
 export function ReadingPanel() {
   const { filter } = usePanelPath()
@@ -149,7 +149,7 @@ export function ReadingPanel() {
           </ul>
         )}
 
-        <p className="text-xs text-ink-muted">Dados exportados do BYOL em {exportedAt}. Mangás e webtoons ficam fora desta estante.</p>
+        <p className="text-xs text-ink-muted">Dados do BYOL, atualizados em {updatedAt}. Mangás e webtoons ficam fora desta estante.</p>
       </section>
 
       <Dialog open={selected !== null} onOpenChange={(open) => !open && setSelected(null)}>

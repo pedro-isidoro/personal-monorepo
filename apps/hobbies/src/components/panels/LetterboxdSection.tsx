@@ -2,6 +2,7 @@ import { ExternalLink, Heart, MessageSquareText, Repeat2 } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import { diary, favoriteFilms, letterboxd } from '../../data/letterboxd'
 import type { DiaryEntry } from '../../data/types'
+import { syncedAt } from '../../lib/activity'
 import { plural } from '../../lib/text'
 import { Button } from '@personal/shared/components/button'
 import { ChipGroup, ResultCount } from '../ui/Controls'
@@ -13,6 +14,7 @@ const dateFormat = new Intl.DateTimeFormat('pt-BR', { day: 'numeric', month: 'sh
 const formatDate = (iso: string) => dateFormat.format(new Date(`${iso}T00:00:00Z`)).replace(/\./g, '')
 
 const updatedAt = new Date(`${letterboxd.updatedAt}T12:00:00`).toLocaleDateString('pt-BR')
+const diarySyncedAt = syncedAt('letterboxd')
 const reviews = diary.filter((d) => d.review)
 const rated = diary.filter((d) => d.rating !== undefined)
 const average = rated.reduce((sum, d) => sum + (d.rating ?? 0), 0) / (rated.length || 1)
@@ -104,7 +106,7 @@ export function LetterboxdSection() {
           </h3>
           <ul className="grid gap-3 @2xl:grid-cols-3">
             {reviews.slice(0, 3).map((entry) => (
-              <li key={entry.link}>
+              <li key={entry.guid}>
                 <button
                   type="button"
                   onClick={() => setSelected(entry)}
@@ -137,7 +139,7 @@ export function LetterboxdSection() {
           </h3>
           <p className="mt-1 text-sm text-ink-muted">
             As últimas {diary.length} entradas, de {formatDate(diary[diary.length - 1].watched)} a {formatDate(diary[0].watched)}. Nota média:{' '}
-            {average.toLocaleString('pt-BR', { maximumFractionDigits: 1 })} de 5.
+            {average.toLocaleString('pt-BR', { maximumFractionDigits: 1 })} de 5. Diário atualizado em {diarySyncedAt}.
           </p>
         </div>
         <ChipGroup<DiaryFilter>
@@ -155,7 +157,7 @@ export function LetterboxdSection() {
         <ResultCount>{plural(visible.length, 'filme', 'filmes')}</ResultCount>
         <ul className="grid grid-cols-3 gap-x-3 gap-y-5 @md:grid-cols-4 @2xl:grid-cols-5">
           {visible.map((entry) => (
-            <li key={entry.link}>
+            <li key={entry.guid}>
               <DiaryCard entry={entry} onOpen={() => setSelected(entry)} />
             </li>
           ))}
@@ -190,7 +192,7 @@ export function LetterboxdSection() {
 
       <Dialog open={selected !== null} onOpenChange={(open) => !open && setSelected(null)}>
         <DialogContent className="sheet">
-          {selected && <DiaryDetails key={selected.link} entry={selected} onClose={() => setSelected(null)} />}
+          {selected && <DiaryDetails key={selected.guid} entry={selected} onClose={() => setSelected(null)} />}
         </DialogContent>
       </Dialog>
     </>

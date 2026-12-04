@@ -41,6 +41,11 @@ export interface ScreenItem {
 /* ---------- Cinema: Letterboxd ---------- */
 
 export interface DiaryEntry {
+  /**
+   * Identidade da entrada: o GUID do RSS ("letterboxd-watch-…" ou "letterboxd-review-…"), ou
+   * "legacy:<slug>:<data>" para entradas antigas que o RSS já não traz.
+   */
+  guid: string
   /** Slug do filme no Letterboxd (também nomeia o pôster local). */
   slug: string
   title: string
@@ -98,6 +103,8 @@ export interface BookReading {
 
 export interface Book {
   id: string
+  /** Id do livro no BYOL, gravado pela sincronização (scripts/sync). */
+  sourceId?: string
   title: string
   author?: string
   series?: string
@@ -133,6 +140,8 @@ export type Framing = { fit: 'contain' } | { x: number; y: number; zoom: number 
 
 export interface Piece {
   id: string
+  /** Id da peça no BYOS, gravado pela sincronização (scripts/sync). */
+  sourceId?: string
   name: string
   category: PieceCategory
   color: string
@@ -145,6 +154,8 @@ export interface Piece {
 
 export interface Look {
   id: string
+  /** Id do look no BYOS (o mais antigo, quando looks iguais se juntam), gravado pela sincronização. */
+  sourceId?: string
   name: string
   style?: StyleTag
   occasion?: Occasion
@@ -160,6 +171,8 @@ export interface Look {
 
 export interface Perfume {
   id: string
+  /** Id do perfume no BYOS, gravado pela sincronização (scripts/sync). */
+  sourceId?: string
   name: string
   brand: string
   family?: string
@@ -172,4 +185,35 @@ export interface Wardrobe {
   looks: Look[]
   pieces: Piece[]
   perfumes: Perfume[]
+}
+
+/* ---------- Sincronização (scripts/sync) ---------- */
+
+export type SyncSource = 'letterboxd' | 'byos' | 'byol'
+
+/**
+ * Quando os dados de uma fonte mudaram pela última vez no site (ISO, UTC). Só muda junto com os dados:
+ * uma execução sem novidades, ou uma fonte fora do ar (o site mantém os dados anteriores), não abre PR.
+ */
+export interface SourceState {
+  updatedAt: string
+}
+
+export interface SyncState {
+  schemaVersion: 1
+  sources: Record<SyncSource, SourceState>
+}
+
+export type ActivityKind = 'film-watched' | 'look-new' | 'piece-new' | 'book-started' | 'book-finished'
+
+/** Uma novidade da faixa "Novidades": só títulos e datas já públicos no site. */
+export interface ActivityItem {
+  /** Estável entre sincronizações: "<kind>:<id no site>[:<ano>]". */
+  id: string
+  kind: ActivityKind
+  /** AAAA-MM-DD. */
+  date: string
+  title: string
+  /** Id do item no site (slug do filme, id do livro, do look ou da peça). */
+  ref: string
 }

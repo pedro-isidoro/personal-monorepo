@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "source": "byos",
+  "generatedAt": "2026-12-04T12:00:00Z",
+  "pieces": [
+    {
+      "id": "00000000-0000-0000-0000-00000000a001",
+      "name": "Camisa de Linho",
+      "category": "Top",
+      "color": "White",
+      "secondaryColor": null,
+      "styles": ["Casual", "EstiloInventado"],
+      "occasions": ["Everyday"],
+      "isAvailable": true,
+      "image": { "path": "/api/v1/feed/hobbies/images/pieces/00000000-0000-0000-0000-00000000a001", "version": "2026-11-01T10:00:00Z", "framing": { "x": 50, "y": 50, "zoom": 1, "fit": "Cover" } },
+      "createdAt": "2026-10-01T10:00:00Z",
+      "updatedAt": "2026-11-01T10:00:00Z",
+      "notes": "nota que nunca pode sair"
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000a002",
+      "name": "Calça de Sarja",
+      "category": "Bottom",
+      "color": "Navy",
+      "secondaryColor": "Beige",
+      "styles": ["SmartCasual"],
+      "occasions": ["Work"],
+      "isAvailable": true,
+      "image": { "path": "/api/v1/feed/hobbies/images/pieces/00000000-0000-0000-0000-00000000a002", "version": "2026-11-02T10:00:00Z", "framing": { "x": 40.04, "y": 62.55, "zoom": 1.256, "fit": "Cover" } },
+      "createdAt": "2026-10-02T10:00:00Z",
+      "updatedAt": "2026-11-02T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000a003",
+      "name": "Relógio Novo",
+      "category": "Accessory",
+      "color": "Gray",
+      "secondaryColor": null,
+      "styles": [],
+      "occasions": [],
+      "isAvailable": true,
+      "image": null,
+      "createdAt": "2026-12-03T10:00:00Z",
+      "updatedAt": "2026-12-03T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000a004",
+      "name": "Boné contato@exemplo.com",
+      "category": "Accessory",
+      "color": "Black",
+      "styles": [],
+      "occasions": [],
+      "isAvailable": true,
+      "image": null,
+      "createdAt": "2026-12-03T10:00:00Z",
+      "updatedAt": "2026-12-03T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000a005",
+      "name": "Peça de Categoria Nova",
+      "category": "Swimwear",
+      "color": "Blue",
+      "styles": [],
+      "occasions": [],
+      "isAvailable": true,
+      "image": null,
+      "createdAt": "2026-12-03T10:00:00Z",
+      "updatedAt": "2026-12-03T10:00:00Z"
+    }
+  ],
+  "perfumes": [
+    {
+      "id": "00000000-0000-0000-0000-00000000b001",
+      "name": "Bleu",
+      "brand": "Marca Teste",
+      "family": "Woody",
+      "concentration": "EauDeParfum",
+      "image": { "path": "/api/v1/feed/hobbies/images/perfumes/00000000-0000-0000-0000-00000000b001", "version": "2026-11-03T10:00:00Z", "framing": { "x": 50, "y": 50, "zoom": 1, "fit": "Contain" } },
+      "createdAt": "2026-09-01T10:00:00Z",
+      "updatedAt": "2026-11-03T10:00:00Z",
+      "volumeMl": 100
+    }
+  ],
+  "looks": [
+    {
+      "id": "00000000-0000-0000-0000-00000000c001",
+      "name": "Look de Sexta",
+      "style": "SmartCasual",
+      "occasion": "Work",
+      "rating": "Like",
+      "wearCount": 2,
+      "perfume": { "id": "00000000-0000-0000-0000-00000000b001", "name": "Bleu", "brand": "Marca Teste" },
+      "pieceIds": ["00000000-0000-0000-0000-00000000a002", "00000000-0000-0000-0000-00000000a001"],
+      "createdAt": "2026-10-05T10:00:00Z",
+      "updatedAt": "2026-11-05T10:00:00Z",
+      "notes": "observação privada do look",
+      "wornOn": ["2026-11-01"]
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000c002",
+      "name": "Look de Sexta",
+      "style": null,
+      "occasion": null,
+      "rating": null,
+      "wearCount": 3,
+      "perfume": null,
+      "pieceIds": ["00000000-0000-0000-0000-00000000a001", "00000000-0000-0000-0000-00000000a002"],
+      "createdAt": "2026-10-20T10:00:00Z",
+      "updatedAt": "2026-10-20T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000c003",
+      "name": "Look do Domingo",
+      "style": "Casual",
+      "occasion": "Everyday",
+      "rating": null,
+      "wearCount": 0,
+      "perfume": null,
+      "pieceIds": ["00000000-0000-0000-0000-00000000a001"],
+      "createdAt": "2026-12-03T11:00:00Z",
+      "updatedAt": "2026-12-03T11:00:00Z"
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000c004",
+      "name": "Look da Reunião Secreta",
+      "style": "Casual",
+      "occasion": "Work",
+      "rating": null,
+      "wearCount": 1,
+      "perfume": null,
+      "pieceIds": ["00000000-0000-0000-0000-00000000a002"],
+      "createdAt": "2026-12-03T12:00:00Z",
+      "updatedAt": "2026-12-03T12:00:00Z"
+    }
+  ]
+}

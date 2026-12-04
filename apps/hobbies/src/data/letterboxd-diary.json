@@ -1,10 +1,11 @@
 [
   {
+    "guid": "letterboxd-watch-1611546915",
     "slug": "free-guy",
     "title": "Free Guy",
     "year": 2021,
     "watched": "2026-12-01",
-    "rating": 3.0,
+    "rating": 3,
     "rewatch": false,
     "liked": false,
     "tmdbId": 550988,
@@ -12,6 +13,7 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/free-guy/"
   },
   {
+    "guid": "letterboxd-watch-1609073455",
     "slug": "blade",
     "title": "Blade",
     "year": 1998,
@@ -24,6 +26,7 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/blade/1/"
   },
   {
+    "guid": "letterboxd-watch-1608706885",
     "slug": "tarot-2024",
     "title": "Tarot",
     "year": 2024,
@@ -36,11 +39,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/tarot-2024/"
   },
   {
+    "guid": "letterboxd-watch-1605734156",
     "slug": "unfriended",
     "title": "Unfriended",
     "year": 2014,
     "watched": "2026-11-27",
-    "rating": 3.0,
+    "rating": 3,
     "rewatch": false,
     "liked": false,
     "tmdbId": 277685,
@@ -48,11 +52,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/unfriended/"
   },
   {
+    "guid": "letterboxd-review-1601153954",
     "slug": "madagascar",
     "title": "Madagascar",
     "year": 2005,
     "watched": "2026-11-24",
-    "rating": 4.0,
+    "rating": 4,
     "rewatch": true,
     "liked": true,
     "tmdbId": 953,
@@ -63,6 +68,7 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/madagascar/"
   },
   {
+    "guid": "letterboxd-watch-1594199640",
     "slug": "the-surrender-2025",
     "title": "The Surrender",
     "year": 2025,
@@ -75,6 +81,7 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/the-surrender-2025/"
   },
   {
+    "guid": "letterboxd-review-1589663448",
     "slug": "the-fast-and-the-furious-2001",
     "title": "The Fast and the Furious",
     "year": 2001,
@@ -91,6 +98,7 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/the-fast-and-the-furious-2001/1/"
   },
   {
+    "guid": "letterboxd-review-1585533393",
     "slug": "other-mommy",
     "title": "Other Mommy",
     "year": 2026,
@@ -106,6 +114,7 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/other-mommy/"
   },
   {
+    "guid": "letterboxd-watch-1585416357",
     "slug": "wildwood-2026",
     "title": "Wildwood",
     "year": 2026,
@@ -118,11 +127,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/wildwood-2026/"
   },
   {
+    "guid": "letterboxd-review-1581410309",
     "slug": "godzilla-minus-zero",
     "title": "Godzilla Minus Zero",
     "year": 2026,
     "watched": "2026-11-10",
-    "rating": 5.0,
+    "rating": 5,
     "rewatch": false,
     "liked": true,
     "tmdbId": 1381071,
@@ -134,11 +144,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/godzilla-minus-zero/"
   },
   {
+    "guid": "letterboxd-review-1578538744",
     "slug": "the-cycle-2026-2",
     "title": "The Cycle",
     "year": 2026,
     "watched": "2026-11-08",
-    "rating": 3.0,
+    "rating": 3,
     "rewatch": false,
     "liked": true,
     "tmdbId": 1290418,
@@ -151,11 +162,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/the-cycle-2026-2/"
   },
   {
+    "guid": "letterboxd-watch-1572492227",
     "slug": "coyote-vs-acme",
     "title": "Coyote vs. Acme",
     "year": 2026,
     "watched": "2026-11-04",
-    "rating": 4.0,
+    "rating": 4,
     "rewatch": false,
     "liked": true,
     "tmdbId": 1204680,
@@ -163,11 +175,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/coyote-vs-acme/"
   },
   {
+    "guid": "letterboxd-watch-1570649564",
     "slug": "runner-2026",
     "title": "Runner",
     "year": 2026,
     "watched": "2026-11-03",
-    "rating": 3.0,
+    "rating": 3,
     "rewatch": false,
     "liked": false,
     "tmdbId": 1377237,
@@ -175,6 +188,7 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/runner-2026/"
   },
   {
+    "guid": "letterboxd-watch-1566006090",
     "slug": "colony-2026",
     "title": "Colony",
     "year": 2026,
@@ -187,11 +201,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/colony-2026/"
   },
   {
+    "guid": "letterboxd-watch-1564800445",
     "slug": "overlord-2018",
     "title": "Overlord",
     "year": 2018,
     "watched": "2026-10-30",
-    "rating": 3.0,
+    "rating": 3,
     "rewatch": false,
     "liked": false,
     "tmdbId": 438799,
@@ -199,6 +214,7 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/overlord-2018/"
   },
   {
+    "guid": "letterboxd-watch-1564378643",
     "slug": "buddy-2026",
     "title": "Buddy",
     "year": 2026,
@@ -211,6 +227,7 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/buddy-2026/"
   },
   {
+    "guid": "letterboxd-watch-1561972177",
     "slug": "hope-2026",
     "title": "Hope",
     "year": 2026,
@@ -223,11 +240,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/hope-2026/"
   },
   {
+    "guid": "letterboxd-watch-1561131856",
     "slug": "scouts-guide-to-the-zombie-apocalypse",
     "title": "Scouts Guide to the Zombie Apocalypse",
     "year": 2015,
     "watched": "2026-10-29",
-    "rating": 3.0,
+    "rating": 3,
     "rewatch": false,
     "liked": true,
     "tmdbId": 273477,
@@ -235,11 +253,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/scouts-guide-to-the-zombie-apocalypse/"
   },
   {
+    "guid": "letterboxd-review-1559623688",
     "slug": "godzilla-minus-one",
     "title": "Godzilla Minus One",
     "year": 2023,
     "watched": "2026-10-27",
-    "rating": 5.0,
+    "rating": 5,
     "rewatch": false,
     "liked": true,
     "tmdbId": 940721,
@@ -250,11 +269,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/godzilla-minus-one/"
   },
   {
+    "guid": "letterboxd-review-1555563038",
     "slug": "street-fighter-2026",
     "title": "Street Fighter",
     "year": 2026,
     "watched": "2026-10-25",
-    "rating": 3.0,
+    "rating": 3,
     "rewatch": false,
     "liked": true,
     "tmdbId": 1153576,
@@ -269,11 +289,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/street-fighter-2026/"
   },
   {
+    "guid": "letterboxd-watch-1550860372",
     "slug": "ice-cream-man-2026",
     "title": "Ice Cream Man",
     "year": 2026,
     "watched": "2026-10-23",
-    "rating": 1.0,
+    "rating": 1,
     "rewatch": false,
     "liked": false,
     "tmdbId": 1477712,
@@ -281,6 +302,7 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/ice-cream-man-2026/"
   },
   {
+    "guid": "letterboxd-watch-1546075351",
     "slug": "hocus-pocus",
     "title": "Hocus Pocus",
     "year": 1993,
@@ -293,6 +315,7 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/hocus-pocus/"
   },
   {
+    "guid": "letterboxd-watch-1544383659",
     "slug": "scooby-doo-in-wheres-my-mummy",
     "title": "Scooby-Doo! in Where's My Mummy?",
     "year": 2005,
@@ -305,11 +328,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/scooby-doo-in-wheres-my-mummy/"
   },
   {
+    "guid": "letterboxd-review-1544065705",
     "slug": "whistle-2025-1",
     "title": "Whistle",
     "year": 2025,
     "watched": "2026-10-18",
-    "rating": 2.0,
+    "rating": 2,
     "rewatch": false,
     "liked": false,
     "tmdbId": 1193501,
@@ -320,11 +344,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/whistle-2025-1/"
   },
   {
+    "guid": "letterboxd-watch-1541186609",
     "slug": "blair-witch",
     "title": "Blair Witch",
     "year": 2016,
     "watched": "2026-10-16",
-    "rating": 3.0,
+    "rating": 3,
     "rewatch": false,
     "liked": false,
     "tmdbId": 351211,
@@ -332,6 +357,7 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/blair-witch/"
   },
   {
+    "guid": "letterboxd-watch-1537839804",
     "slug": "national-lampoons-loaded-weapon-1",
     "title": "National Lampoon's Loaded Weapon 1",
     "year": 1993,
@@ -344,11 +370,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/national-lampoons-loaded-weapon-1/"
   },
   {
+    "guid": "letterboxd-watch-1537112686",
     "slug": "insidious-out-of-the-further",
     "title": "Insidious: Out of the Further",
     "year": 2026,
     "watched": "2026-10-13",
-    "rating": 2.0,
+    "rating": 2,
     "rewatch": false,
     "liked": false,
     "tmdbId": 1291595,
@@ -356,6 +383,7 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/insidious-out-of-the-further/"
   },
   {
+    "guid": "letterboxd-review-1532609609",
     "slug": "lakeview-terrace",
     "title": "Lakeview Terrace",
     "year": 2008,
@@ -371,11 +399,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/lakeview-terrace/"
   },
   {
+    "guid": "letterboxd-watch-1530486090",
     "slug": "9",
     "title": "9",
     "year": 2009,
     "watched": "2026-10-09",
-    "rating": 3.0,
+    "rating": 3,
     "rewatch": false,
     "liked": false,
     "tmdbId": 12244,
@@ -383,6 +412,7 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/9/"
   },
   {
+    "guid": "letterboxd-watch-1529176218",
     "slug": "back-to-gaya",
     "title": "Back to Gaya",
     "year": 2004,
@@ -395,11 +425,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/back-to-gaya/"
   },
   {
+    "guid": "letterboxd-review-1526738901",
     "slug": "project-hail-mary",
     "title": "Project Hail Mary",
     "year": 2026,
     "watched": "2026-10-06",
-    "rating": 5.0,
+    "rating": 5,
     "rewatch": true,
     "liked": true,
     "tmdbId": 687163,
@@ -410,11 +441,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/project-hail-mary/1/"
   },
   {
+    "guid": "letterboxd-watch-1524046651",
     "slug": "the-end-of-oak-street",
     "title": "The End of Oak Street",
     "year": 2026,
     "watched": "2026-10-04",
-    "rating": 3.0,
+    "rating": 3,
     "rewatch": false,
     "liked": false,
     "tmdbId": 1101383,
@@ -422,6 +454,7 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/the-end-of-oak-street/"
   },
   {
+    "guid": "letterboxd-watch-1523644252",
     "slug": "it-comes-at-night",
     "title": "It Comes at Night",
     "year": 2017,
@@ -434,11 +467,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/it-comes-at-night/"
   },
   {
+    "guid": "letterboxd-watch-1520235936",
     "slug": "leafie-a-hen-into-the-wild",
     "title": "Leafie, a Hen Into the Wild",
     "year": 2011,
     "watched": "2026-10-02",
-    "rating": 3.0,
+    "rating": 3,
     "rewatch": false,
     "liked": false,
     "tmdbId": 89623,
@@ -446,11 +480,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/leafie-a-hen-into-the-wild/"
   },
   {
+    "guid": "letterboxd-watch-1520198844",
     "slug": "a-knights-tale",
     "title": "A Knight's Tale",
     "year": 2001,
     "watched": "2026-10-02",
-    "rating": 4.0,
+    "rating": 4,
     "rewatch": false,
     "liked": true,
     "tmdbId": 9476,
@@ -458,11 +493,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/a-knights-tale/"
   },
   {
+    "guid": "letterboxd-watch-1512358634",
     "slug": "candyman-2021",
     "title": "Candyman",
     "year": 2021,
     "watched": "2026-09-26",
-    "rating": 3.0,
+    "rating": 3,
     "rewatch": false,
     "liked": false,
     "tmdbId": 565028,
@@ -470,11 +506,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/candyman-2021/"
   },
   {
+    "guid": "letterboxd-watch-1511949651",
     "slug": "bad-boys-1995",
     "title": "Bad Boys",
     "year": 1995,
     "watched": "2026-09-26",
-    "rating": 3.0,
+    "rating": 3,
     "rewatch": false,
     "liked": false,
     "tmdbId": 9737,
@@ -482,11 +519,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/bad-boys-1995/"
   },
   {
+    "guid": "letterboxd-review-1511946262",
     "slug": "resident-evil-2026",
     "title": "Resident Evil",
     "year": 2026,
     "watched": "2026-09-25",
-    "rating": 4.0,
+    "rating": 4,
     "rewatch": false,
     "liked": true,
     "tmdbId": 1423191,
@@ -497,6 +535,7 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/resident-evil-2026/"
   },
   {
+    "guid": "letterboxd-watch-1508135396",
     "slug": "thor-ragnarok",
     "title": "Thor: Ragnarok",
     "year": 2017,
@@ -509,6 +548,7 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/thor-ragnarok/1/"
   },
   {
+    "guid": "letterboxd-watch-1507986082",
     "slug": "hall-pass",
     "title": "Hall Pass",
     "year": 2011,
@@ -521,11 +561,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/hall-pass/"
   },
   {
+    "guid": "letterboxd-watch-1501319209",
     "slug": "the-mandalorian-and-grogu",
     "title": "The Mandalorian and Grogu",
     "year": 2026,
     "watched": "2026-09-18",
-    "rating": 2.0,
+    "rating": 2,
     "rewatch": false,
     "liked": false,
     "tmdbId": 1228710,
@@ -533,11 +574,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/the-mandalorian-and-grogu/"
   },
   {
+    "guid": "letterboxd-watch-1501188333",
     "slug": "deadpool-wolverine",
     "title": "Deadpool & Wolverine",
     "year": 2024,
     "watched": "2026-09-18",
-    "rating": 3.0,
+    "rating": 3,
     "rewatch": true,
     "liked": true,
     "tmdbId": 533535,
@@ -545,6 +587,7 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/deadpool-wolverine/"
   },
   {
+    "guid": "letterboxd-watch-1499914877",
     "slug": "toy-story-3",
     "title": "Toy Story 3",
     "year": 2010,
@@ -557,11 +600,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/toy-story-3/"
   },
   {
+    "guid": "letterboxd-watch-1497781298",
     "slug": "the-naked-gun-from-the-files-of-police-squad",
     "title": "The Naked Gun: From the Files of Police Squad!",
     "year": 1988,
     "watched": "2026-09-15",
-    "rating": 5.0,
+    "rating": 5,
     "rewatch": true,
     "liked": true,
     "tmdbId": 37136,
@@ -569,11 +613,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/the-naked-gun-from-the-files-of-police-squad/"
   },
   {
+    "guid": "letterboxd-watch-1495382469",
     "slug": "game-night",
     "title": "Game Night",
     "year": 2018,
     "watched": "2026-09-13",
-    "rating": 4.0,
+    "rating": 4,
     "rewatch": false,
     "liked": true,
     "tmdbId": 445571,
@@ -581,6 +626,7 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/game-night/"
   },
   {
+    "guid": "letterboxd-watch-1493676956",
     "slug": "the-wailing",
     "title": "The Wailing",
     "year": 2016,
@@ -593,11 +639,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/the-wailing/"
   },
   {
+    "guid": "letterboxd-watch-1491661280",
     "slug": "harry-potter-and-the-deathly-hallows-part-2",
     "title": "Harry Potter and the Deathly Hallows: Part 2",
     "year": 2011,
     "watched": "2026-09-11",
-    "rating": 4.0,
+    "rating": 4,
     "rewatch": true,
     "liked": true,
     "tmdbId": 12445,
@@ -605,6 +652,7 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/harry-potter-and-the-deathly-hallows-part-2/"
   },
   {
+    "guid": "letterboxd-watch-1491509735",
     "slug": "harry-potter-and-the-deathly-hallows-part-1",
     "title": "Harry Potter and the Deathly Hallows: Part 1",
     "year": 2010,
@@ -617,6 +665,7 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/harry-potter-and-the-deathly-hallows-part-1/"
   },
   {
+    "guid": "letterboxd-watch-1490496159",
     "slug": "max-steel",
     "title": "Max Steel",
     "year": 2016,
@@ -629,11 +678,12 @@
     "link": "https://letterboxd.com/pedro_isidoro/film/max-steel/"
   },
   {
+    "guid": "letterboxd-watch-1489286513",
     "slug": "harry-potter-and-the-half-blood-prince",
     "title": "Harry Potter and the Half-Blood Prince",
     "year": 2009,
     "watched": "2026-09-09",
-    "rating": 3.0,
+    "rating": 3,
     "rewatch": true,
     "liked": true,
     "tmdbId": 767,

@@ -1,0 +1,102 @@
+# Sincroniza o site de hobbies (apps/hobbies) com o Letterboxd (RSS público), o BYOS e o BYOL (feeds com token).
+# Roda todo dia e pelo botão "Run workflow". Nunca grava na main: abre (ou atualiza) um PR no branch
+# bot/sync-hobbies, para revisão antes do merge, porque este repositório é público.
+#
+# Configuração (Settings → Secrets and variables → Actions):
+#   secrets:   BYOS_FEED_TOKEN, BYOL_FEED_TOKEN (os tokens; nas APIs fica só o SHA-256 deles)
+#              HOBBIES_HIDE_TERMS (opcional: termos sensíveis, separados por vírgula)
+#   variables: BYOS_API_URL, BYOL_API_URL (endereço da API, sem barra no fim)
+# Sem a URL ou o token de uma fonte, ela é pulada. Também é preciso permitir, em Settings → Actions → General,
+# "Allow GitHub Actions to create and approve pull requests".
+name: Sincronizar hobbies
+
+on:
+  schedule:
+    - cron: '0 9 * * *' # 06:00 em Brasília
+  workflow_dispatch:
+    inputs:
+      source:
+        description: Fonte
+        type: choice
+        options: [todas, letterboxd, byos, byol]
+        default: todas
+      dry_run:
+        description: Só mostrar o que mudaria (sem PR)
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-hobbies
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      BRANCH: bot/sync-hobbies
+      REPORT: ${{ runner.temp }}/sync-report.md
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Instalar dependências
+        run: |
+          corepack enable
+          yarn install --immutable
+
+      - name: Sincronizar
+        env:
+          SOURCE: ${{ inputs.source || 'todas' }}
+          DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
+          BYOS_API_URL: ${{ vars.BYOS_API_URL }}
+          BYOL_API_URL: ${{ vars.BYOL_API_URL }}
+          BYOS_FEED_TOKEN: ${{ secrets.BYOS_FEED_TOKEN }}
+          BYOL_FEED_TOKEN: ${{ secrets.BYOL_FEED_TOKEN }}
+          HOBBIES_HIDE_TERMS: ${{ secrets.HOBBIES_HIDE_TERMS }}
+          SYNC_REPORT_PATH: ${{ runner.temp }}/sync-report.md
+        run: |
+          args=()
+          if [ "$SOURCE" != "todas" ]; then args+=("--source=$SOURCE"); fi
+          if [ "$DRY_RUN" = "true" ]; then args+=("--dry-run"); fi
+          yarn workspace my-hobbies sync "${args[@]}"
+
+      - name: Ver se algo mudou
+        id: diff
+        run: |
+          if [ -n "$(git status --porcelain -- apps/hobbies/src/data apps/hobbies/public/images)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Conferir o site com os dados novos
+        if: steps.diff.outputs.changed == 'true'
+        run: |
+          yarn workspace my-hobbies test
+          yarn workspace my-hobbies typecheck
+          yarn workspace my-hobbies build
+
+      - name: Abrir ou atualizar o PR
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -C "$BRANCH"
+          git add -- apps/hobbies/src/data apps/hobbies/public/images
+          git commit -m 'chore(hobbies): sincroniza Letterboxd, BYOS e BYOL'
+          git push --force origin "$BRANCH"
+          if [ -z "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            gh pr create --base main --head "$BRANCH" --title 'Sincronização dos hobbies' --body-file "$REPORT"
+          else
+            gh pr edit "$BRANCH" --body-file "$REPORT"
+          fi

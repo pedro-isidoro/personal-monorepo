@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router'
 import { routes } from '../app/routes'
 import { usePanelPath } from '../app/usePanelPath'
 import { BentoGrid, RecipesStrip } from '../components/bento/BentoGrid'
+import { NewsStrip } from '../components/bento/NewsStrip'
 import { Hero } from '../components/layout/Layout'
 import { CinemaPanel } from '../components/panels/CinemaPanel'
 import { FashionPanel } from '../components/panels/FashionPanel'
@@ -45,6 +46,7 @@ export function HomePage() {
           <BentoGrid onOpen={open} />
           <RecipesStrip onOpen={() => open('receitas')} />
         </div>
+        <NewsStrip onOpen={open} />
       </main>
 
       <Sheet open={panel !== null} onOpenChange={(open) => !open && close()}>

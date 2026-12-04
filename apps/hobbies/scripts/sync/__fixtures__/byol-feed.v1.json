@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "source": "byol",
+  "generatedAt": "2026-12-04T12:00:00Z",
+  "books": [
+    {
+      "id": "00000000-0000-0000-0000-00000000d001",
+      "title": "Livro Antigo",
+      "author": "Autora Teste",
+      "series": null,
+      "volume": null,
+      "publisher": "Editora",
+      "pages": 200,
+      "genres": ["Fantasy", "GeneroInventado"],
+      "rating": 4.5,
+      "status": "Read",
+      "formats": [{ "format": "Physical", "status": "Read", "finishedMonth": 3, "finishedYear": 2019 }],
+      "image": { "path": "/api/v1/feed/hobbies/images/books/00000000-0000-0000-0000-00000000d001", "version": "2026-01-01T10:00:00Z", "framing": { "x": 50, "y": 50, "zoom": 1, "fit": "Cover" } },
+      "createdAt": "2025-01-01T10:00:00Z",
+      "updatedAt": "2026-01-01T10:00:00Z",
+      "notes": "nota privada do livro"
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000d002",
+      "title": "Livro Em Leitura",
+      "author": null,
+      "series": "Série",
+      "volume": 2,
+      "publisher": null,
+      "pages": null,
+      "genres": [],
+      "rating": null,
+      "status": "Reading",
+      "formats": [{ "format": "Kindle", "status": "Reading", "finishedMonth": null, "finishedYear": null }, { "format": null, "status": "Read", "finishedMonth": null, "finishedYear": null }],
+      "image": null,
+      "createdAt": "2026-12-03T10:00:00Z",
+      "updatedAt": "2026-12-03T10:00:00Z"
+    },
+    {
+      "id": "00000000-0000-0000-0000-00000000d003",
+      "title": "Livro Terminado Agora",
+      "author": "Autor",
+      "series": null,
+      "volume": null,
+      "publisher": null,
+      "pages": 120,
+      "genres": ["Drama"],
+      "rating": 3,
+      "status": "Read",
+      "formats": [{ "format": "EBook", "status": "Read", "finishedMonth": 12, "finishedYear": 2026 }],
+      "image": null,
+      "createdAt": "2026-06-01T10:00:00Z",
+      "updatedAt": "2026-12-03T10:00:00Z"
+    }
+  ]
+}

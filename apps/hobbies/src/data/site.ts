@@ -9,8 +9,6 @@ export const site = {
     portfolio: 'https://portfolio-2026-lime-rho.vercel.app',
     github: 'https://github.com/pedro-isidoro',
   },
-  /** Data em que books.json foi exportado do BYOL. */
-  booksExportedAt: '2026-12-02',
 } as const
 
 /** Área extra: caderno de receitas, fora do grid principal. */

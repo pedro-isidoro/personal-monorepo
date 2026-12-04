@@ -37,7 +37,7 @@ Vitest com jsdom e Testing Library, em cada app e no `@personal/shared`. Os arqu
 
 - **shared:** `cn`, looks do Button, tooltip do IconButton, Empty, PathTabs, `useTheme` e o foco dos dialogs (abre no `data-autofocus`, volta para quem abriu).
 - **portfolio:** regras de conteúdo (Node.js e Salesforce só como estudo, sem Nx/Turborepo/Redux), links de produção, JSON-LD do `index.html`, prints existentes em `public/`, destaque cruzado entre experiência e stack, cópia do e-mail, dialog do currículo e dialog de telas.
-- **hobbies:** busca sem acentos, situação e datas dos livros, looks e enquadramento das fotos, filmes, rotas das gavetas (filtro no caminho, filtro inválido, 404) e links antigos com `#`.
+- **hobbies:** busca sem acentos, situação e datas dos livros, looks e enquadramento das fotos, filmes, rotas das gavetas (filtro no caminho, filtro inválido, 404), links antigos com `#`, faixa de novidades e o diário com o mesmo filme registrado duas vezes. A sincronização (`scripts/sync`) tem testes próprios, em Node e com fixtures sintéticas: leitura do RSS, mesclagem idempotente, 304, XML quebrado, tempo limite e 5xx, `schemaVersion`, filtro de privacidade, token fora das mensagens, remoções e fotos com problema.
 - **recipes:** busca por título e ingrediente, integridade das receitas (slugs, categorias, fotos), lista de ingredientes salva no navegador, rotas (categoria, receita aberta, 404) e links antigos com `?categoria=` e `#receita/`.
 
 O setup comum (`@personal/shared/test/setup`) carrega os matchers do jest-dom, limpa o DOM e o `localStorage` entre testes e supre as APIs que o jsdom não tem. Os testes de cada app são checados pelo `tsconfig.test.json`, que entra no `yarn typecheck`.
@@ -108,3 +108,7 @@ Configuração de cada projeto:
 - **Variável de ambiente:** `ENABLE_EXPERIMENTAL_COREPACK=1`, para usar a versão do Yarn do `packageManager`.
 
 O `vercel.json` de hobbies e recipes entrega o `index.html` para qualquer rota.
+
+## Sincronização dos hobbies
+
+O workflow `.github/workflows/sync-hobbies.yml` atualiza os dados do app de hobbies a partir do Letterboxd, do BYOS e do BYOL, todo dia e pelo botão "Run workflow", sempre por PR no branch `bot/sync-hobbies` (nunca direto na `main`). Detalhes, configuração e regras de privacidade no README de `apps/hobbies`.

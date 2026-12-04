@@ -30,9 +30,13 @@ export const favoriteFilms: FavoriteFilm[] = [
   { title: 'Pânico', year: 1996, poster: '/images/films/fav-panico.webp' },
 ]
 
+/** Quantas entradas do diário o site mostra (o arquivo guarda todo o histórico). */
+export const DIARY_LIMIT = 50
+
 /**
- * Diário recente, exportado do RSS público do Letterboxd (últimas 50 entradas).
- * Para atualizar, gere de novo letterboxd-diary.json a partir de
- * https://letterboxd.com/pedro_isidoro/rss/ e salve os pôsteres em public/images/films/.
+ * Diário recente, do RSS público do Letterboxd. A sincronização (yarn sync, ou o workflow
+ * sync-hobbies) acumula todo o histórico por GUID em letterboxd-diary.json e baixa os pôsteres
+ * para public/images/films/; o site mostra as entradas mais recentes.
  */
-export const diary = diaryData as DiaryEntry[]
+export const diaryHistory = diaryData as DiaryEntry[]
+export const diary = diaryHistory.slice(0, DIARY_LIMIT)

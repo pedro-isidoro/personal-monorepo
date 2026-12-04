@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "sources": {
+    "letterboxd": {
+      "updatedAt": "2026-12-04T16:29:10Z"
+    },
+    "byos": {
+      "updatedAt": "2026-12-02T00:00:00Z"
+    },
+    "byol": {
+      "updatedAt": "2026-12-02T00:00:00Z"
+    }
+  }
+}
