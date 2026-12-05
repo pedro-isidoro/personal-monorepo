@@ -1,5 +1,25 @@
 [
   {
+    "guid": "letterboxd-review-1615777636",
+    "slug": "the-hunger-games-sunrise-on-the-reaping",
+    "title": "The Hunger Games: Sunrise on the Reaping",
+    "year": 2026,
+    "watched": "2026-12-04",
+    "rating": 4,
+    "rewatch": false,
+    "liked": true,
+    "tmdbId": 1300968,
+    "poster": "/images/films/the-hunger-games-sunrise-on-the-reaping.webp",
+    "review": [
+      "“Os vencedores escrevem a história; os vencidos carregam suas consequências.”",
+      "Um filme que não precisa mostrar toda a carnificina causada pelos jovens, porque as poucas cenas de morte explícita já são brutais o suficiente.",
+      "O que mais chama a atenção é como a narrativa e o controle da mídia moldam uma sociedade, fazendo com que as pessoas aceitem aquilo que lhes é imposto, sem questionar e confiando cegamente em seus líderes. Afinal, quando pessoas claramente imbecis estão no poder, elas se sentem no direito de oprimir, humilhar e menosprezar aqueles que consideram inferiores.",
+      "No fim, a arena não é o único espetáculo. A sociedade inteira faz parte dele.",
+      "E talvez a maior ironia seja que o maior vencedor dos Jogos Vorazes também possa ser considerado seu pior ganhador, pelo menos aos olhos de uma sociedade alienada."
+    ],
+    "link": "https://letterboxd.com/pedro_isidoro/film/the-hunger-games-sunrise-on-the-reaping/"
+  },
+  {
     "guid": "letterboxd-watch-1611546915",
     "slug": "free-guy",
     "title": "Free Guy",
