@@ -1,0 +1,96 @@
+import { plural } from '../lib/recipes'
+import type { Dictionary } from './pt-BR'
+
+/** Português de Portugal: ecrã, pesquisa, contactos, «tenha aí». */
+export const ptPT: Dictionary = {
+  site: {
+    title: 'As Minhas Receitas',
+    intro: 'As receitas que mais faço em casa, anotadas à minha maneira. Pesquise pelo nome ou por um ingrediente que tenha aí.',
+    about: {
+      title: 'Sobre mim',
+      text: [
+        'Chamo-me Pedro Isidoro. Fora do código, cozinhar é um dos meus passatempos preferidos, sobretudo quando o assunto são doces.',
+        'Este site é o meu caderno de receitas: guardo aqui o que já testei e gosto de repetir, tal como faço em casa.',
+      ],
+      imageAlt: 'Ilustração do Pedro de avental, numa cozinha',
+    },
+  },
+  skipLink: 'Saltar para as receitas',
+  newTab: '(abre num novo separador)',
+  header: {
+    sections: 'Secções',
+    recipes: 'Receitas',
+    about: 'Sobre mim',
+    lightTheme: 'Usar tema claro',
+    darkTheme: 'Usar tema escuro',
+  },
+  footer: {
+    contacts: 'Contactos',
+    links: { portfolio: 'Portefólio', github: 'GitHub', linkedin: 'LinkedIn', instagram: 'Instagram', whatsapp: 'WhatsApp' },
+  },
+  notFound: {
+    kicker: 'Erro 404',
+    title: 'Esta página não existe',
+    text: 'O endereço pode ter mudado. Todas as receitas estão na página inicial.',
+    action: 'Ver todas as receitas',
+  },
+  categories: {
+    paes: { label: 'Pães', singular: 'Pão' },
+    salgados: { label: 'Salgados', singular: 'Salgado' },
+    bolos: { label: 'Bolos', singular: 'Bolo' },
+    doces: { label: 'Doces', singular: 'Doce' },
+    molhos: { label: 'Molhos', singular: 'Molho' },
+    recheios: { label: 'Recheios', singular: 'Recheio' },
+  },
+  list: {
+    heading: 'Receitas',
+    categoryTabs: 'Categoria',
+    all: 'Todas',
+    count: (n) => plural(n, 'receita', 'receitas'),
+    inCategory: (category) => `em ${category}`,
+    withQuery: (query) => `com «${query}»`,
+  },
+  search: {
+    label: 'Pesquisar por receita ou ingrediente',
+    placeholder: 'Ex.: chocolate, fermento, maçã',
+    clear: 'Limpar pesquisa',
+  },
+  card: {
+    ingredients: (n) => plural(n, 'ingrediente', 'ingredientes'),
+    steps: (n) => plural(n, 'passo', 'passos'),
+    uses: 'Leva:',
+    more: (n) => `e mais ${n}`,
+    open: 'Ver receita',
+  },
+  empty: {
+    noMatch: (query, category) => `Nenhuma receita ${category ? `de ${category} ` : ''}com «${query}»`,
+    noMatchHint: 'Verifique a ortografia ou experimente outro ingrediente.',
+    emptyCategory: (category) => `Ainda não há ${category ?? 'receitas'} por aqui`,
+    emptyCategoryHint: 'Esta parte do caderno ainda está em branco.',
+    clear: 'Limpar pesquisa',
+    showAll: 'Ver todas as categorias',
+  },
+  recipe: {
+    prev: 'Receita anterior',
+    next: 'Receita seguinte',
+    positionSr: ', receita ',
+    position: (position, total) => `${position} de ${total}`,
+    close: 'Fechar receita',
+    wakeLockOn: 'Ecrã ligado',
+    wakeLockOff: 'Manter o ecrã ligado',
+    reset: 'Desmarcar tudo',
+    sectionsNav: 'Secções da receita',
+    ingredients: 'Ingredientes',
+    method: 'Modo de preparação',
+    pending: 'Falta anotar',
+    tip: 'Dica',
+    gathered: (count, total) => `${count} de ${total} separados`,
+    done: (count, total) => `${count} de ${total} feitos`,
+    stepHint: 'Toque num passo para o marcar como feito.',
+    step: (n) => `Passo ${n}: `,
+    related: (category) => `Mais ${category.toLowerCase()}`,
+    pager: 'Outras receitas',
+    pagerPrev: 'Anterior',
+    pagerNext: 'Seguinte',
+  },
+}

@@ -5,9 +5,13 @@
 import '@testing-library/jest-dom/vitest'
 import { cleanup } from '@testing-library/react'
 import { afterEach, vi } from 'vitest'
+import { setLocale } from '../hooks/use-locale'
+import { defaultLocale } from '../lib/i18n'
 
 afterEach(() => {
   cleanup()
+  // O idioma fica num store do módulo: volta ao padrão antes de limpar o que ele salvou.
+  setLocale(defaultLocale)
   localStorage.clear()
   document.documentElement.className = ''
 })

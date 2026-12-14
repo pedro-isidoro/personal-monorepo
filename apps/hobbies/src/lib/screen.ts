@@ -1,20 +1,13 @@
 import moviesData from '../data/movies.json'
 import type { ScreenItem, ScreenKind } from '../data/types'
+import { ptBR } from '../i18n/pt-BR'
 
 /** Lista local de filmes, animações e séries (sem chamada de API). */
 export const screenItems = moviesData as ScreenItem[]
 
-export const kindLabel: Record<ScreenKind, string> = {
-  filme: 'Filme',
-  animacao: 'Animação',
-  serie: 'Série',
-}
-
-export const kindPlural: Record<ScreenKind, string> = {
-  filme: 'Filmes',
-  animacao: 'Animações',
-  serie: 'Séries',
-}
+/** Rótulos do pt-BR; os de cada idioma ficam nos dicionários (cinema.kinds e cinema.kindsPlural). */
+export const kindLabel = ptBR.cinema.kinds
+export const kindPlural = ptBR.cinema.kindsPlural
 
 export function tmdbUrl(item: ScreenItem) {
   return `https://www.themoviedb.org/${item.kind === 'serie' ? 'tv' : 'movie'}/${item.tmdbId}`

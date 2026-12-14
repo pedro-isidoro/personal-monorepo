@@ -3,6 +3,7 @@ import { useId, type ReactNode } from 'react'
 import { Empty, EmptyDescription, EmptyTitle } from '@personal/shared/components/empty'
 import { Input } from '@personal/shared/components/input'
 import { Label } from '@personal/shared/components/label'
+import { useT } from '../../i18n'
 import { NativeSelect, NativeSelectOption } from './native-select'
 import { ToggleGroup, ToggleGroupItem } from './toggle-group'
 
@@ -17,6 +18,7 @@ interface SearchFieldProps {
 
 export function SearchField({ label, value, onChange, hint }: SearchFieldProps) {
   const id = useId()
+  const t = useT()
   return (
     <div className="flex min-w-0 flex-1 flex-col gap-1.5">
       <Label htmlFor={id}>{label}</Label>
@@ -35,7 +37,7 @@ export function SearchField({ label, value, onChange, hint }: SearchFieldProps) 
           <button
             type="button"
             onClick={() => onChange('')}
-            aria-label="Limpar busca"
+            aria-label={t.clearSearch}
             className="absolute top-1/2 right-1 inline-flex size-9 -translate-y-1/2 items-center justify-center rounded-full text-ink-muted hover:bg-surface-2 hover:text-ink"
           >
             <X aria-hidden className="size-4" />

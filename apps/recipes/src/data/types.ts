@@ -1,11 +1,8 @@
 export type CategoryId = 'paes' | 'salgados' | 'bolos' | 'doces' | 'molhos' | 'recheios'
 
+/** Os nomes (plural nos filtros, singular na etiqueta do card) ficam nos dicionários (src/i18n). */
 export interface Category {
   id: CategoryId
-  /** Nome no plural, como aparece nos filtros. */
-  label: string
-  /** Nome no singular, usado na etiqueta do card. */
-  singular: string
 }
 
 /**

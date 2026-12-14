@@ -1,6 +1,7 @@
 import { Pause, Play } from 'lucide-react'
 import { useEffect, useId, useRef, useState } from 'react'
 import type { Track } from '../../data/types'
+import { useT } from '../../i18n'
 import { EmptyState } from '../ui/Controls'
 
 function formatTime(seconds: number) {
@@ -22,6 +23,7 @@ export function AudioPlayer({ tracks }: { tracks: Track[] }) {
   const [duration, setDuration] = useState(0)
   const [failed, setFailed] = useState(false)
   const progressId = useId()
+  const { music } = useT()
 
   // Pausa ao desmontar (fechar a gaveta).
   useEffect(() => {
@@ -31,9 +33,7 @@ export function AudioPlayer({ tracks }: { tracks: Track[] }) {
 
   if (tracks.length === 0) {
     return (
-      <EmptyState title="Nenhuma faixa publicada ainda">
-        As gravações e os trabalhos de áudio vão aparecer aqui, com um player para ouvir direto na página.
-      </EmptyState>
+      <EmptyState title={music.emptyTitle}>{music.emptyText}</EmptyState>
     )
   }
 
@@ -74,7 +74,7 @@ export function AudioPlayer({ tracks }: { tracks: Track[] }) {
           <button
             type="button"
             onClick={() => toggle(current)}
-            aria-label={playing ? `Pausar ${track.title}` : `Tocar ${track.title}`}
+            aria-label={playing ? music.pause(track.title) : music.play(track.title)}
             className="inline-flex size-12 shrink-0 items-center justify-center rounded-full bg-accent text-on-accent transition-opacity duration-150 hover:opacity-90"
           >
             {playing ? <Pause aria-hidden className="size-5" /> : <Play aria-hidden className="size-5 translate-x-px" />}
@@ -86,7 +86,7 @@ export function AudioPlayer({ tracks }: { tracks: Track[] }) {
         </div>
         <div className="flex items-center gap-3">
           <label htmlFor={progressId} className="sr-only">
-            Posição na faixa
+            {music.position}
           </label>
           <input
             id={progressId}
@@ -107,7 +107,7 @@ export function AudioPlayer({ tracks }: { tracks: Track[] }) {
         </div>
         {failed && (
           <p role="status" className="text-sm text-ink-muted">
-            Não foi possível carregar esta faixa agora. Tente de novo em instantes.
+            {music.failed}
           </p>
         )}
       </div>

@@ -1,11 +1,14 @@
 import { GraduationCap } from 'lucide-react'
-import { education } from '../../content/education'
+import { getEducation } from '../../content/education'
 import { sectionPath } from '../../content/sections'
+import { useT } from '../../i18n'
 import { SectionFrame } from '../layout/SectionFrame'
 
 export function Education() {
+  const t = useT()
+  const education = getEducation(t)
   return (
-    <SectionFrame id="formacao" path={sectionPath('formacao')} title="Formação">
+    <SectionFrame id="formacao" path={sectionPath('formacao', t)} title={t.education.title}>
       <ol className="space-y-4 lg:pl-[14rem]">
         {education.map((item) => (
           <li key={item.institution} className="panel grid gap-3 p-4 md:grid-cols-[11rem_1fr] md:gap-6 md:p-6">
@@ -19,7 +22,7 @@ export function Education() {
                 <p className="mt-1 text-ink-muted">{item.course}</p>
                 <p className="mt-3 inline-flex items-center gap-2 font-mono text-xs text-ok-ink">
                   <span aria-hidden className="size-1.5 rounded-full bg-ok" />
-                  concluído
+                  {t.education.done}
                 </p>
               </div>
             </div>

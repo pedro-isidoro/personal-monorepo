@@ -1,19 +1,22 @@
 import { sectionPath } from '../../content/sections'
-import { stackGroups } from '../../content/stack'
+import { getStackGroups } from '../../content/stack'
+import { useT } from '../../i18n'
 import { Badge } from '../ui/badge'
 import { PathLabel } from '../ui/PathLabel'
 import { isStackLit, isUsedAtWork, useHighlight } from './highlight'
 
 export function Stack() {
   const { highlight, setHighlight } = useHighlight()
+  const t = useT()
+  const stackGroups = getStackGroups(t)
 
   return (
     <section id="stack" aria-labelledby="stack-title">
-      <PathLabel path={sectionPath('stack')} />
+      <PathLabel path={sectionPath('stack', t)} />
       <h2 id="stack-title" className="mt-4 text-h2 tracking-[-0.01em] text-ink">
-        Stack técnica
+        {t.stack.title}
       </h2>
-      <p className="mt-2 text-sm text-ink-muted">Organizada pelo contexto em que uso cada ferramenta.</p>
+      <p className="mt-2 text-sm text-ink-muted">{t.stack.intro}</p>
 
       <div className="mt-6 space-y-3">
         {stackGroups.map((group) => (
@@ -21,7 +24,7 @@ export function Stack() {
             <div className="flex items-center justify-between gap-3">
               <h3 className="font-mono text-xs text-accent-ink">{group.title}</h3>
               {group.study && (
-                <span className="font-mono text-xs text-ink-muted">estudo</span>
+                <span className="font-mono text-xs text-ink-muted">{t.stack.studyBadge}</span>
               )}
             </div>
             <ul className="mt-3 flex flex-wrap gap-2">

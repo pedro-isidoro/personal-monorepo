@@ -1,14 +1,17 @@
 import { existsSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { locales } from '@personal/shared/lib/i18n'
 import { describe, expect, it } from 'vitest'
 import { isUsedAtWork } from '../components/sections/highlight'
+import { dictionaries } from '../i18n'
 import { about, profile } from './profile'
 import { education } from './education'
 import { experience } from './experience'
-import { projects, screenImages } from './projects'
+import { getProjects, projects, screenImages } from './projects'
+import { resumeFor } from './resume'
 import { sections } from './sections'
 import { site } from './site.config'
-import { stackGroups, stackLabel, type StackId } from './stack'
+import { getStackGroups, stackGroups, stackLabel, type StackId } from './stack'
 
 /** O `yarn test` roda na pasta do app. */
 const appDir = process.cwd()
@@ -64,6 +67,35 @@ describe('regras de conteúdo', () => {
   })
 })
 
+describe('idiomas', () => {
+  /** Marcas de "estudo, sem experiência profissional" em cada idioma. */
+  const studyMarks = {
+    'pt-BR': [/estudo/, /sem experiência profissional/],
+    'pt-PT': [/estudo/, /sem experiência profissional/],
+    en: [/study/, /no professional experience/],
+  } as const
+
+  it.each(locales)('%s: não cita Nx, Turborepo nem Redux', (locale) => {
+    expect(JSON.stringify(dictionaries[locale])).not.toMatch(/\bNx\b|Turborepo|Redux/i)
+  })
+
+  it.each(locales)('%s: Node.js e Salesforce só como estudo, sem experiência profissional', (locale) => {
+    const t = dictionaries[locale]
+    const paragraph = t.about.paragraphs.find((p) => p.includes('Node.js'))!
+    for (const mark of studyMarks[locale]) expect(paragraph).toMatch(mark)
+    const study = getStackGroups(t).find((g) => g.study)!
+    expect(study.items.map((i) => i.id)).toEqual(['node', 'salesforce'])
+    for (const mark of studyMarks[locale].slice(1)) expect(study.note).toMatch(mark)
+  })
+
+  it.each(locales)('%s: a estrutura do conteúdo é a mesma do pt-BR', (locale) => {
+    const t = dictionaries[locale]
+    expect(getStackGroups(t).map((g) => g.items.map((i) => i.id))).toEqual(stackGroups.map((g) => g.items.map((i) => i.id)))
+    expect(getProjects(t)[0].parts.map((p) => p.path)).toEqual(projects[0].parts.map((p) => p.path))
+    expect(t.about.paragraphs).toHaveLength(about.paragraphs.length)
+  })
+})
+
 describe('seções', () => {
   it('têm ids únicos, usados nas âncoras do menu', () => {
     const ids = sections.map((s) => s.id)
@@ -81,6 +113,26 @@ describe('links', () => {
 
   it('o currículo existe em public/', () => {
     expect(existsSync(join(appDir, 'public', site.resume.url))).toBe(true)
+  })
+
+  it.each(locales)('%s: o PDF do currículo usado pelo idioma existe em public/', (locale) => {
+    const { url } = resumeFor(locale, dictionaries[locale].resume.downloadName)
+    expect(existsSync(join(appDir, 'public', url)), url).toBe(true)
+  })
+
+  it('usa o PDF do idioma quando ele existe e cai no pt-BR quando não existe', () => {
+    expect(resumeFor('pt-BR', 'cv.pdf', [])).toEqual({ url: '/Profile.pdf', downloadName: 'cv.pdf', fallback: false })
+    expect(resumeFor('en', 'Resume.pdf', ['/Profile.pdf', '/Profile-en.pdf'])).toEqual({
+      url: '/Profile-en.pdf',
+      downloadName: 'Resume.pdf',
+      fallback: false,
+    })
+    expect(resumeFor('en', 'Resume.pdf', ['/Profile.pdf'])).toEqual({
+      url: site.resume.url,
+      downloadName: site.resume.downloadName,
+      fallback: true,
+    })
+    expect(resumeFor('pt-PT', 'cv.pdf', ['/Profile.pdf']).fallback).toBe(true)
   })
 
   it('os dados estruturados do index.html são JSON válido e listam os três sites', () => {

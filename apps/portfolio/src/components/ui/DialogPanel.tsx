@@ -2,6 +2,7 @@ import { X } from 'lucide-react'
 import type { ReactNode } from 'react'
 import { DialogClose, DialogContent, DialogDescription, DialogTitle } from '@personal/shared/components/dialog'
 import { IconButton } from '@personal/shared/components/icon-button'
+import { useT } from '@/i18n'
 import { cn } from '@/lib/utils'
 import { PathLabel } from './PathLabel'
 
@@ -23,6 +24,7 @@ interface DialogPanelProps {
  * e rodapé opcional. O foco abre no título e volta para quem abriu.
  */
 export function DialogPanel({ path, title, description, children, footer, className, bodyClassName }: DialogPanelProps) {
+  const t = useT()
   return (
     <DialogContent
       className={cn(
@@ -39,7 +41,7 @@ export function DialogPanel({ path, title, description, children, footer, classN
           <DialogDescription className="mt-1 text-sm text-ink-muted">{description}</DialogDescription>
         </div>
         <DialogClose asChild>
-          <IconButton label="Fechar" tooltipSide="left">
+          <IconButton label={t.close} tooltipSide="left">
             <X aria-hidden className="size-4" />
           </IconButton>
         </DialogClose>

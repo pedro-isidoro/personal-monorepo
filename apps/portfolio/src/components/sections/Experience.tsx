@@ -1,12 +1,14 @@
-import { experience, type Delivery } from '../../content/experience'
+import { getExperience, type Delivery } from '../../content/experience'
 import { sectionPath } from '../../content/sections'
 import { stackLabel } from '../../content/stack'
+import { useT } from '../../i18n'
 import { Badge } from '../ui/badge'
 import { PathLabel } from '../ui/PathLabel'
 import { COMPANY_ID, isCardLit, isStackLit, useHighlight } from './highlight'
 
 function DeliveryCard({ delivery, index }: { delivery: Delivery; index: number }) {
   const { highlight, setHighlight } = useHighlight()
+  const t = useT()
   const lit = isCardLit(highlight, delivery.id)
   const enter = () => setHighlight({ source: 'card', id: delivery.id })
   const leave = () => setHighlight(null)
@@ -42,10 +44,10 @@ function DeliveryCard({ delivery, index }: { delivery: Delivery; index: number }
         </ul>
 
         {delivery.stack.length > 0 && (
-          <ul className="mt-6 flex flex-wrap gap-2" aria-label="Tecnologias usadas">
+          <ul className="mt-6 flex flex-wrap gap-2" aria-label={t.experience.techUsed}>
             {delivery.stack.map((id) => (
               <Badge key={id} asChild active={lit || isStackLit(highlight, id)}>
-                <li>{stackLabel(id)}</li>
+                <li>{stackLabel(id, t)}</li>
               </Badge>
             ))}
           </ul>
@@ -62,6 +64,8 @@ function DeliveryCard({ delivery, index }: { delivery: Delivery; index: number }
 
 function CompanyPanel() {
   const { highlight, setHighlight } = useHighlight()
+  const t = useT()
+  const experience = getExperience(t)
   const lit = isCardLit(highlight, COMPANY_ID)
   const enter = () => setHighlight({ source: 'card', id: COMPANY_ID })
   const leave = () => setHighlight(null)
@@ -82,16 +86,16 @@ function CompanyPanel() {
         </h3>
         <p className="flex shrink-0 items-center gap-2 font-mono text-xs text-ink-muted md:pt-2">
           <span aria-hidden className="size-1.5 rounded-full bg-ok" />
-          <time dateTime={experience.start.iso}>{experience.start.label}</time> — presente
+          <time dateTime={experience.start.iso}>{experience.start.label}</time> — {t.date.present}
         </p>
       </header>
       <p className="mt-2 max-w-[70ch] text-sm text-ink-muted">{experience.context}</p>
 
-      <p className="mt-4 font-mono text-xs text-ink-muted">tecnologias na {experience.company}</p>
-      <ul className="mt-2 flex flex-wrap gap-2" aria-label={`Tecnologias usadas na ${experience.company}`}>
+      <p className="mt-4 font-mono text-xs text-ink-muted">{t.experience.techAt(experience.company)}</p>
+      <ul className="mt-2 flex flex-wrap gap-2" aria-label={t.experience.techAtLabel(experience.company)}>
         {experience.stack.map((id) => (
           <Badge key={id} asChild active={lit || isStackLit(highlight, id)}>
-            <li>{stackLabel(id)}</li>
+            <li>{stackLabel(id, t)}</li>
           </Badge>
         ))}
       </ul>
@@ -100,20 +104,22 @@ function CompanyPanel() {
 }
 
 export function Experience() {
+  const t = useT()
+  const experience = getExperience(t)
   return (
     <section id="experiencia" aria-labelledby="experiencia-title">
-      <PathLabel path={sectionPath('experiencia')} />
+      <PathLabel path={sectionPath('experiencia', t)} />
       <h2 id="experiencia-title" className="mt-4 text-h2 tracking-[-0.01em] text-ink">
-        Experiência
+        {t.experience.title}
       </h2>
 
       <CompanyPanel />
 
       <p className="mt-6 hidden font-mono text-xs text-ink-muted [@media(hover:hover)_and_(min-width:80rem)]:block">
-        Passe o mouse ou foque um card para ver, em packages/stack, o que ele usa.
+        {t.experience.hint}
       </p>
 
-      <ol className="mt-4 space-y-4" aria-label={`Entregas na ${experience.company}`}>
+      <ol className="mt-4 space-y-4" aria-label={t.experience.deliveriesLabel(experience.company)}>
         {experience.deliveries.map((d, i) => (
           <DeliveryCard key={d.id} delivery={d} index={i} />
         ))}

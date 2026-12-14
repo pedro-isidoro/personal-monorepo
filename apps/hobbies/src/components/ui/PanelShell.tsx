@@ -1,6 +1,7 @@
 import { X } from 'lucide-react'
 import type { ReactNode } from 'react'
 import { IconButton } from '@personal/shared/components/icon-button'
+import { useT } from '../../i18n'
 import { SheetTitle } from './sheet'
 
 interface PanelShellProps {
@@ -12,6 +13,7 @@ interface PanelShellProps {
 
 /** Moldura da gaveta: cabeçalho fixo com título e "Fechar", corpo com rolagem própria. */
 export function PanelShell({ kicker, title, onClose, children }: PanelShellProps) {
+  const t = useT()
   return (
     <div className="flex h-full flex-col">
       <header className="flex items-start justify-between gap-4 border-b border-line bg-bg px-5 py-4 md:px-8">
@@ -21,7 +23,7 @@ export function PanelShell({ kicker, title, onClose, children }: PanelShellProps
             <h2 className="mt-1 text-2xl md:text-3xl">{title}</h2>
           </SheetTitle>
         </div>
-        <IconButton label="Fechar" onClick={onClose}>
+        <IconButton label={t.close} onClick={onClose}>
           <X aria-hidden className="size-5" />
         </IconButton>
       </header>

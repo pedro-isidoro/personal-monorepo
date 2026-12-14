@@ -1,15 +1,19 @@
 import { Menu, X } from 'lucide-react'
 import { useEffect, useId, useRef, useState } from 'react'
 import { profile } from '../../content/profile'
-import { sections } from '../../content/sections'
+import { getSections, sectionIds } from '../../content/sections'
 import { useActiveSection } from '../../hooks/useActiveSection'
+import { useT } from '../../i18n'
 import { IconButton } from '@personal/shared/components/icon-button'
+import { LocaleSelect } from '@personal/shared/components/locale-select'
 import { ThemeToggle } from './ThemeToggle'
 
-const ids = sections.map((s) => s.id)
+const ids = [...sectionIds]
 
 export function Header() {
   const active = useActiveSection(ids)
+  const t = useT()
+  const sections = getSections(t)
   const [open, setOpen] = useState(false)
   const menuId = useId()
   const toggleRef = useRef<HTMLButtonElement>(null)
@@ -32,7 +36,7 @@ export function Header() {
   return (
     <header className="fixed inset-x-0 top-0 z-40 border-b border-line bg-bg">
       <div className="mx-auto flex h-16 max-w-6xl items-center gap-4 px-4 md:px-8">
-        <a href="#inicio" className="group flex min-h-11 min-w-11 items-center gap-3" aria-label={`${profile.name} — início`}>
+        <a href="#inicio" className="group flex min-h-11 min-w-11 items-center gap-3" aria-label={t.header.home(profile.name)}>
           <span className="grid size-8 place-items-center border border-accent font-display text-sm font-semibold text-accent-ink">
             {profile.monogram}
           </span>
@@ -41,7 +45,7 @@ export function Header() {
           </span>
         </a>
 
-        <nav aria-label="Seções" className="ml-auto hidden lg:block">
+        <nav aria-label={t.header.sectionsNav} className="ml-auto hidden lg:block">
           <ul className="flex items-center">
             {sections.map((s) => {
               const isActive = active === s.id
@@ -69,11 +73,12 @@ export function Header() {
         </nav>
 
         <div className="ml-auto flex items-center gap-2 lg:ml-2">
+          <LocaleSelect look="square" />
           <ThemeToggle />
           <IconButton
             ref={toggleRef}
             className="lg:hidden"
-            label={open ? 'Fechar menu' : 'Abrir menu'}
+            label={open ? t.header.closeMenu : t.header.openMenu}
             aria-expanded={open}
             aria-controls={menuId}
             onClick={() => setOpen((v) => !v)}
@@ -87,7 +92,7 @@ export function Header() {
         <nav
           ref={panelRef}
           id={menuId}
-          aria-label="Seções"
+          aria-label={t.header.sectionsNav}
           className="border-t border-line bg-surface lg:hidden motion-safe:animate-[menu-in_150ms_var(--ease-out-soft)]"
         >
           <ul className="mx-auto max-w-6xl divide-y divide-line px-4 md:px-8">

@@ -6,16 +6,12 @@
 export type HobbyId = 'academia' | 'cinema' | 'leitura' | 'musica' | 'moda'
 export type PanelId = HobbyId | 'receitas'
 
+/** Título, frase do grid, abertura da gaveta e alt da foto ficam nos dicionários (src/i18n, chave `hobbies`). */
 export interface Hobby {
   id: HobbyId
   number: string
-  title: string
-  /** Frase curta usada no bloco do grid. */
-  tagline: string
-  /** Texto de abertura da gaveta de detalhes. */
-  intro: string[]
   /** `position`: ponto de foco do recorte (CSS `object-position`), quando o centro da foto não é o assunto. */
-  image?: { src: string; alt: string; position?: string }
+  image?: { src: string; position?: string }
 }
 
 /* ---------- Cinema (lista local, sem API em tempo de execução) ---------- */

@@ -1,10 +1,10 @@
 import { Check, ChevronLeft, ChevronRight, Info, Lightbulb, RotateCcw, Smartphone, X } from 'lucide-react'
 import type { MouseEvent, ReactNode } from 'react'
-import { categoryById } from '../../data/categories'
 import type { Recipe } from '../../data/types'
 import { useChecklist } from '../../hooks/useChecklist'
 import { useWakeLock } from '../../hooks/useWakeLock'
-import { ingredientCount, ingredientText, plural } from '../../lib/recipes'
+import { useT } from '../../i18n'
+import { ingredientCount, ingredientText } from '../../lib/recipes'
 import { Button } from '@personal/shared/components/button'
 import { DialogTitle } from '@personal/shared/components/dialog'
 import { IconButton } from '@personal/shared/components/icon-button'
@@ -23,21 +23,22 @@ interface TopBarProps {
 
 /** Barra fixa no topo da receita: posição na lista, anterior/próxima e fechar. */
 export function RecipeTopBar({ recipe, position, total, prev, next, onGo, onClose }: TopBarProps) {
+  const t = useT()
   return (
     <div className="flex h-16 shrink-0 items-center gap-2 border-b border-line bg-bg px-3 md:px-5">
-      <IconButton label="Receita anterior" tooltipWhenDisabled onClick={() => prev && onGo(prev.slug)} disabled={!prev}>
+      <IconButton label={t.recipe.prev} tooltipWhenDisabled onClick={() => prev && onGo(prev.slug)} disabled={!prev}>
         <ChevronLeft aria-hidden className="size-5" />
       </IconButton>
-      <IconButton label="Próxima receita" tooltipWhenDisabled onClick={() => next && onGo(next.slug)} disabled={!next}>
+      <IconButton label={t.recipe.next} tooltipWhenDisabled onClick={() => next && onGo(next.slug)} disabled={!next}>
         <ChevronRight aria-hidden className="size-5" />
       </IconButton>
       <p className="min-w-0 flex-1 truncate px-1 text-sm text-ink-muted" aria-live="polite">
-        <span className="font-medium text-ink">{categoryById[recipe.category].label}</span>
+        <span className="font-medium text-ink">{t.categories[recipe.category].label}</span>
         <span aria-hidden> · </span>
-        <span className="sr-only">, receita </span>
-        {position} de {total}
+        <span className="sr-only">{t.recipe.positionSr}</span>
+        {t.recipe.position(position, total)}
       </p>
-      <IconButton label="Fechar receita" tooltipSide="left" onClick={onClose}>
+      <IconButton label={t.recipe.close} tooltipSide="left" onClick={onClose}>
         <X aria-hidden className="size-5" />
       </IconButton>
     </div>
@@ -55,6 +56,7 @@ interface RecipeViewProps {
 
 /** Conteúdo da receita. Montado com key={slug}: cada receita começa do topo e com o próprio checklist. */
 export function RecipeView({ recipe, related, prev, next, active, onGo }: RecipeViewProps) {
+  const t = useT()
   const checklist = useChecklist(recipe.slug)
   const wakeLock = useWakeLock(active)
   const totalIngredients = ingredientCount(recipe)
@@ -64,7 +66,7 @@ export function RecipeView({ recipe, related, prev, next, active, onGo }: Recipe
   )
   const done = recipe.steps.filter((_, i) => checklist.steps.has(i)).length
   const hasMarks = gathered > 0 || done > 0
-  const category = categoryById[recipe.category]
+  const category = t.categories[recipe.category]
 
   return (
     <article className="mx-auto flex w-full max-w-6xl flex-col gap-8 px-4 py-6 md:px-8 md:py-8">
@@ -85,7 +87,7 @@ export function RecipeView({ recipe, related, prev, next, active, onGo }: Recipe
             {recipe.title}
           </DialogTitle>
           <p className="text-ink-muted">
-            {plural(totalIngredients, 'ingrediente', 'ingredientes')} · {plural(recipe.steps.length, 'passo', 'passos')}
+            {t.card.ingredients(totalIngredients)} · {t.card.steps(recipe.steps.length)}
           </p>
           <div className="flex flex-wrap gap-2">
             {wakeLock.supported && (
@@ -97,24 +99,24 @@ export function RecipeView({ recipe, related, prev, next, active, onGo }: Recipe
                 className="aria-pressed:border-accent aria-pressed:bg-accent-soft"
               >
                 <Smartphone aria-hidden className="size-4" />
-                {wakeLock.enabled ? 'Tela ligada' : 'Manter tela ligada'}
+                {wakeLock.enabled ? t.recipe.wakeLockOn : t.recipe.wakeLockOff}
               </Button>
             )}
             <Button variant="ghost" type="button" onClick={checklist.reset} disabled={!hasMarks}>
               <RotateCcw aria-hidden className="size-4" />
-              Desmarcar tudo
+              {t.recipe.reset}
             </Button>
           </div>
           {/* Atalhos para as seções no celular, onde elas ficam empilhadas. */}
-          <nav aria-label="Seções da receita" className="flex gap-2 md:hidden">
+          <nav aria-label={t.recipe.sectionsNav} className="flex gap-2 md:hidden">
             <Button asChild variant="ghost">
               <a href="#ingredientes" onClick={jumpTo('ingredientes')}>
-                Ingredientes
+                {t.recipe.ingredients}
               </a>
             </Button>
             <Button asChild variant="ghost">
               <a href="#preparo" onClick={jumpTo('preparo')}>
-                Modo de preparo
+                {t.recipe.method}
               </a>
             </Button>
           </nav>
@@ -124,12 +126,12 @@ export function RecipeView({ recipe, related, prev, next, active, onGo }: Recipe
       {(recipe.pending || recipe.tips) && (
         <div className="grid gap-3 md:grid-cols-2">
           {recipe.pending?.map((text) => (
-            <Note key={text} icon={<Info aria-hidden className="size-5" />} title="Falta anotar">
+            <Note key={text} icon={<Info aria-hidden className="size-5" />} title={t.recipe.pending}>
               {text}
             </Note>
           ))}
           {recipe.tips?.map((text) => (
-            <Note key={text} icon={<Lightbulb aria-hidden className="size-5" />} title="Dica">
+            <Note key={text} icon={<Lightbulb aria-hidden className="size-5" />} title={t.recipe.tip}>
               {text}
             </Note>
           ))}
@@ -143,7 +145,7 @@ export function RecipeView({ recipe, related, prev, next, active, onGo }: Recipe
           aria-labelledby="ingredientes-titulo"
           className="scroll-mt-4 rounded-2xl border border-line bg-surface p-5 shadow-[var(--edge)] lg:sticky lg:top-6"
         >
-          <SectionHeading id="ingredientes-titulo" title="Ingredientes" count={gathered} total={totalIngredients} unit="separados" />
+          <SectionHeading id="ingredientes-titulo" title={t.recipe.ingredients} progress={t.recipe.gathered(gathered, totalIngredients)} count={gathered} total={totalIngredients} />
           <div className="mt-4 flex flex-col gap-5">
             {recipe.ingredients.map((group, gi) => (
               <div key={group.title ?? gi}>
@@ -180,8 +182,8 @@ export function RecipeView({ recipe, related, prev, next, active, onGo }: Recipe
 
         {/* Modo de preparo */}
         <section id="preparo" aria-labelledby="preparo-titulo" className="scroll-mt-4">
-          <SectionHeading id="preparo-titulo" title="Modo de preparo" count={done} total={recipe.steps.length} unit="feitos" />
-          <p className="mt-1 text-sm text-ink-muted">Toque num passo para marcar como feito.</p>
+          <SectionHeading id="preparo-titulo" title={t.recipe.method} progress={t.recipe.done(done, recipe.steps.length)} count={done} total={recipe.steps.length} />
+          <p className="mt-1 text-sm text-ink-muted">{t.recipe.stepHint}</p>
           <ol className="mt-4 flex flex-col gap-1">
             {recipe.steps.map((step, i) => {
               const checked = checklist.steps.has(i)
@@ -198,7 +200,7 @@ export function RecipeView({ recipe, related, prev, next, active, onGo }: Recipe
                       {checked ? <Check className="size-4" strokeWidth={2.5} /> : i + 1}
                     </span>
                     <span className={`pt-1.5 text-base leading-relaxed transition-colors duration-150 ${checked ? 'text-ink-muted' : ''}`}>
-                      <span className="sr-only">Passo {i + 1}: </span>
+                      <span className="sr-only">{t.recipe.step(i + 1)}</span>
                       {step}
                     </span>
                   </label>
@@ -212,7 +214,7 @@ export function RecipeView({ recipe, related, prev, next, active, onGo }: Recipe
       {related.length > 0 && (
         <section aria-labelledby="relacionadas-titulo" className="flex flex-col gap-4 border-t border-line pt-8">
           <h3 id="relacionadas-titulo" className="text-xl">
-            Mais {category.label.toLowerCase()}
+            {t.recipe.related(category.label)}
           </h3>
           <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {related.map((r) => (
@@ -232,7 +234,7 @@ export function RecipeView({ recipe, related, prev, next, active, onGo }: Recipe
                   />
                   <span className="flex min-w-0 flex-col">
                     <span className="truncate font-medium">{r.title}</span>
-                    <span className="text-sm text-ink-muted">{plural(ingredientCount(r), 'ingrediente', 'ingredientes')}</span>
+                    <span className="text-sm text-ink-muted">{t.card.ingredients(ingredientCount(r))}</span>
                   </span>
                 </button>
               </li>
@@ -241,7 +243,7 @@ export function RecipeView({ recipe, related, prev, next, active, onGo }: Recipe
         </section>
       )}
 
-      <nav aria-label="Outras receitas" className="grid gap-3 border-t border-line pt-6 sm:grid-cols-2">
+      <nav aria-label={t.recipe.pager} className="grid gap-3 border-t border-line pt-6 sm:grid-cols-2">
         {prev ? (
           <PagerLink direction="prev" recipe={prev} onGo={onGo} />
         ) : (
@@ -261,7 +263,7 @@ function jumpTo(id: string) {
   }
 }
 
-function SectionHeading({ id, title, count, total, unit }: { id: string; title: string; count: number; total: number; unit: string }) {
+function SectionHeading({ id, title, progress, count, total }: { id: string; title: string; progress: string; count: number; total: number }) {
   return (
     <div className="flex flex-col gap-2">
       <div className="flex items-baseline justify-between gap-3">
@@ -269,7 +271,7 @@ function SectionHeading({ id, title, count, total, unit }: { id: string; title: 
           {title}
         </h3>
         <span className="text-sm text-ink-muted tabular-nums">
-          {count} de {total} {unit}
+          {progress}
         </span>
       </div>
       <div aria-hidden className="h-1 overflow-hidden rounded-full bg-surface-2">
@@ -295,6 +297,7 @@ function Note({ icon, title, children }: { icon: ReactNode; title: string; child
 }
 
 function PagerLink({ direction, recipe, onGo }: { direction: 'prev' | 'next'; recipe: Recipe; onGo: (slug: string) => void }) {
+  const t = useT()
   const isNext = direction === 'next'
   return (
     <button
@@ -306,7 +309,7 @@ function PagerLink({ direction, recipe, onGo }: { direction: 'prev' | 'next'; re
     >
       {!isNext && <ChevronLeft aria-hidden className="size-5 shrink-0 text-ink-muted" />}
       <span className="flex min-w-0 flex-col">
-        <span className="text-sm text-ink-muted">{isNext ? 'Próxima' : 'Anterior'}</span>
+        <span className="text-sm text-ink-muted">{isNext ? t.recipe.pagerNext : t.recipe.pagerPrev}</span>
         <span className="truncate font-medium">{recipe.title}</span>
       </span>
       {isNext && <ChevronRight aria-hidden className="size-5 shrink-0 text-ink-muted" />}

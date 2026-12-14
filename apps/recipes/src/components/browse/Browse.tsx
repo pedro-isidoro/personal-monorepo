@@ -1,8 +1,8 @@
 import { ArrowRight, Search, X } from 'lucide-react'
 import type { Ref } from 'react'
-import { categoryById } from '../../data/categories'
 import type { CategoryId } from '../../data/types'
-import { ingredientCount, plural, type SearchResult } from '../../lib/recipes'
+import { useT } from '../../i18n'
+import { ingredientCount, type SearchResult } from '../../lib/recipes'
 import { Button } from '@personal/shared/components/button'
 import { Empty, EmptyContent, EmptyDescription, EmptyTitle } from '@personal/shared/components/empty'
 import { Input } from '@personal/shared/components/input'
@@ -16,9 +16,10 @@ interface SearchFieldProps {
 }
 
 export function SearchField({ value, onChange, ref }: SearchFieldProps) {
+  const { search } = useT()
   return (
     <div className="flex w-full max-w-xl flex-col gap-2">
-      <Label htmlFor="busca">Buscar por receita ou ingrediente</Label>
+      <Label htmlFor="busca">{search.label}</Label>
       <div className="relative">
         <Search aria-hidden className="pointer-events-none absolute top-1/2 left-4 size-5 -translate-y-1/2 text-ink-muted" />
         <Input
@@ -33,7 +34,7 @@ export function SearchField({ value, onChange, ref }: SearchFieldProps) {
               onChange('')
             }
           }}
-          placeholder="Ex.: chocolate, fermento, maçã"
+          placeholder={search.placeholder}
           autoComplete="off"
           enterKeyHint="search"
           className="h-13 pr-14 pl-12 shadow-[var(--edge)] hover:border-ink-muted"
@@ -42,7 +43,7 @@ export function SearchField({ value, onChange, ref }: SearchFieldProps) {
           <button
             type="button"
             onClick={() => onChange('')}
-            aria-label="Limpar busca"
+            aria-label={search.clear}
             className="absolute top-1/2 right-1 inline-flex size-11 -translate-y-1/2 items-center justify-center rounded-full text-ink-muted hover:bg-surface-2 hover:text-ink"
           >
             <X aria-hidden className="size-5" />
@@ -65,6 +66,7 @@ interface RecipeCardProps {
 
 export function RecipeCard({ result, index, onOpen }: RecipeCardProps) {
   const { recipe, ingredientHits } = result
+  const t = useT()
   const hits = ingredientHits.slice(0, 2)
   const more = ingredientHits.length - hits.length
   return (
@@ -86,25 +88,25 @@ export function RecipeCard({ result, index, onOpen }: RecipeCardProps) {
         </span>
         <span className="flex flex-1 flex-col gap-2 p-4">
           <span className="text-xs font-medium tracking-wide text-ink-muted uppercase">
-            {categoryById[recipe.category].singular}
+            {t.categories[recipe.category].singular}
           </span>
           <span className="font-display text-xl leading-tight font-semibold">{recipe.title}</span>
           <span className="text-sm text-ink-muted">
-            {plural(ingredientCount(recipe), 'ingrediente', 'ingredientes')} · {plural(recipe.steps.length, 'passo', 'passos')}
+            {t.card.ingredients(ingredientCount(recipe))} · {t.card.steps(recipe.steps.length)}
           </span>
           {hits.length > 0 && (
             <span className="mt-1 flex flex-col gap-1 rounded-lg bg-accent-soft px-3 py-2 text-sm">
-              <span className="text-ink-muted">Leva:</span>
+              <span className="text-ink-muted">{t.card.uses}</span>
               {hits.map((hit) => (
                 <span key={hit} className="text-ink">
                   {hit}
                 </span>
               ))}
-              {more > 0 && <span className="text-ink-muted">e mais {more}</span>}
+              {more > 0 && <span className="text-ink-muted">{t.card.more(more)}</span>}
             </span>
           )}
           <span className="mt-auto inline-flex items-center gap-1 pt-2 text-sm font-medium text-accent">
-            Ver receita
+            {t.card.open}
             <ArrowRight aria-hidden className="size-4 transition-transform duration-200 group-hover:translate-x-0.5" />
           </span>
         </span>
@@ -121,32 +123,31 @@ interface EmptyStateProps {
 }
 
 export function EmptyState({ category, query, onClearQuery, onShowAll }: EmptyStateProps) {
+  const { categories, empty } = useT()
   const trimmed = query.trim()
-  const label = category ? categoryById[category].label.toLowerCase() : null
+  const label = category ? categories[category].label.toLowerCase() : null
   return (
     <Empty align="start">
       {trimmed ? (
         <>
-          <EmptyTitle>
-            Nenhuma receita {label ? `de ${label} ` : ''}com “{trimmed}”
-          </EmptyTitle>
-          <EmptyDescription>Confira a grafia ou tente outro ingrediente.</EmptyDescription>
+          <EmptyTitle>{empty.noMatch(trimmed, label)}</EmptyTitle>
+          <EmptyDescription>{empty.noMatchHint}</EmptyDescription>
         </>
       ) : (
         <>
-          <EmptyTitle>Ainda não há {label} por aqui</EmptyTitle>
-          <EmptyDescription>Essa parte do caderno ainda está em branco.</EmptyDescription>
+          <EmptyTitle>{empty.emptyCategory(label)}</EmptyTitle>
+          <EmptyDescription>{empty.emptyCategoryHint}</EmptyDescription>
         </>
       )}
       <EmptyContent>
         {trimmed && (
           <Button type="button" onClick={onClearQuery}>
-            Limpar busca
+            {empty.clear}
           </Button>
         )}
         {category && (
           <Button type="button" variant={trimmed ? 'outline' : 'default'} onClick={onShowAll}>
-            Ver todas as categorias
+            {empty.showAll}
           </Button>
         )}
       </EmptyContent>

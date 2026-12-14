@@ -3,24 +3,21 @@ import { useMemo, useState } from 'react'
 import { Navigate } from 'react-router'
 import { routes } from '../../app/routes'
 import { usePanelPath } from '../../app/usePanelPath'
-import { hobbyById } from '../../data/hobbies'
+import { useLocale } from '@personal/shared/hooks/use-locale'
+import { useHobbies, useT } from '../../i18n'
 import { syncedAt } from '../../lib/activity'
 import type { Book, BookGenre } from '../../data/types'
 import {
   books,
   finishedLabel,
-  formatLabel,
-  genreLabel,
   lastFinished,
   ratingLabel,
   seriesLabel,
   shelfState,
-  shelfStateBadge,
-  shelfStateLabel,
   statusLabel,
   type ShelfState,
 } from '../../lib/books'
-import { matchesQuery, plural } from '../../lib/text'
+import { matchesQuery } from '../../lib/text'
 import { Button } from '@personal/shared/components/button'
 import { EmptyState, ResultCount, SearchField, SelectField } from '../ui/Controls'
 import { Dialog, DialogContent, DialogTitle } from '@personal/shared/components/dialog'
@@ -40,10 +37,8 @@ const shelfCounts = books.reduce<Record<ShelfState, number>>(
   { lido: 0, lendo: 0, fila: 0, pausado: 0, abandonado: 0 },
 )
 
-/** Só os gêneros que aparecem na estante, em ordem alfabética do rótulo. */
-const genresInUse = [...new Set(books.flatMap((b) => b.genres))].sort((a, b) =>
-  genreLabel[a].localeCompare(genreLabel[b], 'pt-BR'),
-)
+/** Só os gêneros que aparecem na estante (no filtro, em ordem alfabética do rótulo no idioma atual). */
+const genresInUse = [...new Set(books.flatMap((b) => b.genres))]
 
 const sorters: Record<Sort, (a: Book, b: Book) => number> = {
   recentes: (a, b) => lastFinished(b) - lastFinished(a) || a.title.localeCompare(b.title, 'pt-BR'),
@@ -61,7 +56,6 @@ const shelfSlug: Record<ShelfState, string> = {
 }
 const shelfBySlug = new Map(Object.entries(shelfSlug).map(([state, slug]) => [slug, state as ShelfState]))
 
-const updatedAt = syncedAt('byol')
 
 export function ReadingPanel() {
   const { filter } = usePanelPath()
@@ -71,6 +65,14 @@ export function ReadingPanel() {
   const [genre, setGenre] = useState<'todos' | BookGenre>('todos')
   const [sort, setSort] = useState<Sort>('recentes')
   const [selected, setSelected] = useState<Book | null>(null)
+  const t = useT()
+  const r = t.reading
+  const { locale } = useLocale()
+  const { hobbyById } = useHobbies()
+  const genres = useMemo(
+    () => [...genresInUse].sort((a, b) => r.genreNames[a].localeCompare(r.genreNames[b], locale)),
+    [r, locale],
+  )
 
   const visible = useMemo(
     () =>
@@ -96,7 +98,7 @@ export function ReadingPanel() {
           <dl className="mt-2 grid grid-cols-3 gap-3">
             {(['lido', 'lendo', 'fila'] as const).map((s) => (
               <div key={s} className="rounded-2xl border border-line bg-surface p-3">
-                <dt className="text-xs text-ink-muted">{shelfStateLabel[s]}</dt>
+                <dt className="text-xs text-ink-muted">{r.shelfStates[s]}</dt>
                 <dd className="font-display text-2xl font-semibold tabular-nums">{shelfCounts[s]}</dd>
               </div>
             ))}
@@ -104,41 +106,41 @@ export function ReadingPanel() {
         }
       />
 
-      <section aria-label="Estante" className="flex flex-col gap-5">
+      <section aria-label={r.shelf} className="flex flex-col gap-5">
         <PathTabs<ShelfFilter>
           gutter={5}
-          label="Situação"
+          label={r.shelfTabs}
           value={shelf}
           to={(s) => routes.panel('leitura', s === 'todos' ? undefined : shelfSlug[s])}
           options={[
-            { value: 'todos', label: 'Todos', count: books.length },
-            ...shelfOrder.filter((s) => shelfCounts[s] > 0).map((s) => ({ value: s, label: shelfStateLabel[s], count: shelfCounts[s] })),
+            { value: 'todos', label: r.all, count: books.length },
+            ...shelfOrder.filter((s) => shelfCounts[s] > 0).map((s) => ({ value: s, label: r.shelfStates[s], count: shelfCounts[s] })),
           ]}
         />
         <div className="grid gap-4 @2xl:grid-cols-[minmax(0,1fr)_auto_auto] @2xl:items-end">
-          <SearchField label="Buscar livro" value={query} onChange={setQuery} hint="Título, autor ou série" />
+          <SearchField label={r.search} value={query} onChange={setQuery} hint={r.searchHint} />
           <SelectField<'todos' | BookGenre>
-            label="Gênero"
+            label={r.genre}
             value={genre}
             onChange={setGenre}
-            options={[{ value: 'todos', label: 'Todos' }, ...genresInUse.map((g) => ({ value: g, label: genreLabel[g] }))]}
+            options={[{ value: 'todos', label: r.all }, ...genres.map((g) => ({ value: g, label: r.genreNames[g] }))]}
           />
           <SelectField<Sort>
-            label="Ordenar"
+            label={t.sort}
             value={sort}
             onChange={setSort}
             options={[
-              { value: 'recentes', label: 'Lidos mais recentes' },
-              { value: 'titulo', label: 'Título (A–Z)' },
-              { value: 'nota', label: 'Minha nota' },
+              { value: 'recentes', label: r.sorts.recentes },
+              { value: 'titulo', label: r.sorts.titulo },
+              { value: 'nota', label: r.sorts.nota },
             ]}
           />
         </div>
 
-        <ResultCount>{plural(visible.length, 'livro', 'livros')}</ResultCount>
+        <ResultCount>{r.count(visible.length)}</ResultCount>
 
         {visible.length === 0 ? (
-          <EmptyState title="Nenhum livro encontrado">Tente outro termo, gênero ou situação.</EmptyState>
+          <EmptyState title={r.emptyTitle}>{r.emptyText}</EmptyState>
         ) : (
           <ul className="grid grid-cols-2 gap-x-4 gap-y-6 @md:grid-cols-3 @2xl:grid-cols-4">
             {visible.map((book) => (
@@ -149,7 +151,7 @@ export function ReadingPanel() {
           </ul>
         )}
 
-        <p className="text-xs text-ink-muted">Dados do BYOL, atualizados em {updatedAt}. Mangás e webtoons ficam fora desta estante.</p>
+        <p className="text-xs text-ink-muted">{r.footnote(syncedAt('byol', undefined, locale))}</p>
       </section>
 
       <Dialog open={selected !== null} onOpenChange={(open) => !open && setSelected(null)}>
@@ -174,13 +176,15 @@ function Cover({ book, className }: { book: Book; className: string }) {
 
 function BookCard({ book, onOpen }: { book: Book; onOpen: () => void }) {
   const state = shelfState(book)
+  const { reading: r } = useT()
+  const { locale } = useLocale()
   return (
     <button type="button" onClick={onOpen} className="group flex w-full flex-col gap-2 text-left">
       <span className="relative block overflow-hidden rounded-xl border border-line bg-surface-2">
         <Cover book={book} className="aspect-[2/3] w-full transition-transform duration-300 group-hover:scale-[1.03]" />
         {state !== 'lido' && (
           <span className="absolute top-2 left-2 rounded-full bg-surface/95 px-2 py-0.5 text-xs font-medium text-ink">
-            {shelfStateBadge[state]}
+            {r.shelfBadges[state]}
           </span>
         )}
       </span>
@@ -190,8 +194,8 @@ function BookCard({ book, onOpen }: { book: Book; onOpen: () => void }) {
         {book.rating !== undefined && (
           <span className="inline-flex shrink-0 items-center gap-0.5 tabular-nums">
             <Star aria-hidden className="size-3 fill-current" />
-            {ratingLabel(book.rating)}
-            <span className="sr-only">de 5</span>
+            {ratingLabel(book.rating, locale)}
+            <span className="sr-only">{r.outOf5}</span>
           </span>
         )}
       </span>
@@ -200,7 +204,10 @@ function BookCard({ book, onOpen }: { book: Book; onOpen: () => void }) {
 }
 
 function BookDetails({ book, onClose }: { book: Book; onClose: () => void }) {
-  const series = seriesLabel(book)
+  const t = useT()
+  const r = t.reading
+  const { locale } = useLocale()
+  const series = seriesLabel(book, r.volume)
   return (
     <div className="flex flex-col gap-6 p-6 md:p-8">
       <div className="flex gap-5">
@@ -216,7 +223,7 @@ function BookDetails({ book, onClose }: { book: Book; onClose: () => void }) {
           {book.rating !== undefined && (
             <p className="mt-3 inline-flex items-center gap-1.5 rounded-full bg-accent-soft px-3 py-1 text-sm font-medium text-accent-ink">
               <Star aria-hidden className="size-4 fill-current" />
-              Minha nota: {ratingLabel(book.rating)} de 5
+              {r.myRating(ratingLabel(book.rating, locale))}
             </p>
           )}
         </div>
@@ -225,34 +232,34 @@ function BookDetails({ book, onClose }: { book: Book; onClose: () => void }) {
       <dl className="grid grid-cols-[auto_1fr] gap-x-6 gap-y-2 text-sm">
         {book.publisher && (
           <>
-            <dt className="text-ink-muted">Editora</dt>
+            <dt className="text-ink-muted">{r.publisher}</dt>
             <dd>{book.publisher}</dd>
           </>
         )}
         {book.pages && (
           <>
-            <dt className="text-ink-muted">Páginas</dt>
+            <dt className="text-ink-muted">{r.pages}</dt>
             <dd className="tabular-nums">{book.pages}</dd>
           </>
         )}
         {book.genres.length > 0 && (
           <>
-            <dt className="text-ink-muted">Gêneros</dt>
-            <dd>{book.genres.map((g) => genreLabel[g]).join(', ')}</dd>
+            <dt className="text-ink-muted">{r.genres}</dt>
+            <dd>{book.genres.map((g) => r.genreNames[g]).join(', ')}</dd>
           </>
         )}
       </dl>
 
       <div>
-        <p className="text-sm font-medium">Leituras</p>
+        <p className="text-sm font-medium">{r.readings}</p>
         <ul className="mt-2 divide-y divide-line rounded-2xl border border-line bg-bg">
           {book.formats.map((f, i) => (
             <li key={i} className="flex items-center justify-between gap-3 px-4 py-3 text-sm">
-              <span>{formatLabel[f.format]}</span>
+              <span>{r.formats[f.format]}</span>
               <span className="text-ink-muted">
-                {statusLabel(f.status, f.format)}
-                {f.status === 'Read' && finishedLabel(f.finishedMonth, f.finishedYear)
-                  ? ` · ${finishedLabel(f.finishedMonth, f.finishedYear)}`
+                {statusLabel(f.status, f.format, r)}
+                {f.status === 'Read' && finishedLabel(f.finishedMonth, f.finishedYear, r.months)
+                  ? ` · ${finishedLabel(f.finishedMonth, f.finishedYear, r.months)}`
                   : ''}
               </span>
             </li>
@@ -261,7 +268,7 @@ function BookDetails({ book, onClose }: { book: Book; onClose: () => void }) {
       </div>
 
       <Button variant="outline" className="self-start" type="button" onClick={onClose}>
-        Fechar
+        {t.close}
       </Button>
     </div>
   )

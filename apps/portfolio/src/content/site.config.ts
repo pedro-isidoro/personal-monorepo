@@ -14,8 +14,9 @@ export const site = {
   hobbiesUrl: 'https://hobbies-lyart.vercel.app',
   recipesUrl: 'https://recipes-wheat-five.vercel.app',
   /**
-   * Currículo oficial em PDF: cópia de Downloads/Profile.pdf em public/Profile.pdf.
+   * Currículo oficial em PDF (pt-BR): cópia de Downloads/Profile.pdf em public/Profile.pdf.
    * Ao atualizar o perfil, substitua public/Profile.pdf pelo novo arquivo.
+   * As versões por idioma ficam em content/resume.ts.
    */
   resume: {
     url: '/Profile.pdf',

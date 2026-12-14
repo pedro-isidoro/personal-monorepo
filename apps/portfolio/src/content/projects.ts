@@ -1,3 +1,4 @@
+import { ptBR, type Dictionary } from '../i18n/pt-BR'
 import { GITHUB_USER, site } from './site.config'
 
 export interface ProjectScreen {
@@ -39,53 +40,46 @@ export interface Project {
 
 const repo = `${GITHUB_USER}/personal-monorepo`
 
-export const projects: Project[] = [
-  {
-    id: 'personal-monorepo',
-    name: 'personal-monorepo',
-    repo,
-    repoUrl: `https://github.com/${repo}`,
-    summary:
-      'Meus três sites pessoais reunidos em um único repositório, com os componentes de interface em comum num pacote compartilhado.',
-    points: [
-      'Yarn 4 workspaces com um único yarn.lock na raiz, sem orquestrador extra; cada app continua rodando, verificando tipos e gerando build sozinho na própria pasta.',
-      'Pacote @personal/shared com os componentes shadcn/ui, hooks e utilitários usados em dois ou nos três apps, estilizados por props: o mesmo Button atende o visual reto do portfólio e o arredondado dos outros dois.',
-      'Componentes usados por um único app continuam nele, evitando abstração sem uso.',
-      'Testes com Vitest e Testing Library nos três apps e no pacote compartilhado: busca e filtros, integridade dos dados, rotas, links antigos e foco dos dialogs, rodando com um único yarn test na raiz.',
-    ],
-    parts: [
-      { path: 'apps/portfolio', description: 'Este portfólio' },
-      {
-        path: 'apps/hobbies',
-        description: 'Hobbies',
-        url: site.hobbiesUrl,
-        screens: {
-          app: 'hobbies',
-          tabLabel: 'Hobbies',
-          items: [
-            { id: 'inicio', label: 'Início' },
-            { id: 'cinema', label: 'Cinema' },
-            { id: 'leitura', label: 'Leitura' },
-            { id: 'moda', label: 'Moda' },
-          ],
-        },
-      },
-      {
-        path: 'apps/recipes',
-        description: 'Caderno de receitas',
-        url: site.recipesUrl,
-        screens: {
-          app: 'recipes',
-          tabLabel: 'Receitas',
-          items: [
-            { id: 'inicio', label: 'Início' },
-            { id: 'bolos', label: 'Categoria Bolos' },
-            { id: 'receita', label: 'Receita aberta: Pão Brioche' },
-          ],
-        },
-      },
-      { path: 'packages/shared', description: '@personal/shared' },
-    ],
-    tools: ['Yarn 4 workspaces', 'React', 'TypeScript', 'Vite', 'Tailwind CSS', 'shadcn/ui', 'Vitest', 'Testing Library'],
-  },
+type PartId = keyof Dictionary['projects']['monorepo']['parts']
+
+/** Estrutura do projeto; resumo, pontos e rótulos ficam nos dicionários (projects.monorepo). */
+const parts: { id: PartId; path: string; url?: string; app?: 'hobbies' | 'recipes'; screens?: string[] }[] = [
+  { id: 'portfolio', path: 'apps/portfolio' },
+  { id: 'hobbies', path: 'apps/hobbies', url: site.hobbiesUrl, app: 'hobbies', screens: ['inicio', 'cinema', 'leitura', 'moda'] },
+  { id: 'recipes', path: 'apps/recipes', url: site.recipesUrl, app: 'recipes', screens: ['inicio', 'bolos', 'receita'] },
+  { id: 'shared', path: 'packages/shared' },
 ]
+
+export function getProjects(t: Dictionary): Project[] {
+  const m = t.projects.monorepo
+  return [
+    {
+      id: 'personal-monorepo',
+      name: 'personal-monorepo',
+      repo,
+      repoUrl: `https://github.com/${repo}`,
+      summary: m.summary,
+      points: m.points,
+      parts: parts.map(({ id, path, url, app, screens }) => {
+        const shots = app && screens ? m.screens[app] : undefined
+        return {
+          path,
+          description: m.parts[id],
+          url,
+          screens:
+            app && screens && shots
+              ? {
+                  app,
+                  tabLabel: shots.tab,
+                  items: screens.map((screen) => ({ id: screen, label: (shots.items as Record<string, string>)[screen] })),
+                }
+              : undefined,
+        }
+      }),
+      tools: ['Yarn 4 workspaces', 'React', 'TypeScript', 'Vite', 'Tailwind CSS', 'shadcn/ui', 'Vitest', 'Testing Library'],
+    },
+  ]
+}
+
+/** Projetos em pt-BR (o idioma padrão). */
+export const projects = getProjects(ptBR)

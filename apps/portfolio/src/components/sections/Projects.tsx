@@ -1,7 +1,8 @@
 import { ArrowUpRight, FolderGit2, Images } from 'lucide-react'
 import { lazy, Suspense } from 'react'
-import { projects, type Project } from '../../content/projects'
+import { getProjects, type Project } from '../../content/projects'
 import { sectionPath } from '../../content/sections'
+import { useT } from '../../i18n'
 import { SectionFrame } from '../layout/SectionFrame'
 import { Button } from '@personal/shared/components/button'
 import { Dialog, DialogTrigger } from '@personal/shared/components/dialog'
@@ -14,20 +15,21 @@ const ProjectScreens = lazy(() => import('./ProjectScreens').then((m) => ({ defa
 
 /** Dialog com os prints dos apps do projeto: uma aba por app, cada uma com um carrossel. */
 function ScreensDialog({ project }: { project: Project }) {
+  const { projects: p } = useT()
   return (
     <Dialog>
       <DialogTrigger asChild>
         <Button>
           <Images aria-hidden className="size-4" />
-          Ver telas dos apps
+          {p.viewScreens}
         </Button>
       </DialogTrigger>
       <DialogPanel
         path={`${project.name}/apps`}
-        title="Telas dos apps"
-        description="Cada slide mostra a mesma tela no desktop e no celular."
+        title={p.screensTitle}
+        description={p.screensDescription}
       >
-        <Suspense fallback={<p className="py-10 font-mono text-xs text-ink-muted">carregando telas…</p>}>
+        <Suspense fallback={<p className="py-10 font-mono text-xs text-ink-muted">{p.loadingScreens}</p>}>
           <ProjectScreens parts={project.parts} />
         </Suspense>
       </DialogPanel>
@@ -37,6 +39,7 @@ function ScreensDialog({ project }: { project: Project }) {
 
 function ProjectCard({ project }: { project: Project }) {
   const headingId = `project-${project.id}`
+  const { projects: p } = useT()
 
   return (
     <li>
@@ -69,7 +72,7 @@ function ProjectCard({ project }: { project: Project }) {
           </ul>
 
           <p className="mt-6 font-mono text-xs text-ink-muted">
-            <span className="sr-only">Ferramentas: </span>
+            <span className="sr-only">{p.toolsLabel}</span>
             {project.tools.join(' · ')}
           </p>
 
@@ -78,15 +81,15 @@ function ProjectCard({ project }: { project: Project }) {
             <Button asChild variant="outline">
               <ExternalLink href={project.repoUrl}>
                 <BrandIcon brand="github" />
-                Ver no GitHub
+                {p.viewGithub}
                 <ArrowUpRight aria-hidden className="size-4" />
               </ExternalLink>
             </Button>
           </div>
         </div>
 
-        <aside aria-label={`Estrutura do ${project.name}`} className="panel self-start">
-          <p className="border-b border-line px-4 py-3 font-mono text-xs text-ink-muted">estrutura/</p>
+        <aside aria-label={p.structureLabel(project.name)} className="panel self-start">
+          <p className="border-b border-line px-4 py-3 font-mono text-xs text-ink-muted">{p.structureFile}</p>
           <dl className="divide-y divide-line">
             {project.parts.map((part) => (
               <div key={part.path} className="grid gap-1 px-4 py-3 text-sm">
@@ -98,7 +101,7 @@ function ProjectCard({ project }: { project: Project }) {
                       href={part.url}
                       className="inline-flex min-h-6 items-center gap-1 font-mono text-xs text-accent-ink underline-offset-4 hover:underline"
                     >
-                      Abrir site
+                      {p.openSite}
                       <span className="sr-only"> {part.description}</span>
                       <ArrowUpRight aria-hidden className="size-3.5" />
                     </ExternalLink>
@@ -114,8 +117,10 @@ function ProjectCard({ project }: { project: Project }) {
 }
 
 export function Projects() {
+  const t = useT()
+  const projects = getProjects(t)
   return (
-    <SectionFrame id="projetos" path={sectionPath('projetos')} title="Projetos">
+    <SectionFrame id="projetos" path={sectionPath('projetos', t)} title={t.projects.title}>
       <ul className="space-y-4 lg:pl-[14rem]">
         {projects.map((project) => (
           <ProjectCard key={project.id} project={project} />

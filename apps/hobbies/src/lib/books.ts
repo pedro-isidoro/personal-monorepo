@@ -1,80 +1,26 @@
 import booksData from '../data/books.json'
-import type { Book, BookFormat, BookGenre, BookStatus } from '../data/types'
+import type { Book, BookFormat, BookStatus } from '../data/types'
+import { defaultLocale, type Locale } from '@personal/shared/lib/i18n'
+import { ptBR, type Dictionary } from '../i18n/pt-BR'
 
 /** Livros exportados do BYOL (só o tipo "Livro"; mangás e webtoons ficam de fora). */
 export const books = booksData as Book[]
 
-/** Rótulos em pt-BR, os mesmos do BYOL. */
-export const genreLabel: Record<BookGenre, string> = {
-  Fantasy: 'Fantasia',
-  ScienceFiction: 'Ficção científica',
-  Romance: 'Romance',
-  Mystery: 'Mistério',
-  Thriller: 'Suspense',
-  Horror: 'Terror',
-  Drama: 'Drama',
-  Comedy: 'Comédia',
-  Action: 'Ação',
-  Adventure: 'Aventura',
-  SliceOfLife: 'Slice of life',
-  Historical: 'Histórico',
-  Biography: 'Biografia',
-  SelfHelp: 'Autoajuda',
-  Philosophy: 'Filosofia',
-  Classic: 'Clássico',
-  Nonfiction: 'Não ficção',
-  Poetry: 'Poesia',
-}
+/* Rótulos: os mesmos do BYOL. Os de cada idioma ficam nos dicionários (reading.*); aqui, os do pt-BR. */
+export const genreLabel = ptBR.reading.genreNames
+export const formatLabel = ptBR.reading.formats
 
-export const formatLabel: Record<BookFormat, string> = {
-  Kindle: 'Kindle',
-  Physical: 'Físico',
-  AudioBook: 'Audiolivro',
-  EBook: 'E-book',
-  Web: 'Web',
-}
-
-const statusLabelRead: Record<BookStatus, string> = {
-  Read: 'Lido',
-  Reading: 'Lendo',
-  WantToRead: 'Quero ler',
-  ToRead: 'Para ler',
-  Paused: 'Pausado',
-  Dropped: 'Abandonado',
-}
-
-const statusLabelListen: Record<BookStatus, string> = {
-  Read: 'Ouvido',
-  Reading: 'Ouvindo',
-  WantToRead: 'Quero ouvir',
-  ToRead: 'Para ouvir',
-  Paused: 'Pausado',
-  Dropped: 'Abandonado',
-}
-
-export function statusLabel(status: BookStatus, format: BookFormat) {
-  return (format === 'AudioBook' ? statusLabelListen : statusLabelRead)[status]
+export function statusLabel(status: BookStatus, format: BookFormat, labels: Dictionary['reading'] = ptBR.reading) {
+  return (format === 'AudioBook' ? labels.statusListen : labels.statusRead)[status]
 }
 
 /** Situação geral do livro, usada nos filtros. */
 export type ShelfState = 'lendo' | 'lido' | 'pausado' | 'fila' | 'abandonado'
 
-export const shelfStateLabel: Record<ShelfState, string> = {
-  lendo: 'Lendo',
-  lido: 'Lidos',
-  pausado: 'Pausados',
-  fila: 'Na fila',
-  abandonado: 'Abandonados',
-}
+export const shelfStateLabel = ptBR.reading.shelfStates
 
 /** Rótulo no singular, para o selo do card. */
-export const shelfStateBadge: Record<ShelfState, string> = {
-  lendo: 'Lendo',
-  lido: 'Lido',
-  pausado: 'Pausado',
-  fila: 'Na fila',
-  abandonado: 'Abandonado',
-}
+export const shelfStateBadge = ptBR.reading.shelfBadges
 
 export function shelfState(book: Book): ShelfState {
   const statuses = book.formats.map((f) => f.status)
@@ -95,18 +41,16 @@ export function lastFinished(book: Book): number {
   return best
 }
 
-const months = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez']
-
-export function finishedLabel(month: number | null, year: number | null) {
+export function finishedLabel(month: number | null, year: number | null, months: readonly string[] = ptBR.reading.months) {
   if (year === null) return null
   return month ? `${months[month - 1]}/${year}` : String(year)
 }
 
-export function ratingLabel(rating: number) {
-  return rating.toLocaleString('pt-BR', { minimumFractionDigits: rating % 1 ? 1 : 0 })
+export function ratingLabel(rating: number, locale: Locale = defaultLocale) {
+  return rating.toLocaleString(locale, { minimumFractionDigits: rating % 1 ? 1 : 0 })
 }
 
-export function seriesLabel(book: Book) {
+export function seriesLabel(book: Book, volume: Dictionary['reading']['volume'] = ptBR.reading.volume) {
   if (!book.series) return null
-  return book.volume ? `${book.series}, vol. ${book.volume}` : book.series
+  return book.volume ? volume(book.series, book.volume) : book.series
 }

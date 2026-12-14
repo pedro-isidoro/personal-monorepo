@@ -1,6 +1,7 @@
 import { getDocument, GlobalWorkerOptions } from 'pdfjs-dist'
 import workerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url'
 import { useEffect, useRef, useState } from 'react'
+import { useT } from '../../i18n'
 
 GlobalWorkerOptions.workerSrc = workerUrl
 
@@ -16,6 +17,8 @@ type Status = 'loading' | 'ready' | 'error'
 export function PdfPreview({ url, label }: { url: string; label: string }) {
   const listRef = useRef<HTMLOListElement>(null)
   const [status, setStatus] = useState<Status>('loading')
+  const { resume: text } = useT()
+  const pageLabel = text.page
 
   useEffect(() => {
     const list = listRef.current
@@ -37,7 +40,7 @@ export function PdfPreview({ url, label }: { url: string; label: string }) {
           canvas.height = Math.floor(viewport.height)
           canvas.className = 'block h-auto w-full'
           canvas.setAttribute('role', 'img')
-          canvas.setAttribute('aria-label', `${label}, página ${n} de ${pdf.numPages}`)
+          canvas.setAttribute('aria-label', pageLabel(label, n, pdf.numPages))
           await page.render({ canvas, viewport }).promise
           if (cancelled) return
           const item = document.createElement('li')
@@ -56,14 +59,14 @@ export function PdfPreview({ url, label }: { url: string; label: string }) {
       void task.destroy()
       list.replaceChildren()
     }
-  }, [url, label])
+  }, [url, label, pageLabel])
 
   return (
     <div className="pt-4">
-      {status === 'loading' && <p className="py-10 font-mono text-xs text-ink-muted">carregando currículo…</p>}
+      {status === 'loading' && <p className="py-10 font-mono text-xs text-ink-muted">{text.loading}</p>}
       {status === 'error' && (
         <p role="alert" className="py-10 text-sm text-ink-muted">
-          Não deu para mostrar a pré-visualização aqui. Baixe o PDF ou abra em uma nova aba.
+          {text.error}
         </p>
       )}
       <ol ref={listRef} aria-label={label} className="space-y-4" />

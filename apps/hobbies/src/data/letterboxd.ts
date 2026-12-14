@@ -10,12 +10,8 @@ export const letterboxd = {
   url: 'https://letterboxd.com/pedro_isidoro/',
   bio: 'Amante da 7ª arte',
   updatedAt: '2026-12-02',
-  stats: [
-    { value: 1499, label: 'filmes assistidos' },
-    { value: 244, label: 'neste ano' },
-    { value: 934, label: 'registros no diário' },
-    { value: 232, label: 'na watchlist' },
-  ],
+  /** Os rótulos ficam nos dicionários (letterboxd.stats), com as mesmas chaves. */
+  stats: { films: 1499, thisYear: 244, diary: 934, watchlist: 232 },
   lists: [
     { title: 'Genosha', count: 15, url: 'https://letterboxd.com/pedro_isidoro/list/genosha/' },
     { title: 'Spider-Man', count: 11, url: 'https://letterboxd.com/pedro_isidoro/list/spider-man/' },

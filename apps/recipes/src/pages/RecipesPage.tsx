@@ -6,11 +6,11 @@ import { About } from '../components/layout/Layout'
 import { RECIPE_TITLE_ID, RecipeTopBar, RecipeView } from '../components/recipe/RecipeView'
 import { Dialog, DialogContent } from '@personal/shared/components/dialog'
 import { PathTabs } from '@personal/shared/components/path-tabs'
-import { categories, categoryById, isCategoryId } from '../data/categories'
+import { categories, isCategoryId } from '../data/categories'
 import { recipeBySlug, recipes } from '../data/recipes'
-import { site } from '../data/site'
 import type { CategoryId } from '../data/types'
-import { plural, searchRecipes } from '../lib/recipes'
+import { searchRecipes } from '../lib/recipes'
+import { useT } from '../i18n'
 
 type CategoryFilter = 'todas' | CategoryId
 
@@ -22,6 +22,7 @@ export function RecipesPage() {
   const location = useLocation()
   const navigate = useNavigate()
   const searchRef = useRef<HTMLInputElement>(null)
+  const t = useT()
 
   const first = location.pathname.split('/').filter(Boolean)[0] ?? null
   const category = isCategoryId(first) ? first : null
@@ -89,9 +90,9 @@ export function RecipesPage() {
 
   const trimmed = query.trim()
   const status = [
-    plural(visible.length, 'receita', 'receitas'),
-    category ? `em ${categoryById[category].label}` : '',
-    trimmed ? `com “${trimmed}”` : '',
+    t.list.count(visible.length),
+    category ? t.list.inCategory(t.categories[category].label) : '',
+    trimmed ? t.list.withQuery(trimmed) : '',
   ]
     .filter(Boolean)
     .join(' ')
@@ -102,25 +103,25 @@ export function RecipesPage() {
         <section aria-labelledby="titulo" className="flex flex-col gap-6 pt-10 md:pt-16">
           <div className="flex flex-col gap-3">
             <h1 id="titulo" className="text-4xl md:text-5xl">
-              {site.title}
+              {t.site.title}
             </h1>
-            <p className="max-w-[56ch] text-lg text-ink-muted">{site.intro}</p>
+            <p className="max-w-[56ch] text-lg text-ink-muted">{t.site.intro}</p>
           </div>
           <SearchField ref={searchRef} value={query} onChange={setQuery} />
         </section>
 
         <section id="receitas" aria-labelledby="receitas-titulo" className="flex flex-col gap-5">
           <h2 id="receitas-titulo" className="sr-only">
-            Receitas
+            {t.list.heading}
           </h2>
           <div className="sticky top-16 z-20 -mx-4 bg-bg px-4 pt-2 md:-mx-8 md:px-8">
             <PathTabs<CategoryFilter>
-              label="Categoria"
+              label={t.list.categoryTabs}
               value={category ?? 'todas'}
               to={(value) => (value === 'todas' ? routes.home : routes.category(value))}
               options={[
-                { value: 'todas', label: 'Todas', count: matches.length },
-                ...categories.map((c) => ({ value: c.id, label: c.label, count: counts[c.id] })),
+                { value: 'todas', label: t.list.all, count: matches.length },
+                ...categories.map((c) => ({ value: c.id, label: t.categories[c.id].label, count: counts[c.id] })),
               ]}
             />
           </div>

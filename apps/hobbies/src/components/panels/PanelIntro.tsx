@@ -1,14 +1,14 @@
 import type { ReactNode } from 'react'
-import type { Hobby } from '../../data/types'
+import type { LocalizedHobby } from '../../i18n'
 
 /** Abertura comum das gavetas: imagem (se houver) e texto do hobby. */
-export function PanelIntro({ hobby, aside }: { hobby: Hobby; aside?: ReactNode }) {
+export function PanelIntro({ hobby, aside }: { hobby: LocalizedHobby; aside?: ReactNode }) {
   return (
     <section className="grid gap-6 @2xl:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] @2xl:items-center">
       {hobby.image && (
         <img
           src={hobby.image.src}
-          alt={hobby.image.alt}
+          alt={hobby.imageAlt}
           style={{ objectPosition: hobby.image.position }}
           className="aspect-[16/10] w-full rounded-2xl border border-line object-cover"
           loading="lazy"

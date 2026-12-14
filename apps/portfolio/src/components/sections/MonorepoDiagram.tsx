@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import { useT } from '../../i18n'
 
 /**
  * Esquema genérico apps/ → packages/ → API. Feito em HTML (não SVG) para que o
@@ -38,13 +39,14 @@ function Edge({ label }: { label: string }) {
 }
 
 export function MonorepoDiagram() {
+  const { diagram } = useT()
   return (
     <figure className="panel ticks p-4 font-mono md:p-4" aria-labelledby="diagram-caption">
       <div className="mb-4 flex items-center justify-between text-xs text-ink-muted">
         <span>monorepo/</span>
         <span className="flex items-center gap-2">
           <span aria-hidden className="size-1.5 rounded-full bg-ok" />
-          esquema
+          {diagram.label}
         </span>
       </div>
 
@@ -64,7 +66,7 @@ export function MonorepoDiagram() {
 
       <div className="grid grid-cols-2 gap-3">
         <Group label="packages/">
-          <Node accent>componentes reutilizáveis</Node>
+          <Node accent>{diagram.reusable}</Node>
         </Group>
         <Group label="api/">
           <Node>REST</Node>
@@ -73,7 +75,7 @@ export function MonorepoDiagram() {
       </div>
 
       <figcaption id="diagram-caption" className="mt-4 border-t border-line pt-3 text-xs text-ink-muted">
-        Esquema ilustrativo do padrão de trabalho — não representa a estrutura interna de nenhuma empresa.
+        {diagram.caption}
       </figcaption>
     </figure>
   )

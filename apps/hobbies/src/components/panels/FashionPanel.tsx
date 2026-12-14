@@ -3,22 +3,9 @@ import { useMemo, useState } from 'react'
 import { Navigate } from 'react-router'
 import { routes } from '../../app/routes'
 import { usePanelPath } from '../../app/usePanelPath'
-import { byosFeatures, styleStudies } from '../../data/fashion'
-import { hobbyById } from '../../data/hobbies'
 import type { Look, Occasion } from '../../data/types'
-import { plural } from '../../lib/text'
-import {
-  accessories,
-  categoryLabel,
-  colorLabel,
-  concentrationLabel,
-  familyLabel,
-  lookPieces,
-  looks,
-  occasionLabel,
-  perfumes,
-  styleLabel,
-} from '../../lib/wardrobe'
+import { useHobbies, useT, type Dictionary } from '../../i18n'
+import { accessories, colorLabel, concentrationLabel, familyLabel, lookPieces, looks, perfumes } from '../../lib/wardrobe'
 import { Button } from '@personal/shared/components/button'
 import { EmptyState, ResultCount, SectionTitle } from '../ui/Controls'
 import { Dialog, DialogContent, DialogTitle } from '@personal/shared/components/dialog'
@@ -55,6 +42,8 @@ export function FashionPanel() {
   const pathOccasion = filter ? occasionBySlug.get(filter) : undefined
   const occasion: OccasionFilter = pathOccasion ?? 'todos'
   const [selected, setSelected] = useState<Look | null>(null)
+  const { fashion: m } = useT()
+  const { hobbyById } = useHobbies()
 
   const visible = useMemo(
     () => orderedLooks.filter((l) => occasion === 'todos' || l.occasion === occasion),
@@ -69,7 +58,7 @@ export function FashionPanel() {
       <PanelIntro hobby={hobbyById.moda} />
 
       <ul className="grid gap-3 @xl:grid-cols-3">
-        {styleStudies.map((item) => (
+        {m.studies.map((item) => (
           <li key={item.title} className="rounded-2xl border border-line bg-surface p-4">
             <p className="font-display font-semibold">{item.title}</p>
             <p className="mt-1 text-sm text-ink-muted">{item.text}</p>
@@ -80,22 +69,22 @@ export function FashionPanel() {
       {/* Looks */}
       <section className="flex flex-col gap-4">
         <div>
-          <SectionTitle>Looks montados no BYOS</SectionTitle>
-          <p className="mt-1 text-sm text-ink-muted">Combinações que montei e usei, com as peças do meu armário.</p>
+          <SectionTitle>{m.looksTitle}</SectionTitle>
+          <p className="mt-1 text-sm text-ink-muted">{m.looksText}</p>
         </div>
         <PathTabs<OccasionFilter>
           gutter={5}
-          label="Ocasião"
+          label={m.occasionTabs}
           value={occasion}
           to={(o) => routes.panel('moda', o === 'todos' ? undefined : occasionSlug[o])}
           options={[
-            { value: 'todos', label: 'Todos', count: looks.length },
-            ...occasionsInUse.map((o) => ({ value: o, label: occasionLabel[o], count: countFor(o) })),
+            { value: 'todos', label: m.all, count: looks.length },
+            ...occasionsInUse.map((o) => ({ value: o, label: m.occasions[o], count: countFor(o) })),
           ]}
         />
-        <ResultCount>{plural(visible.length, 'look', 'looks')}</ResultCount>
+        <ResultCount>{m.count(visible.length)}</ResultCount>
         {visible.length === 0 ? (
-          <EmptyState title="Nenhum look nesta ocasião">Escolha outra ocasião ou volte para Todos.</EmptyState>
+          <EmptyState title={m.emptyTitle}>{m.emptyText}</EmptyState>
         ) : (
           <ul className="grid grid-cols-2 gap-4 @2xl:grid-cols-3">
             {visible.map((look) => (
@@ -109,7 +98,7 @@ export function FashionPanel() {
 
       {/* Acessórios */}
       <section className="flex flex-col gap-4">
-        <SectionTitle>Acessórios</SectionTitle>
+        <SectionTitle>{m.accessories}</SectionTitle>
         <ul className="grid grid-cols-3 gap-3 @xl:grid-cols-4 @2xl:grid-cols-5">
           {accessories.map((piece) => (
             <li key={piece.id} className="flex flex-col gap-2">
@@ -122,7 +111,7 @@ export function FashionPanel() {
 
       {/* Perfumes */}
       <section className="flex flex-col gap-4">
-        <SectionTitle>Perfumes que tenho</SectionTitle>
+        <SectionTitle>{m.perfumes}</SectionTitle>
         <ul className="grid grid-cols-2 gap-3 @xl:grid-cols-4">
           {perfumes.map((p) => (
             <li key={p.id} className="flex flex-col overflow-hidden rounded-2xl border border-line bg-surface">
@@ -132,7 +121,7 @@ export function FashionPanel() {
                 <p className="text-xs text-ink-muted">{p.brand}</p>
                 {(p.family || p.concentration) && (
                   <p className="mt-1 text-xs text-ink-muted">
-                    {[familyLabel(p.family), concentrationLabel(p.concentration)].filter(Boolean).join(' · ')}
+                    {[familyLabel(p.family, m), concentrationLabel(p.concentration, m)].filter(Boolean).join(' · ')}
                   </p>
                 )}
               </div>
@@ -144,12 +133,12 @@ export function FashionPanel() {
       {/* BYOS */}
       <section className="flex flex-col gap-4 rounded-2xl border border-line bg-surface p-5 md:p-6">
         <div>
-          <p className="text-xs font-medium tracking-wide text-ink-muted uppercase">Projeto pessoal</p>
-          <SectionTitle>BYOS — Build Your Own Style</SectionTitle>
-          <p className="mt-1 text-sm text-ink-muted">Looks, peças, acessórios e perfumes desta seção vêm dele.</p>
+          <p className="text-xs font-medium tracking-wide text-ink-muted uppercase">{m.byosKicker}</p>
+          <SectionTitle>{m.byosTitle}</SectionTitle>
+          <p className="mt-1 text-sm text-ink-muted">{m.byosText}</p>
         </div>
         <ul className="grid gap-2 text-sm @xl:grid-cols-2">
-          {byosFeatures.map((f) => (
+          {m.byosFeatures.map((f) => (
             <li key={f} className="flex gap-2">
               <span aria-hidden className="mt-2 size-1.5 shrink-0 rounded-full bg-accent" />
               {f}
@@ -167,11 +156,12 @@ export function FashionPanel() {
   )
 }
 
-function lookMeta(look: Look) {
-  return [look.style && styleLabel[look.style], look.occasion && occasionLabel[look.occasion]].filter(Boolean).join(' · ')
+function lookMeta(look: Look, m: Dictionary['fashion']) {
+  return [look.style && m.styles[look.style], look.occasion && m.occasions[look.occasion]].filter(Boolean).join(' · ')
 }
 
 function LookCard({ look, onOpen }: { look: Look; onOpen: () => void }) {
+  const { fashion: m } = useT()
   const pieces = lookPieces(look)
   const shown = pieces.slice(0, 4)
   return (
@@ -191,10 +181,10 @@ function LookCard({ look, onOpen }: { look: Look; onOpen: () => void }) {
       </span>
       <span className="flex flex-col gap-1 p-3">
         <span className="font-medium leading-snug group-hover:underline">{look.name}</span>
-        <span className="text-xs text-ink-muted">{lookMeta(look)}</span>
+        <span className="text-xs text-ink-muted">{lookMeta(look, m)}</span>
         <span className="text-xs text-ink-muted">
-          {plural(pieces.length, 'peça', 'peças')}
-          {look.wears > 0 && ` · usado ${look.wears === 1 ? '1 vez' : `${look.wears} vezes`}`}
+          {m.pieces(pieces.length)}
+          {look.wears > 0 && ` · ${m.worn(look.wears)}`}
         </span>
       </span>
     </button>
@@ -202,11 +192,13 @@ function LookCard({ look, onOpen }: { look: Look; onOpen: () => void }) {
 }
 
 function LookDetails({ look, onClose }: { look: Look; onClose: () => void }) {
+  const t = useT()
+  const m = t.fashion
   const pieces = lookPieces(look)
   return (
     <div className="flex flex-col gap-6 p-6 md:p-8">
       <div>
-        <p className="text-sm text-ink-muted">{lookMeta(look)}</p>
+        <p className="text-sm text-ink-muted">{lookMeta(look, m)}</p>
         <DialogTitle asChild>
           <h3 className="mt-1 text-2xl md:text-3xl">
             {look.name}
@@ -215,12 +207,12 @@ function LookDetails({ look, onClose }: { look: Look; onClose: () => void }) {
         <div className="mt-3 flex flex-wrap gap-2 text-sm">
           {look.rating === 'Like' && (
             <span className="inline-flex items-center gap-1.5 rounded-full bg-accent-soft px-3 py-1 font-medium text-accent-ink">
-              <Heart aria-hidden className="size-4 fill-current" /> Gostei
+              <Heart aria-hidden className="size-4 fill-current" /> {m.liked}
             </span>
           )}
           {look.rating === 'Dislike' && (
             <span className="inline-flex items-center gap-1.5 rounded-full bg-surface-2 px-3 py-1 font-medium">
-              <ThumbsDown aria-hidden className="size-4" /> Não gostei
+              <ThumbsDown aria-hidden className="size-4" /> {m.disliked}
             </span>
           )}
           {look.perfume && (
@@ -230,7 +222,7 @@ function LookDetails({ look, onClose }: { look: Look; onClose: () => void }) {
           )}
           {look.wears > 0 && (
             <span className="inline-flex items-center rounded-full bg-surface-2 px-3 py-1">
-              Usado {look.wears === 1 ? '1 vez' : `${look.wears} vezes`}
+              {m.wornBadge(look.wears)}
             </span>
           )}
         </div>
@@ -242,14 +234,14 @@ function LookDetails({ look, onClose }: { look: Look; onClose: () => void }) {
             <FramedImage src={p.photo} framing={p.framing} alt={p.name} className="aspect-[4/5] rounded-xl border border-line" />
             <span className="text-sm leading-snug font-medium">{p.name}</span>
             <span className="-mt-1 text-xs text-ink-muted">
-              {categoryLabel[p.category]} · {colorLabel(p)}
+              {m.categories[p.category]} · {colorLabel(p, m)}
             </span>
           </li>
         ))}
       </ul>
 
       <Button variant="outline" className="self-start" type="button" onClick={onClose}>
-        Fechar
+        {t.close}
       </Button>
     </div>
   )

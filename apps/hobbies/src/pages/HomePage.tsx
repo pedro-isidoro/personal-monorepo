@@ -11,23 +11,33 @@ import { ReadingPanel } from '../components/panels/ReadingPanel'
 import { GymPanel, MusicPanel, RecipesPanel } from '../components/panels/SimplePanels'
 import { PanelShell } from '../components/ui/PanelShell'
 import { Sheet, SheetContent } from '../components/ui/sheet'
-import { hobbyById } from '../data/hobbies'
-import { recipes } from '../data/site'
-import type { PanelId } from '../data/types'
+import type { HobbyId, PanelId } from '../data/types'
+import { useHobbies, useT } from '../i18n'
 
-const panels: Record<PanelId, { kicker: string; title: string; Body: ComponentType }> = {
-  academia: { kicker: `${hobbyById.academia.number} · Hobby`, title: hobbyById.academia.title, Body: GymPanel },
-  cinema: { kicker: `${hobbyById.cinema.number} · Hobby`, title: hobbyById.cinema.title, Body: CinemaPanel },
-  leitura: { kicker: `${hobbyById.leitura.number} · Hobby`, title: hobbyById.leitura.title, Body: ReadingPanel },
-  musica: { kicker: `${hobbyById.musica.number} · Hobby`, title: hobbyById.musica.title, Body: MusicPanel },
-  moda: { kicker: `${hobbyById.moda.number} · Hobby`, title: hobbyById.moda.title, Body: FashionPanel },
-  receitas: { kicker: 'Extra', title: recipes.title, Body: RecipesPanel },
+const bodies: Record<PanelId, ComponentType> = {
+  academia: GymPanel,
+  cinema: CinemaPanel,
+  leitura: ReadingPanel,
+  musica: MusicPanel,
+  moda: FashionPanel,
+  receitas: RecipesPanel,
+}
+
+/** Sobretítulo e título da gaveta, no idioma atual. */
+function usePanelHeading() {
+  const t = useT()
+  const { hobbyById } = useHobbies()
+  return (id: PanelId) =>
+    id === 'receitas'
+      ? { kicker: t.panel.extra, title: t.recipes.title }
+      : { kicker: t.panel.hobbyKicker(hobbyById[id as HobbyId].number), title: hobbyById[id as HobbyId].title }
 }
 
 /** Início: grid Bento. A gaveta do hobby abre por cima quando o caminho é /cinema, /leitura… */
 export function HomePage() {
   const { panel } = usePanelPath()
   const navigate = useNavigate()
+  const heading = usePanelHeading()
 
   const open = (id: PanelId) => navigate(routes.panel(id))
   const close = () => navigate(routes.home)
@@ -36,7 +46,7 @@ export function HomePage() {
   const [lastPanel, setLastPanel] = useState(panel)
   if (panel !== null && panel !== lastPanel) setLastPanel(panel)
   const shownId = panel ?? lastPanel
-  const active = shownId ? panels[shownId] : null
+  const active = shownId ? { ...heading(shownId), Body: bodies[shownId] } : null
 
   return (
     <>

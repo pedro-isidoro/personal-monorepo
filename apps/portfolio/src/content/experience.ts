@@ -1,7 +1,10 @@
+import { ptBR, type Dictionary } from '../i18n/pt-BR'
 import type { StackId } from './stack'
 
+export type DeliveryId = 'monorepo' | 'api' | 'marketplace' | 'support' | 'workflow'
+
 export interface Delivery {
-  id: string
+  id: DeliveryId
   title: string
   /** Rótulo técnico curto, exibido em mono. */
   path: string
@@ -28,71 +31,33 @@ export interface ExperienceData {
   deliveries: Delivery[]
 }
 
-export const experience: ExperienceData = {
+/** Estrutura da experiência (empresa, data, itens da Stack). Os textos ficam nos dicionários (experience.*). */
+const structure = {
   company: 'PrimeSet',
-  role: 'Desenvolvedor Front-end',
-  start: { label: 'nov/2024', iso: '2024-11' },
-  context:
-    'Desenvolvimento e manutenção de aplicações web internas no formato PWA para diferentes departamentos, em arquitetura Monorepo e equipe enxuta (gestor + 2 desenvolvedores front-end), com foco em front-end e integração com APIs REST.',
+  start: '2024-11',
   stack: ['js', 'ts', 'react', 'react-router', 'vite', 'chakra', 'shadcn', 'axios', 'rest', 'rhf', 'vitest', 'git'],
   deliveries: [
-    {
-      id: 'monorepo',
-      title: 'Arquitetura Monorepo & PWAs',
-      path: 'apps/ + packages/',
-      points: [
-        'Manutenção e criação de aplicações independentes em apps/, com Vite, React, TypeScript e React Router.',
-        'Componentes reutilizáveis em packages/, configuráveis via props para evitar duplicação de código, preservando os componentes específicos de cada aplicação.',
-      ],
-      stack: ['vite', 'react', 'ts', 'react-router'],
-    },
-    {
-      id: 'api',
-      title: 'Interfaces & Integração com APIs REST',
-      path: 'axios · rest · forms',
-      points: [
-        'Desenvolvimento de telas e funcionalidades em JavaScript, TypeScript e React.',
-        'Consumo de APIs REST com Axios: autenticação por tokens e requisições GET, POST, PUT, PATCH e DELETE.',
-        'Upload de arquivos e formulários construídos com React Hook Form.',
-        'Exibição condicional de funcionalidades conforme as permissões do usuário.',
-      ],
-      stack: ['js', 'ts', 'react', 'axios', 'rest', 'rhf'],
-    },
-    {
-      id: 'marketplace',
-      title: 'Marketplaces na Intranet',
-      path: 'home · produtos · admin',
-      points: [
-        'Desenvolvimento, em dupla, das páginas Home e de produtos, com renderização dinâmica do conteúdo.',
-        'Telas administrativas para que usuários autorizados atualizem as informações exibidas.',
-      ],
-      stack: [],
-      topics: ['trabalho em dupla', 'renderização dinâmica', 'telas administrativas'],
-    },
-    {
-      id: 'support',
-      title: 'Sistema Interno de Chamados & Suporte',
-      path: 'chamados · suporte',
-      points: [
-        'Colaboração na implementação da validação de quantidade mínima de caracteres na descrição do chamado.',
-        'Colaboração na captura de tela nativa para anexar evidências, reduzindo chamados incompletos.',
-        'Suporte técnico e triagem inicial dos chamados, com encaminhamento ao gestor.',
-      ],
-      stack: [],
-      topics: ['validação', 'captura de tela', 'suporte técnico', 'triagem'],
-    },
-    {
-      id: 'workflow',
-      title: 'Fluxo de Engenharia & IA Supervisionada',
-      path: 'feature → dev → stage → master',
-      points: [
-        'Git e GitHub com branches por funcionalidade: validação do gestor em dev e promoção para stage e master.',
-        'Prototipação visual prévia com Claude Artifacts, apresentando alternativas iniciais de interface.',
-        'Uso supervisionado de Claude Code, Gemini e ChatGPT para planejamento, análise de propostas e revisão de código, mantendo a validação técnica do resultado.',
-        'Acompanhamento e execução de testes com Vitest, com apoio de IA.',
-      ],
-      stack: ['git', 'vitest', 'claude', 'claude-code', 'gemini', 'gpt'],
-      topics: ['Claude Artifacts', 'ChatGPT'],
-    },
+    { id: 'monorepo', stack: ['vite', 'react', 'ts', 'react-router'] },
+    { id: 'api', stack: ['js', 'ts', 'react', 'axios', 'rest', 'rhf'] },
+    { id: 'marketplace', stack: [] },
+    { id: 'support', stack: [] },
+    { id: 'workflow', stack: ['git', 'vitest', 'claude', 'claude-code', 'gemini', 'gpt'] },
   ],
+} satisfies { company: string; start: string; stack: StackId[]; deliveries: { id: DeliveryId; stack: StackId[] }[] }
+
+export function getExperience(t: Dictionary): ExperienceData {
+  return {
+    company: structure.company,
+    role: t.experience.role,
+    start: { label: t.date.month(structure.start), iso: structure.start },
+    context: t.experience.context,
+    stack: structure.stack,
+    deliveries: structure.deliveries.map(({ id, stack }) => {
+      const { title, path, points, topics } = t.experience.deliveries[id]
+      return { id, title, path, points, stack, topics: topics.length > 0 ? topics : undefined }
+    }),
+  }
 }
+
+/** Experiência em pt-BR (o idioma padrão). Os ids e a stack são os mesmos em todos os idiomas. */
+export const experience = getExperience(ptBR)
