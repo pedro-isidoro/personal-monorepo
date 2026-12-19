@@ -1,13 +1,32 @@
 {
   "looks": [
     {
+      "id": "gym-day-3",
+      "sourceId": "cec64bbd-4a2f-4245-84be-9d7cd4a10edb",
+      "name": "Gym Day",
+      "style": "SportyCasual",
+      "occasion": "Workout",
+      "rating": "Like",
+      "wears": 3,
+      "perfume": {
+        "name": "Voyage",
+        "brand": "Nautica"
+      },
+      "pieces": [
+        "blusa-exercicio-armani-exchange",
+        "conjunto-termico-segunda-pele-mercado-livre",
+        "short-dry-basic-preto-alphaco",
+        "tenis-st-runner-v2-sn-bdp-puma"
+      ]
+    },
+    {
       "id": "gym-day-13",
       "sourceId": "98c0d672-ce68-4207-8d29-789c23d1cde9",
       "name": "Gym Day",
       "style": "SportyCasual",
       "occasion": "Workout",
       "rating": "Like",
-      "wears": 1,
+      "wears": 2,
       "perfume": {
         "name": "Voyage",
         "brand": "Nautica"
@@ -18,6 +37,137 @@
         "conjunto-termico-segunda-pele-mercado-livre",
         "short-dry-lobo-preto-alphaco",
         "tenis-st-runner-v2-sn-bdp-puma"
+      ]
+    },
+    {
+      "id": "manha-de-estudio",
+      "sourceId": "b63a7962-3100-48cb-a48c-6f7d0f16a4e5",
+      "name": "Manhã de estúdio",
+      "style": "Minimalist",
+      "occasion": "Everyday",
+      "rating": "Like",
+      "wears": 1,
+      "perfume": {
+        "name": "Kenz Al Malik",
+        "brand": "Al wataniah"
+      },
+      "pieces": [
+        "anel-texturizado-vivara",
+        "calca-de-alfaiataria-wide-leg-renner",
+        "camisa-boxy-em-viscose-com-letras-bordado-bluesteel-x-renner",
+        "colar-corrente-em-camadas-shein",
+        "pochete-sling-bag-pulse-nw112-nordweg",
+        "pulseira-banhada-em-prata",
+        "relogio-vintage-casio",
+        "tenis-ozelle-adidas",
+        "undershirt-antissuor-moderado-preta-insider"
+      ]
+    },
+    {
+      "id": "gym-day-7",
+      "sourceId": "9018c697-76d0-46be-abf6-0b4358e93d3e",
+      "name": "Gym Day",
+      "style": "SportyCasual",
+      "occasion": "Workout",
+      "rating": "Like",
+      "wears": 2,
+      "perfume": {
+        "name": "Voyage",
+        "brand": "Nautica"
+      },
+      "pieces": [
+        "blusa-exercicio-armani-exchange",
+        "camiseta-oversized-resurrected-berzerk",
+        "conjunto-termico-segunda-pele-mercado-livre",
+        "sapatilha-nautica-training-oficial-fiber",
+        "short-dry-basic-preto-alphaco"
+      ]
+    },
+    {
+      "id": "passeio-pela-praia-grande",
+      "sourceId": "6d3c10cc-938b-4ab9-b6ae-5710bb965310",
+      "name": "Passeio pela Praia Grande",
+      "style": "Contemporary",
+      "occasion": "Beach",
+      "rating": "Like",
+      "wears": 1,
+      "perfume": {
+        "name": "Eqaab",
+        "brand": "Al Wataniah"
+      },
+      "pieces": [
+        "anel-aberto-tridente-oceanico-shein",
+        "anel-texturizado-vivara",
+        "bermuda-preta",
+        "bone-preto-desbotado-tiktok-shop",
+        "camisa-boxy-trico-com-estampa-listras-bluesteel-x-renner",
+        "pulseira-banhada-em-prata",
+        "regata-ribana-premium-preta-shopee",
+        "tenis-upland-preto-vans"
+      ]
+    },
+    {
+      "id": "indo-para-a-praia",
+      "sourceId": "df0f8d6a-0ec7-4835-bdc7-b67d9787b45c",
+      "name": "Indo para a praia",
+      "style": "Streetwear",
+      "occasion": "Everyday",
+      "wears": 1,
+      "perfume": {
+        "name": "Botica 214 - Dark Mint",
+        "brand": "O Boticário"
+      },
+      "pieces": [
+        "anel-aberto-tridente-oceanico-shein",
+        "anel-texturizado-vivara",
+        "calca-cargo-reta-25-de-marco-bivik",
+        "camiseta-egipcio-premium-prata-berzerk",
+        "colar-corrente-em-camadas-shein",
+        "pulseira-banhada-em-prata",
+        "relogio-vintage-casio",
+        "tenis-ebernon-low-nike"
+      ]
+    },
+    {
+      "id": "sushi-lunch",
+      "sourceId": "c241e7c7-524b-42e1-8507-7283127288bb",
+      "name": "Sushi Lunch",
+      "style": "Casual",
+      "occasion": "Everyday",
+      "rating": "Like",
+      "wears": 1,
+      "perfume": {
+        "name": "Ameeri",
+        "brand": "Al Wataniah"
+      },
+      "pieces": [
+        "calca-jeans-azul-original-jeans",
+        "camiseta-comfort-carpa-roxa-renner",
+        "tenis-ebernon-low-nike"
+      ]
+    },
+    {
+      "id": "movie-s-night-4",
+      "sourceId": "832209cf-f44a-4a85-962c-e7ef9ed6c422",
+      "name": "Movie's Night",
+      "style": "Streetwear",
+      "occasion": "Everyday",
+      "rating": "Like",
+      "wears": 1,
+      "perfume": {
+        "name": "Ameeri",
+        "brand": "Al Wataniah"
+      },
+      "pieces": [
+        "anel-aberto-tridente-oceanico-shein",
+        "anel-texturizado-vivara",
+        "calca-cargo-reta-25-de-marco-bivik",
+        "camiseta-boxy-new-york-bluesteel-x-renner",
+        "colar-corrente-em-camadas-shein",
+        "jaqueta-baseball",
+        "pulseira-banhada-em-prata",
+        "relogio-vintage-casio",
+        "tenis-ebernon-low-nike"
       ]
     },
     {
@@ -78,376 +228,6 @@
         "conjunto-termico-segunda-pele-mercado-livre",
         "short-dry-basic-preto-alphaco",
         "tenis-st-runner-v2-sn-bdp-puma"
-      ]
-    },
-    {
-      "id": "grandma-s-house",
-      "sourceId": "8e398fc7-9441-4bff-86b5-04179181bbc9",
-      "name": "Grandma's House",
-      "style": "Casual",
-      "occasion": "Everyday",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Kenz Al Malik",
-        "brand": "Al wataniah"
-      },
-      "pieces": [
-        "bermuda-preta",
-        "camiseta-oversized-rino-mask-rux-x-berzerk",
-        "relogio-vintage-casio",
-        "tenis-upland-preto-vans"
-      ]
-    },
-    {
-      "id": "gym-day-10",
-      "sourceId": "db2f6d91-e803-4294-8311-2bbed03a1abb",
-      "name": "Gym Day",
-      "style": "SportyCasual",
-      "occasion": "Workout",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Voyage",
-        "brand": "Nautica"
-      },
-      "pieces": [
-        "blusa-exercicio-armani-exchange",
-        "camiseta-oversized-atlas-berzerk",
-        "conjunto-termico-segunda-pele-mercado-livre",
-        "short-dry-lobo-preto-alphaco",
-        "tenis-st-runner-v2-sn-bdp-puma"
-      ]
-    },
-    {
-      "id": "gym-day-9",
-      "sourceId": "e783b704-2d6c-4f28-b35d-569d04289811",
-      "name": "Gym Day",
-      "style": "SportyCasual",
-      "occasion": "Workout",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Voyage",
-        "brand": "Nautica"
-      },
-      "pieces": [
-        "blusa-exercicio-armani-exchange",
-        "camiseta-oversized-docinho-ppg-x-berzerk",
-        "conjunto-termico-segunda-pele-mercado-livre",
-        "short-dry-lobo-preto-alphaco",
-        "tenis-st-runner-v2-sn-bdp-puma"
-      ]
-    },
-    {
-      "id": "gym-day-3",
-      "sourceId": "cec64bbd-4a2f-4245-84be-9d7cd4a10edb",
-      "name": "Gym Day",
-      "style": "SportyCasual",
-      "occasion": "Workout",
-      "rating": "Like",
-      "wears": 2,
-      "perfume": {
-        "name": "Voyage",
-        "brand": "Nautica"
-      },
-      "pieces": [
-        "blusa-exercicio-armani-exchange",
-        "conjunto-termico-segunda-pele-mercado-livre",
-        "short-dry-basic-preto-alphaco",
-        "tenis-st-runner-v2-sn-bdp-puma"
-      ]
-    },
-    {
-      "id": "gym-day-8",
-      "sourceId": "5d113ec6-676e-4e4e-8306-ce5e8c32b2e8",
-      "name": "Gym Day",
-      "style": "SportyCasual",
-      "occasion": "Workout",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Voyage",
-        "brand": "Nautica"
-      },
-      "pieces": [
-        "blusa-exercicio-armani-exchange",
-        "camiseta-oversized-valkyrie-berzerk",
-        "conjunto-termico-segunda-pele-mercado-livre",
-        "short-dry-basic-preto-alphaco",
-        "tenis-st-runner-v2-sn-bdp-puma"
-      ]
-    },
-    {
-      "id": "street-do-dia-a-dia",
-      "sourceId": "213dcc42-8d27-43cd-b6a3-e7aa9781b717",
-      "name": "Street do Dia a Dia",
-      "style": "Streetwear",
-      "occasion": "Everyday",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Eqaab",
-        "brand": "Al Wataniah"
-      },
-      "pieces": [
-        "calca-cargo-reta-25-de-marco-bivik",
-        "camiseta-regular-basic",
-        "colar-corrente-em-camadas-shein",
-        "pulseira-banhada-em-prata",
-        "relogio-vintage-casio",
-        "tenis-air-max-sc-masculino-nike"
-      ]
-    },
-    {
-      "id": "gym-day-7",
-      "sourceId": "9018c697-76d0-46be-abf6-0b4358e93d3e",
-      "name": "Gym Day",
-      "style": "SportyCasual",
-      "occasion": "Workout",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Voyage",
-        "brand": "Nautica"
-      },
-      "pieces": [
-        "blusa-exercicio-armani-exchange",
-        "camiseta-oversized-resurrected-berzerk",
-        "conjunto-termico-segunda-pele-mercado-livre",
-        "sapatilha-nautica-training-oficial-fiber",
-        "short-dry-basic-preto-alphaco"
-      ]
-    },
-    {
-      "id": "gym-day-6",
-      "sourceId": "14691ee7-a755-4277-80ec-0e247c814e0c",
-      "name": "Gym Day",
-      "style": "SportyCasual",
-      "occasion": "Workout",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Voyage",
-        "brand": "Nautica"
-      },
-      "pieces": [
-        "blusa-exercicio-armani-exchange",
-        "camiseta-oversized-fujin-berzerk",
-        "conjunto-termico-segunda-pele-mercado-livre",
-        "short-dry-basic-preto-alphaco",
-        "tenis-st-runner-v2-sn-bdp-puma"
-      ]
-    },
-    {
-      "id": "movie-s-night-3",
-      "sourceId": "a04ee5c2-ee72-453f-9e70-32260bcd10a4",
-      "name": "Movie's Night",
-      "style": "Casual",
-      "occasion": "Everyday",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Botica 214 - Dark Mint",
-        "brand": "O Boticário"
-      },
-      "pieces": [
-        "bermuda-preta",
-        "camiseta-oversized-the-fellowship-lolja",
-        "colar-corrente-em-camadas-shein",
-        "pulseira-banhada-em-prata",
-        "relogio-vintage-casio",
-        "tenis-air-max-sc-masculino-nike"
-      ]
-    },
-    {
-      "id": "movie-s-night-2",
-      "sourceId": "99bc4f75-ebf5-4462-a48f-9e9e0de9c105",
-      "name": "Movie's Night",
-      "style": "Streetwear",
-      "occasion": "Everyday",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Botica 214 - Dark Mint",
-        "brand": "O Boticário"
-      },
-      "pieces": [
-        "calca-jeans-azul-original-jeans",
-        "camiseta-oversized-the-fellowship-lolja",
-        "colar-corrente-em-camadas-shein",
-        "jaqueta-jeans-trade-thing-mark",
-        "pulseira-banhada-em-prata",
-        "relogio-vintage-casio",
-        "tenis-air-max-sc-masculino-nike"
-      ]
-    },
-    {
-      "id": "gym-day-4",
-      "sourceId": "46ec8a72-ead7-4e10-9aad-1744126511fb",
-      "name": "Gym Day",
-      "style": "SportyCasual",
-      "occasion": "Workout",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Voyage",
-        "brand": "Nautica"
-      },
-      "pieces": [
-        "blusa-exercicio-armani-exchange",
-        "camiseta-oversized-macaco-louco-ppg-x-berzerk",
-        "conjunto-termico-segunda-pele-mercado-livre",
-        "short-dry-lobo-preto-alphaco",
-        "tenis-st-runner-v2-sn-bdp-puma"
-      ]
-    },
-    {
-      "id": "movie-s-night",
-      "sourceId": "7983bee9-3c57-4518-8784-31afab6b58c3",
-      "name": "Movie's Night",
-      "style": "Streetwear",
-      "occasion": "Everyday",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Kenz Al Malik",
-        "brand": "Al wataniah"
-      },
-      "pieces": [
-        "anel-texturizado-vivara",
-        "bone-azul-marinho-tiktok-shop",
-        "bota-850-milho-caterpillar",
-        "calca-cargo-reta-25-de-marco-bivik",
-        "camiseta-oversized-rino-mask-rux-x-berzerk",
-        "colar-corrente-em-camadas-shein",
-        "jaqueta-jeans-trade-thing-mark",
-        "relogio-vintage-casio"
-      ]
-    },
-    {
-      "id": "gym-day-2",
-      "sourceId": "daba142e-1e03-4e35-86c7-bebf1cef6444",
-      "name": "Gym Day",
-      "style": "SportyCasual",
-      "occasion": "Workout",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Voyage",
-        "brand": "Nautica"
-      },
-      "pieces": [
-        "blusa-exercicio-armani-exchange",
-        "camiseta-oversized-atlas-berzerk",
-        "conjunto-termico-segunda-pele-mercado-livre",
-        "short-dry-basic-preto-alphaco",
-        "tenis-st-runner-v2-sn-bdp-puma"
-      ]
-    },
-    {
-      "id": "gym-day",
-      "sourceId": "f982c8b2-30a8-498a-af4d-be3ec5c2c133",
-      "name": "Gym Day",
-      "style": "SportyCasual",
-      "occasion": "Workout",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Voyage",
-        "brand": "Nautica"
-      },
-      "pieces": [
-        "blusa-academia-mizuno",
-        "camiseta-oversized-valkyrie-berzerk",
-        "conjunto-termico-segunda-pele-mercado-livre",
-        "short-dry-basic-preto-alphaco",
-        "tenis-st-runner-v2-sn-bdp-puma"
-      ]
-    },
-    {
-      "id": "v-de-vinganca",
-      "sourceId": "4440fe82-1985-452d-a583-bb13652eef0d",
-      "name": "V de Vingança",
-      "occasion": "Everyday",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Botica 214 - Dark Mint",
-        "brand": "O Boticário"
-      },
-      "pieces": [
-        "anel-texturizado-vivara",
-        "bota-850-milho-caterpillar",
-        "calca-cargo-reta-25-de-marco-bivik",
-        "camiseta-oversized-scary-kombat-lolja",
-        "colar-corrente-em-camadas-shein",
-        "jaqueta-bomber-de-couro-falso-zara",
-        "relogio-vintage-casio"
-      ]
-    },
-    {
-      "id": "confortavel-not-simple",
-      "sourceId": "fde831a3-4b63-45ad-b44b-76a0112f3ad0",
-      "name": "Confortável - Not simple",
-      "style": "Streetwear",
-      "occasion": "Everyday",
-      "rating": "Like",
-      "wears": 1,
-      "perfume": {
-        "name": "Eqaab",
-        "brand": "Al Wataniah"
-      },
-      "pieces": [
-        "bota-850-milho-caterpillar",
-        "calca-cargo-reta-25-de-marco-bivik",
-        "camiseta-oversized-rino-mask-rux-x-berzerk",
-        "colar-corrente-em-camadas-shein",
-        "relogio-vintage-casio"
-      ]
-    },
-    {
-      "id": "movie-s-night-4",
-      "sourceId": "832209cf-f44a-4a85-962c-e7ef9ed6c422",
-      "name": "Movie's Night",
-      "style": "Streetwear",
-      "occasion": "Everyday",
-      "wears": 0,
-      "perfume": {
-        "name": "Ameeri",
-        "brand": "Al Wataniah"
-      },
-      "pieces": [
-        "anel-aberto-tridente-oceanico-shein",
-        "anel-texturizado-vivara",
-        "calca-cargo-reta-25-de-marco-bivik",
-        "camiseta-boxy-new-york-bluesteel-x-renner",
-        "colar-corrente-em-camadas-shein",
-        "jaqueta-baseball",
-        "pulseira-banhada-em-prata",
-        "relogio-vintage-casio",
-        "tenis-ebernon-low-nike"
-      ]
-    },
-    {
-      "id": "dia-de-trabalho",
-      "sourceId": "5609f754-881f-4492-8f22-83d054ba83b3",
-      "name": "Dia de trabalho",
-      "style": "OldMoney",
-      "occasion": "Everyday",
-      "rating": "Like",
-      "wears": 0,
-      "perfume": {
-        "name": "Silver Scent - Platinum",
-        "brand": "Jacques Bogart"
-      },
-      "pieces": [
-        "anel-texturizado-vivara",
-        "bota-coturno-ricardo-almeida",
-        "calca-de-alfaiataria-preta-crawford",
-        "jaqueta-suede-falso-zara",
-        "polo-slim-texturizado-marfinno-x-renner",
-        "relogio-vintage-casio"
       ]
     }
   ],
@@ -535,25 +315,6 @@
       }
     },
     {
-      "id": "blusa-academia-mizuno",
-      "sourceId": "e25ddeeb-ab88-42d1-888e-6030d5f7aed7",
-      "name": "Blusa - academia - Mizuno",
-      "category": "Outerwear",
-      "color": "Blue",
-      "styles": [
-        "SportyCasual"
-      ],
-      "occasions": [
-        "Workout"
-      ],
-      "photo": "/images/wardrobe/blusa-academia-mizuno.webp",
-      "framing": {
-        "x": 51.6,
-        "y": 62.5,
-        "zoom": 1.25
-      }
-    },
-    {
       "id": "bolsa-transversal-sportswear-essentials-unissex-nike",
       "sourceId": "39e6c5d3-e2af-4be7-82e9-c38106e03543",
       "name": "Bolsa - Transversal Sportswear Essentials Unissex - Nike",
@@ -620,44 +381,6 @@
       }
     },
     {
-      "id": "bota-850-milho-caterpillar",
-      "sourceId": "984d7a2a-bab5-47e4-bc9a-db8910707e8d",
-      "name": "Bota - 850 Milho - Caterpillar",
-      "category": "Footwear",
-      "color": "Yellow",
-      "styles": [
-        "Streetwear",
-        "Contemporary",
-        "SportyCasual",
-        "SmartCasual"
-      ],
-      "occasions": [
-        "Everyday",
-        "Work",
-        "Party"
-      ],
-      "photo": "/images/wardrobe/bota-850-milho-caterpillar.webp"
-    },
-    {
-      "id": "bota-coturno-ricardo-almeida",
-      "sourceId": "eb042041-7054-46ab-a422-61653ff82d32",
-      "name": "Bota - Coturno - Ricardo Almeida",
-      "category": "Footwear",
-      "color": "Brown",
-      "styles": [
-        "Casual",
-        "OldMoney",
-        "Contemporary",
-        "Minimalist"
-      ],
-      "occasions": [
-        "Work",
-        "Formal",
-        "Party"
-      ],
-      "photo": "/images/wardrobe/bota-coturno-ricardo-almeida.webp"
-    },
-    {
       "id": "calca-cargo-reta-25-de-marco-bivik",
       "sourceId": "354e3312-cb74-43ef-bee6-3919a06f5780",
       "name": "Calça Cargo - Reta - 25 de Março Bivik",
@@ -679,27 +402,26 @@
       }
     },
     {
-      "id": "calca-de-alfaiataria-preta-crawford",
-      "sourceId": "c736be4e-5526-4b50-a5af-2d3ee65be041",
-      "name": "Calça de alfaiataria - preta - Crawford",
+      "id": "calca-de-alfaiataria-wide-leg-renner",
+      "sourceId": "70d47653-7326-459c-9f4d-4e9fac867ef0",
+      "name": "Calça de Alfaiataria - Wide Leg - Renner",
       "category": "Bottom",
-      "color": "Black",
+      "color": "Brown",
       "styles": [
+        "Contemporary",
         "SmartCasual",
         "OldMoney",
-        "Minimalist",
-        "Contemporary"
+        "Minimalist"
       ],
       "occasions": [
-        "Everyday",
-        "Work",
-        "Formal"
+        "Party",
+        "Beach"
       ],
-      "photo": "/images/wardrobe/calca-de-alfaiataria-preta-crawford.webp",
+      "photo": "/images/wardrobe/calca-de-alfaiataria-wide-leg-renner.webp",
       "framing": {
-        "x": 55.9,
-        "y": 69,
-        "zoom": 1.2
+        "x": 52,
+        "y": 83.5,
+        "zoom": 1.15
       }
     },
     {
@@ -726,28 +448,46 @@
       }
     },
     {
-      "id": "camiseta-regular-basic",
-      "sourceId": "115f7eda-0732-429b-af79-5323710878bf",
-      "name": "Camiseta - Regular - Basic",
+      "id": "camisa-boxy-em-viscose-com-letras-bordado-bluesteel-x-renner",
+      "sourceId": "5aec9fd6-087a-4dc1-b1a1-d254ecb42649",
+      "name": "Camisa - Boxy em Viscose com Letras Bordado - BlueSteel x Renner",
       "category": "Top",
-      "color": "Gray",
+      "color": "White",
+      "secondaryColor": "Brown",
       "styles": [
         "Casual",
-        "SmartCasual",
+        "Streetwear",
         "Minimalist",
-        "Contemporary"
+        "Contemporary",
+        "SmartCasual"
       ],
       "occasions": [
         "Everyday",
-        "Work",
-        "Party"
+        "Party",
+        "Work"
       ],
-      "photo": "/images/wardrobe/camiseta-regular-basic.webp",
-      "framing": {
-        "x": 52.7,
-        "y": 62.1,
-        "zoom": 1.15
-      }
+      "photo": "/images/wardrobe/camisa-boxy-em-viscose-com-letras-bordado-bluesteel-x-renner.webp"
+    },
+    {
+      "id": "camisa-boxy-trico-com-estampa-listras-bluesteel-x-renner",
+      "sourceId": "d35bdad5-5615-4349-8ee9-013ec80a0d61",
+      "name": "Camisa Boxy - Tricô com Estampa Listras - BlueSteel x Renner",
+      "category": "Top",
+      "color": "White",
+      "secondaryColor": "Black",
+      "styles": [
+        "SmartCasual",
+        "OldMoney",
+        "Minimalist",
+        "Contemporary",
+        "SportyCasual"
+      ],
+      "occasions": [
+        "Formal",
+        "Party",
+        "Beach"
+      ],
+      "photo": "/images/wardrobe/camisa-boxy-trico-com-estampa-listras-bluesteel-x-renner.webp"
     },
     {
       "id": "camiseta-boxy-new-york-bluesteel-x-renner",
@@ -771,34 +511,42 @@
       "photo": "/images/wardrobe/camiseta-boxy-new-york-bluesteel-x-renner.webp"
     },
     {
-      "id": "camiseta-oversized-atlas-berzerk",
-      "sourceId": "19527112-d962-4dc6-adac-6afaced3d1f8",
-      "name": "Camiseta Oversized - Atlas - Berzerk",
+      "id": "camiseta-comfort-carpa-roxa-renner",
+      "sourceId": "32ef6da1-9c5a-402b-9cd2-8dce3b9d952d",
+      "name": "Camiseta Comfort - Carpa, Roxa - Renner",
       "category": "Top",
-      "color": "Black",
+      "color": "Purple",
       "secondaryColor": "Patterned",
       "styles": [
-        "SportyCasual"
+        "Casual",
+        "Streetwear"
       ],
       "occasions": [
-        "Workout"
+        "Everyday",
+        "Party",
+        "Beach"
       ],
-      "photo": "/images/wardrobe/camiseta-oversized-atlas-berzerk.webp"
+      "photo": "/images/wardrobe/camiseta-comfort-carpa-roxa-renner.webp"
     },
     {
-      "id": "camiseta-oversized-docinho-ppg-x-berzerk",
-      "sourceId": "877b35d5-bb5a-4837-bda8-5f59087f2ac0",
-      "name": "Camiseta Oversized - Docinho - PPG x Berzerk",
+      "id": "camiseta-egipcio-premium-prata-berzerk",
+      "sourceId": "d5f039e7-d1ab-4201-92f8-10422ce455de",
+      "name": "Camiseta Egípcio Premium - Prata - Berzerk",
       "category": "Top",
-      "color": "Black",
-      "secondaryColor": "Patterned",
+      "color": "Gray",
       "styles": [
-        "SportyCasual"
+        "Casual",
+        "SmartCasual",
+        "OldMoney",
+        "Minimalist",
+        "Contemporary"
       ],
       "occasions": [
-        "Workout"
+        "Everyday",
+        "Work",
+        "Party"
       ],
-      "photo": "/images/wardrobe/camiseta-oversized-docinho-ppg-x-berzerk.webp"
+      "photo": "/images/wardrobe/camiseta-egipcio-premium-prata-berzerk.webp"
     },
     {
       "id": "camiseta-oversized-dragao-azul-berzerk",
@@ -865,21 +613,6 @@
       "photo": "/images/wardrobe/camiseta-oversized-geisha-berzerk.webp"
     },
     {
-      "id": "camiseta-oversized-macaco-louco-ppg-x-berzerk",
-      "sourceId": "42ef4980-9aca-4ac2-9aab-4c20a7494b62",
-      "name": "Camiseta Oversized - Macaco Louco - PPG x Berzerk",
-      "category": "Top",
-      "color": "Black",
-      "secondaryColor": "Patterned",
-      "styles": [
-        "SportyCasual"
-      ],
-      "occasions": [
-        "Workout"
-      ],
-      "photo": "/images/wardrobe/camiseta-oversized-macaco-louco-ppg-x-berzerk.webp"
-    },
-    {
       "id": "camiseta-oversized-resurrected-berzerk",
       "sourceId": "d319540b-33f6-4537-9c98-0d8472a6c3d6",
       "name": "Camiseta Oversized - Resurrected - Berzerk",
@@ -895,77 +628,6 @@
         "Workout"
       ],
       "photo": "/images/wardrobe/camiseta-oversized-resurrected-berzerk.webp"
-    },
-    {
-      "id": "camiseta-oversized-rino-mask-rux-x-berzerk",
-      "sourceId": "f8c078c0-6ce5-4e4c-9e42-6db04c5d8ab6",
-      "name": "Camiseta Oversized - Rino Mask - Rux x Berzerk",
-      "category": "Top",
-      "color": "Beige",
-      "secondaryColor": "Patterned",
-      "styles": [
-        "Casual",
-        "Streetwear",
-        "Contemporary",
-        "Minimalist"
-      ],
-      "occasions": [
-        "Everyday",
-        "Party",
-        "Beach"
-      ],
-      "photo": "/images/wardrobe/camiseta-oversized-rino-mask-rux-x-berzerk.webp"
-    },
-    {
-      "id": "camiseta-oversized-scary-kombat-lolja",
-      "sourceId": "c79c9c9c-66ec-4526-b840-c7b1c6169bd4",
-      "name": "Camiseta Oversized - Scary Kombat - Lolja",
-      "category": "Top",
-      "color": "Black",
-      "secondaryColor": "Patterned",
-      "styles": [
-        "Casual",
-        "Contemporary",
-        "Streetwear"
-      ],
-      "occasions": [
-        "Everyday",
-        "Party"
-      ],
-      "photo": "/images/wardrobe/camiseta-oversized-scary-kombat-lolja.webp"
-    },
-    {
-      "id": "camiseta-oversized-the-fellowship-lolja",
-      "sourceId": "798ce693-0a9e-4498-840d-a43f22c36c6e",
-      "name": "Camiseta Oversized - The Fellowship - Lolja",
-      "category": "Top",
-      "color": "Black",
-      "secondaryColor": "Patterned",
-      "styles": [
-        "Streetwear",
-        "Contemporary",
-        "Casual"
-      ],
-      "occasions": [
-        "Party",
-        "Everyday"
-      ],
-      "photo": "/images/wardrobe/camiseta-oversized-the-fellowship-lolja.webp"
-    },
-    {
-      "id": "camiseta-oversized-valkyrie-berzerk",
-      "sourceId": "42d74348-01ac-4cda-aa33-31c288fe3fa3",
-      "name": "Camiseta Oversized - Valkyrie - Berzerk",
-      "category": "Top",
-      "color": "Black",
-      "secondaryColor": "Patterned",
-      "styles": [
-        "SportyCasual"
-      ],
-      "occasions": [
-        "Workout"
-      ],
-      "photo": "/images/wardrobe/camiseta-oversized-valkyrie-berzerk.webp"
     },
     {
       "id": "chaveiro-pingente-shein",
@@ -1075,66 +737,6 @@
       "photo": "/images/wardrobe/conjunto-termico-segunda-pele-mercado-livre.webp"
     },
     {
-      "id": "jaqueta-bomber-de-couro-falso-zara",
-      "sourceId": "e49ff610-9af9-4d5d-8f70-6f267fb3d0b6",
-      "name": "Jaqueta - Bomber de Couro Falso - Zara",
-      "category": "Outerwear",
-      "color": "Black",
-      "styles": [
-        "SmartCasual",
-        "Streetwear",
-        "OldMoney",
-        "Minimalist",
-        "Contemporary"
-      ],
-      "occasions": [
-        "Formal",
-        "Party"
-      ],
-      "photo": "/images/wardrobe/jaqueta-bomber-de-couro-falso-zara.webp"
-    },
-    {
-      "id": "jaqueta-jeans-trade-thing-mark",
-      "sourceId": "baf1daf7-5b26-4818-991d-c5d4f21cdbbe",
-      "name": "Jaqueta - Jeans - Trade Thing Mark",
-      "category": "Outerwear",
-      "color": "Blue",
-      "styles": [
-        "Casual",
-        "Streetwear",
-        "Contemporary"
-      ],
-      "occasions": [
-        "Everyday",
-        "Party"
-      ],
-      "photo": "/images/wardrobe/jaqueta-jeans-trade-thing-mark.webp",
-      "framing": {
-        "x": 50,
-        "y": 83.8,
-        "zoom": 1.1
-      }
-    },
-    {
-      "id": "jaqueta-suede-falso-zara",
-      "sourceId": "c2a2827b-2bb7-480b-8c7b-803227dc0751",
-      "name": "Jaqueta - Suede Falso - Zara",
-      "category": "Outerwear",
-      "color": "Black",
-      "styles": [
-        "SmartCasual",
-        "OldMoney",
-        "Minimalist",
-        "Contemporary"
-      ],
-      "occasions": [
-        "Work",
-        "Formal",
-        "Party"
-      ],
-      "photo": "/images/wardrobe/jaqueta-suede-falso-zara.webp"
-    },
-    {
       "id": "jaqueta-baseball",
       "sourceId": "8e9085b9-46a9-46a7-a721-0ec14dcc5ad8",
       "name": "Jaqueta Baseball",
@@ -1182,27 +784,6 @@
         "y": 50,
         "zoom": 1
       }
-    },
-    {
-      "id": "polo-slim-texturizado-marfinno-x-renner",
-      "sourceId": "dd551838-c68c-43e2-8f80-2eefa4ee2ad4",
-      "name": "Polo - Slim Texturizado - Marfinno x Renner",
-      "category": "Top",
-      "color": "Black",
-      "styles": [
-        "Casual",
-        "SmartCasual",
-        "OldMoney",
-        "Minimalist",
-        "Contemporary",
-        "SportyCasual"
-      ],
-      "occasions": [
-        "Everyday",
-        "Work",
-        "Formal"
-      ],
-      "photo": "/images/wardrobe/polo-slim-texturizado-marfinno-x-renner.webp"
     },
     {
       "id": "pulseira-banhada-em-prata",
@@ -1255,6 +836,28 @@
         "x": 53.9,
         "y": 61.5,
         "zoom": 1.6
+      }
+    },
+    {
+      "id": "regata-ribana-premium-preta-shopee",
+      "sourceId": "64c6917b-2dc8-4ac0-8d24-d24696911c4d",
+      "name": "Regata - Ribana Premium, Preta - Shopee",
+      "category": "Top",
+      "color": "Black",
+      "styles": [
+        "Casual",
+        "Streetwear"
+      ],
+      "occasions": [
+        "Everyday",
+        "Party",
+        "Beach"
+      ],
+      "photo": "/images/wardrobe/regata-ribana-premium-preta-shopee.webp",
+      "framing": {
+        "x": 50,
+        "y": 55.2,
+        "zoom": 1
       }
     },
     {
@@ -1356,28 +959,6 @@
       "photo": "/images/wardrobe/short-dry-lobo-preto-alphaco.webp"
     },
     {
-      "id": "tenis-air-max-sc-masculino-nike",
-      "sourceId": "db09d909-01f1-449e-8f0d-85571a157f66",
-      "name": "Tênis - Air Max SC Masculino - Nike",
-      "category": "Footwear",
-      "color": "Gray",
-      "secondaryColor": "Black",
-      "styles": [
-        "Casual",
-        "Streetwear",
-        "Minimalist"
-      ],
-      "occasions": [
-        "Everyday",
-        "Beach",
-        "Work"
-      ],
-      "photo": "/images/wardrobe/tenis-air-max-sc-masculino-nike.webp",
-      "framing": {
-        "fit": "contain"
-      }
-    },
-    {
       "id": "tenis-ebernon-low-nike",
       "sourceId": "3285618a-29b5-4981-98f9-1a96be71b4e3",
       "name": "Tênis - Ebernon Low - Nike",
@@ -1400,6 +981,25 @@
       "framing": {
         "fit": "contain"
       }
+    },
+    {
+      "id": "tenis-ozelle-adidas",
+      "sourceId": "a32671b5-0f03-4cd9-8794-dcd2063fd138",
+      "name": "Tênis - Ozelle - Adidas",
+      "category": "Footwear",
+      "color": "White",
+      "secondaryColor": "Beige",
+      "styles": [
+        "Streetwear",
+        "OldMoney",
+        "Contemporary",
+        "Minimalist"
+      ],
+      "occasions": [
+        "Everyday",
+        "Party"
+      ],
+      "photo": "/images/wardrobe/tenis-ozelle-adidas.webp"
     },
     {
       "id": "tenis-st-runner-v2-sn-bdp-puma",
@@ -1436,6 +1036,32 @@
         "Everyday"
       ],
       "photo": "/images/wardrobe/tenis-upland-preto-vans.webp"
+    },
+    {
+      "id": "undershirt-antissuor-moderado-preta-insider",
+      "sourceId": "22efc1c4-406b-4ee4-b9e2-6d4cb220e98e",
+      "name": "Undershirt Antissuor Moderado - Preta - Insider",
+      "category": "OnePiece",
+      "color": "Black",
+      "styles": [
+        "Casual",
+        "SmartCasual",
+        "OldMoney",
+        "Minimalist",
+        "Contemporary"
+      ],
+      "occasions": [
+        "Everyday",
+        "Work",
+        "Formal",
+        "Party"
+      ],
+      "photo": "/images/wardrobe/undershirt-antissuor-moderado-preta-insider.webp",
+      "framing": {
+        "x": 50,
+        "y": 89.4,
+        "zoom": 1.5
+      }
     }
   ],
   "perfumes": [
