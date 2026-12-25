@@ -1,5 +1,124 @@
 [
   {
+    "id": "book-finished:a-metamorfose:2026",
+    "kind": "book-finished",
+    "date": "2026-12-25",
+    "title": "A metamorfose",
+    "ref": "a-metamorfose"
+  },
+  {
+    "id": "look-new:doomsday",
+    "kind": "look-new",
+    "date": "2026-12-21",
+    "title": "Doomsday",
+    "ref": "doomsday"
+  },
+  {
+    "id": "look-new:ida-ao-medico",
+    "kind": "look-new",
+    "date": "2026-12-21",
+    "title": "Ida ao médico",
+    "ref": "ida-ao-medico"
+  },
+  {
+    "id": "film-watched:letterboxd-watch-1640509066",
+    "kind": "film-watched",
+    "date": "2026-12-19",
+    "title": "Blade: Trinity",
+    "ref": "letterboxd-watch-1640509066"
+  },
+  {
+    "id": "film-watched:letterboxd-watch-1640757559",
+    "kind": "film-watched",
+    "date": "2026-12-19",
+    "title": "Vivarium",
+    "ref": "letterboxd-watch-1640757559"
+  },
+  {
+    "id": "film-watched:letterboxd-watch-1640506315",
+    "kind": "film-watched",
+    "date": "2026-12-18",
+    "title": "Avengers: Doomsday",
+    "ref": "letterboxd-watch-1640506315"
+  },
+  {
+    "id": "look-new:manha-de-estudio",
+    "kind": "look-new",
+    "date": "2026-12-15",
+    "title": "Manhã de estúdio",
+    "ref": "manha-de-estudio"
+  },
+  {
+    "id": "film-watched:letterboxd-watch-1629337942",
+    "kind": "film-watched",
+    "date": "2026-12-13",
+    "title": "Ali G Indahouse",
+    "ref": "letterboxd-watch-1629337942"
+  },
+  {
+    "id": "look-new:indo-para-a-praia",
+    "kind": "look-new",
+    "date": "2026-12-11",
+    "title": "Indo para a praia",
+    "ref": "indo-para-a-praia"
+  },
+  {
+    "id": "look-new:passeio-pela-praia-grande",
+    "kind": "look-new",
+    "date": "2026-12-11",
+    "title": "Passeio pela Praia Grande",
+    "ref": "passeio-pela-praia-grande"
+  },
+  {
+    "id": "film-watched:letterboxd-review-1623265498",
+    "kind": "film-watched",
+    "date": "2026-12-09",
+    "title": "The Purge",
+    "ref": "letterboxd-review-1623265498"
+  },
+  {
+    "id": "film-watched:letterboxd-watch-1622072891",
+    "kind": "film-watched",
+    "date": "2026-12-08",
+    "title": "The Union",
+    "ref": "letterboxd-watch-1622072891"
+  },
+  {
+    "id": "film-watched:letterboxd-watch-1622073338",
+    "kind": "film-watched",
+    "date": "2026-12-08",
+    "title": "The Babysitter: Killer Queen",
+    "ref": "letterboxd-watch-1622073338"
+  },
+  {
+    "id": "look-new:sushi-lunch",
+    "kind": "look-new",
+    "date": "2026-12-07",
+    "title": "Sushi Lunch",
+    "ref": "sushi-lunch"
+  },
+  {
+    "id": "film-watched:letterboxd-watch-1618610168",
+    "kind": "film-watched",
+    "date": "2026-12-06",
+    "title": "Day Shift",
+    "ref": "letterboxd-watch-1618610168"
+  },
+  {
+    "id": "film-watched:letterboxd-watch-1618860432",
+    "kind": "film-watched",
+    "date": "2026-12-06",
+    "title": "One Missed Call",
+    "ref": "letterboxd-watch-1618860432"
+  },
+  {
+    "id": "film-watched:letterboxd-watch-1619057536",
+    "kind": "film-watched",
+    "date": "2026-12-06",
+    "title": "The Babysitter",
+    "ref": "letterboxd-watch-1619057536"
+  },
+  {
     "id": "look-new:movie-s-night-4",
     "kind": "look-new",
     "date": "2026-12-04",

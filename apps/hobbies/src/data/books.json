@@ -67,6 +67,24 @@
     ]
   },
   {
+    "id": "a-metamorfose",
+    "sourceId": "1bfc5c34-712c-48f8-8194-1cae2d31f6c6",
+    "title": "A metamorfose",
+    "author": "Franz Kafka",
+    "publisher": "Principis",
+    "genres": [],
+    "rating": 4,
+    "cover": "/images/books/a-metamorfose.webp",
+    "formats": [
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": 12,
+        "finishedYear": 2026
+      }
+    ]
+  },
+  {
     "id": "a-regra-e-nao-ter-regras-a-netflix-e-a-cultura-da-reinvencao",
     "sourceId": "3a29f688-deb7-4744-ac62-b8337fb5910a",
     "title": "A regra é não ter regras: A netflix e a cultura da reinvenção",
@@ -837,16 +855,16 @@
     "cover": "/images/books/harry-potter-e-a-camara-secreta.webp",
     "formats": [
       {
-        "format": "AudioBook",
-        "status": "Read",
-        "finishedMonth": null,
-        "finishedYear": 2024
-      },
-      {
         "format": "Kindle",
         "status": "Read",
         "finishedMonth": null,
         "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
       }
     ]
   },
@@ -897,16 +915,16 @@
     "cover": "/images/books/harry-potter-e-a-pedra-filosofal.webp",
     "formats": [
       {
-        "format": "Kindle",
-        "status": "Read",
-        "finishedMonth": null,
-        "finishedYear": 2022
-      },
-      {
         "format": "AudioBook",
         "status": "Read",
         "finishedMonth": null,
         "finishedYear": 2024
+      },
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
       }
     ]
   },
@@ -957,16 +975,16 @@
     "cover": "/images/books/harry-potter-e-o-calice-de-fogo.webp",
     "formats": [
       {
-        "format": "Kindle",
-        "status": "Read",
-        "finishedMonth": null,
-        "finishedYear": 2022
-      },
-      {
         "format": "AudioBook",
         "status": "Read",
         "finishedMonth": null,
         "finishedYear": 2024
+      },
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
       }
     ]
   },
@@ -1456,16 +1474,16 @@
     "cover": "/images/books/os-herois-do-olimpo-a-casa-de-hades.webp",
     "formats": [
       {
-        "format": "AudioBook",
-        "status": "Read",
-        "finishedMonth": null,
-        "finishedYear": 2024
-      },
-      {
         "format": "Kindle",
         "status": "Read",
         "finishedMonth": null,
         "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
       }
     ]
   },
@@ -1516,16 +1534,16 @@
     "cover": "/images/books/os-herois-do-olimpo-o-filho-de-netuno.webp",
     "formats": [
       {
-        "format": "AudioBook",
-        "status": "Read",
-        "finishedMonth": null,
-        "finishedYear": 2024
-      },
-      {
         "format": "Kindle",
         "status": "Read",
         "finishedMonth": null,
         "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
       }
     ]
   },
@@ -1576,16 +1594,16 @@
     "cover": "/images/books/os-herois-do-olimpo-o-sangue-do-olimpo.webp",
     "formats": [
       {
-        "format": "AudioBook",
-        "status": "Read",
-        "finishedMonth": null,
-        "finishedYear": 2024
-      },
-      {
         "format": "Kindle",
         "status": "Read",
         "finishedMonth": null,
         "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
       }
     ]
   },
@@ -1676,16 +1694,16 @@
     "cover": "/images/books/percy-jackson-os-olimpianos-os-arquivos-dos-semideuses.webp",
     "formats": [
       {
-        "format": "AudioBook",
-        "status": "Read",
-        "finishedMonth": null,
-        "finishedYear": 2024
-      },
-      {
         "format": "Kindle",
         "status": "Read",
         "finishedMonth": null,
         "finishedYear": 2022
+      },
+      {
+        "format": "AudioBook",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2024
       }
     ]
   },
@@ -1706,16 +1724,16 @@
     "cover": "/images/books/percy-jackson-os-olimpianos-i-o-ladrao-de-raios.webp",
     "formats": [
       {
-        "format": "Kindle",
-        "status": "Read",
-        "finishedMonth": null,
-        "finishedYear": 2022
-      },
-      {
         "format": "AudioBook",
         "status": "Read",
         "finishedMonth": null,
         "finishedYear": 2024
+      },
+      {
+        "format": "Kindle",
+        "status": "Read",
+        "finishedMonth": null,
+        "finishedYear": 2022
       }
     ]
   },
